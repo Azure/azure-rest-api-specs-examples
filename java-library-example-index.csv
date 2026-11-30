@@ -7991,3 +7991,4 @@ id,name,language,tag,package,version,date_epoch,date
 7990,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/digitalassets/armdigitalassets@v0.1.0,go,sdk/resourcemanager/digitalassets/armdigitalassets/v0.1.0,sdk/resourcemanager/digitalassets/armdigitalassets,v0.1.0,1796005229,11/30/2026
 7991,@azure/arm-netapp@26.1.0-beta.1,js,@azure/arm-netapp_26.1.0-beta.1,@azure/arm-netapp,26.1.0-beta.1,1796017499,11/30/2026
 7992,@azure/arm-consumption@10.1.0,js,@azure/arm-consumption_10.1.0,@azure/arm-consumption,10.1.0,1796006401,11/30/2026
+7993,azure-mgmt-netapp@19.1.0b1,python,azure-mgmt-netapp_19.1.0b1,azure-mgmt-netapp,19.1.0b1,1796020161,11/30/2026

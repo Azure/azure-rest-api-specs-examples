@@ -7993,3 +7993,4 @@ id,name,language,tag,package,version,date_epoch,date
 7992,@azure/arm-consumption@10.1.0,js,@azure/arm-consumption_10.1.0,@azure/arm-consumption,10.1.0,1796006401,11/30/2026
 7993,azure-mgmt-netapp@19.1.0b1,python,azure-mgmt-netapp_19.1.0b1,azure-mgmt-netapp,19.1.0b1,1796020161,11/30/2026
 7994,azure-mgmt-servicebus@10.1.0b1,python,azure-mgmt-servicebus_10.1.0b1,azure-mgmt-servicebus,10.1.0b1,1796018255,11/30/2026
+7995,azure-mgmt-consumption@11.1.0,python,azure-mgmt-consumption_11.1.0,azure-mgmt-consumption,11.1.0,1796008599,11/30/2026

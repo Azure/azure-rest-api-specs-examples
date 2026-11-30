@@ -7996,3 +7996,4 @@ id,name,language,tag,package,version,date_epoch,date
 7995,azure-mgmt-consumption@11.1.0,python,azure-mgmt-consumption_11.1.0,azure-mgmt-consumption,11.1.0,1796008599,11/30/2026
 7996,azure-mgmt-networksecurity@1.0.0b2,python,azure-mgmt-networksecurity_1.0.0b2,azure-mgmt-networksecurity,1.0.0b2,1796006426,11/30/2026
 7997,com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0,java,com.azure.resourcemanager+azure-resourcemanager-consumption_1.1.0,com.azure.resourcemanager+azure-resourcemanager-consumption,1.1.0,1796009841,11/30/2026
+7998,"Azure.ResourceManager.NetApp,1.20.0",dotnet,Azure.ResourceManager.NetApp_1.20.0,Azure.ResourceManager.NetApp,1.20.0,1795684077,11/26/2026

@@ -1,0 +1,20 @@
+
+/**
+ * Samples for Charges List.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-01/ChargesListByModernBillingProfile.json
+     */
+    /**
+     * Sample code: ChargesListByBillingProfile-Modern.
+     * 
+     * @param manager Entry point to ConsumptionManager.
+     */
+    public static void
+        chargesListByBillingProfileModern(com.azure.resourcemanager.consumption.ConsumptionManager manager) {
+        manager.charges().listWithResponse(
+            "providers/Microsoft.Billing/BillingAccounts/1234:56789/billingProfiles/2460", null, null, null, null,
+            com.azure.core.util.Context.NONE);
+    }
+}

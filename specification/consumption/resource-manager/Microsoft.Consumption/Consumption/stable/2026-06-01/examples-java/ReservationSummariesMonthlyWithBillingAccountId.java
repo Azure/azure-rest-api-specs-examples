@@ -1,0 +1,21 @@
+
+import com.azure.resourcemanager.consumption.models.Datagrain;
+
+/**
+ * Samples for ReservationsSummaries List.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-01/ReservationSummariesMonthlyWithBillingAccountId.json
+     */
+    /**
+     * Sample code: ReservationSummariesMonthlyWithBillingAccountId.
+     * 
+     * @param manager Entry point to ConsumptionManager.
+     */
+    public static void reservationSummariesMonthlyWithBillingAccountId(
+        com.azure.resourcemanager.consumption.ConsumptionManager manager) {
+        manager.reservationsSummaries().list("providers/Microsoft.Billing/billingAccounts/12345", Datagrain.MONTHLY,
+            null, null, null, null, null, com.azure.core.util.Context.NONE);
+    }
+}

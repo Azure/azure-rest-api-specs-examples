@@ -1,0 +1,17 @@
+
+/**
+ * Samples for Budgets List.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-01/BudgetsList.json
+     */
+    /**
+     * Sample code: BudgetsList.
+     * 
+     * @param manager Entry point to ConsumptionManager.
+     */
+    public static void budgetsList(com.azure.resourcemanager.consumption.ConsumptionManager manager) {
+        manager.budgets().list("subscriptions/00000000-0000-0000-0000-000000000000", com.azure.core.util.Context.NONE);
+    }
+}

@@ -1,0 +1,18 @@
+
+/**
+ * Samples for Marketplaces List.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-01/MarketplacesList.json
+     */
+    /**
+     * Sample code: SubscriptionMarketplacesList.
+     * 
+     * @param manager Entry point to ConsumptionManager.
+     */
+    public static void subscriptionMarketplacesList(com.azure.resourcemanager.consumption.ConsumptionManager manager) {
+        manager.marketplaces().list("subscriptions/00000000-0000-0000-0000-000000000000", null, null, null,
+            com.azure.core.util.Context.NONE);
+    }
+}

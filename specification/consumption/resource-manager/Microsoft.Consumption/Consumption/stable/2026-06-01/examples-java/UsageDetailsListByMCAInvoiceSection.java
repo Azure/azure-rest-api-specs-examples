@@ -1,0 +1,19 @@
+
+/**
+ * Samples for UsageDetails List.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-01/UsageDetailsListByMCAInvoiceSection.json
+     */
+    /**
+     * Sample code: InvoiceSectionUsageDetailsList-Modern.
+     * 
+     * @param manager Entry point to ConsumptionManager.
+     */
+    public static void
+        invoiceSectionUsageDetailsListModern(com.azure.resourcemanager.consumption.ConsumptionManager manager) {
+        manager.usageDetails().list("providers/Microsoft.Billing/BillingAccounts/1234:56789/invoiceSections/98765",
+            null, null, null, null, null, com.azure.core.util.Context.NONE);
+    }
+}

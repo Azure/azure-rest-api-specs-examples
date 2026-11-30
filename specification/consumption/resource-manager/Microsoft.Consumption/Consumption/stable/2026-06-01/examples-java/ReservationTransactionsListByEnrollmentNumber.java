@@ -1,0 +1,22 @@
+
+import java.math.BigDecimal;
+
+/**
+ * Samples for ReservationTransactions List.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-01/ReservationTransactionsListByEnrollmentNumber.json
+     */
+    /**
+     * Sample code: ReservationTransactionsByEnrollmentNumber.
+     * 
+     * @param manager Entry point to ConsumptionManager.
+     */
+    public static void
+        reservationTransactionsByEnrollmentNumber(com.azure.resourcemanager.consumption.ConsumptionManager manager) {
+        manager.reservationTransactions().list("123456",
+            "properties/eventDate ge 2020-05-20 AND properties/eventDate le 2020-05-30", true, new BigDecimal("15.5"),
+            com.azure.core.util.Context.NONE);
+    }
+}

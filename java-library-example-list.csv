@@ -470734,3 +470734,16 @@ id,file,release_id
 927104,specification/netapp/resource-manager/Microsoft.NetApp/NetApp/preview/2026-09-15-preview/examples-go/VolumeGroups_List_SapHana.go,7989
 927105,specification/netapp/resource-manager/Microsoft.NetApp/NetApp/preview/2026-09-15-preview/examples-go/RegionInfos_Get.go,7989
 927106,specification/netapp/resource-manager/Microsoft.NetApp/NetApp/preview/2026-09-15-preview/examples-go/RegionInfos_List.go,7989
+927107,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/ZkpRollups_CreateOrUpdate.go,7990
+927108,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/ZkpRollups_Delete.go,7990
+927109,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/ZkpRollups_Update.go,7990
+927110,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/ZkpRollups_UpdateConfiguration.go,7990
+927111,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/ZkpRollups_Get.go,7990
+927112,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/ZkpRollups_ListByResourceGroup.go,7990
+927113,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/ZkpRollups_ListBySubscription.go,7990
+927114,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/Partitions_CreateOrUpdate.go,7990
+927115,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/Partitions_Delete.go,7990
+927116,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/Partitions_Get.go,7990
+927117,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/Partitions_ListByParent.go,7990
+927118,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/Partitions_Update.go,7990
+927119,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-go/2025-09-01-preview/Operations_List.go,7990

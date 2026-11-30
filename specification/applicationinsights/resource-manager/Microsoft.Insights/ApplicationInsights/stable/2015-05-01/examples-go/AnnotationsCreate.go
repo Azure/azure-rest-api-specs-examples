@@ -17,14 +17,14 @@ func ExampleAnnotationsClient_Create() {
 		log.Fatalf("failed to obtain a credential: %v", err)
 	}
 	ctx := context.Background()
-	clientFactory, err := armapplicationinsights.NewClientFactory("subid", cred, nil)
+	clientFactory, err := armapplicationinsights.NewClientFactory("00000000-0000-0000-0000-000000000000", cred, nil)
 	if err != nil {
 		log.Fatalf("failed to create client: %v", err)
 	}
 	res, err := clientFactory.NewAnnotationsClient().Create(ctx, "my-resource-group", "my-component", armapplicationinsights.Annotation{
 		AnnotationName: to.Ptr("TestAnnotation"),
 		Category:       to.Ptr("Text"),
-		EventTime:      to.Ptr(func() time.Time { t, _ := time.Parse(time.RFC3339Nano, "2018-01-31T13:41:38.657Z"); return t }()),
+		EventTime:      to.Ptr(time.Date(2018, time.January, 31, 13, 41, 38, 657000000, time.UTC)),
 		ID:             to.Ptr("444e2c08-274a-4bbb-a89e-d77bb720f44a"),
 		Properties:     to.Ptr("{\"Comments\":\"Testing\",\"Label\":\"Success\"}"),
 	}, nil)
@@ -39,7 +39,7 @@ func ExampleAnnotationsClient_Create() {
 	// 		{
 	// 			AnnotationName: to.Ptr("TestAnnotation"),
 	// 			Category: to.Ptr("Text"),
-	// 			EventTime: to.Ptr(func() time.Time { t, _ := time.Parse(time.RFC3339Nano, "2018-01-31T13:41:38.657+00:00"); return t}()),
+	// 			EventTime: to.Ptr(time.Date(2018, time.January, 31, 13, 41, 38, 657000000, time.UTC)),
 	// 			ID: to.Ptr("444e2c08-274a-4bbb-a89e-d77bb720f44a"),
 	// 			Properties: to.Ptr("{\"Comments\":\"Testing\",\"Label\":\"Success\"}"),
 	// 		},

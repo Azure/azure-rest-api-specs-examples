@@ -69,7 +69,7 @@ func ExampleWorkbooksClient_CreateOrUpdate_workbookManagedAdd() {
 	// 			SerializedData: to.Ptr("{\"version\":\"Notebook/1.0\",\"items\":[],\"isLocked\":false,\"fallbackResourceIds\":[\"/subscriptions/00000000-0000-0000-0000-00000000/resourceGroups/my-resource-group/providers/Microsoft.OperationalInsights/workspaces/test-ws\"]}"),
 	// 			SourceID: to.Ptr("/subscriptions/6b643656-33eb-422f-aee8-3ac145d124af/resourcegroups/my-resource-group"),
 	// 			StorageURI: to.Ptr("/subscriptions/6b643656-33eb-422f-aee8-3ac145d124af/resourceGroups/my-resource-group/providers/Microsoft.Storage/storageAccounts/mystorage/blobServices/default/containers/mycontainer"),
-	// 			TimeModified: to.Ptr(func() time.Time { t, _ := time.Parse(time.RFC3339Nano, "2020-10-20T22:00:26.4229554Z"); return t}()),
+	// 			TimeModified: to.Ptr(time.Date(2020, time.October, 20, 22, 0, 26, 422955400, time.UTC)),
 	// 			UserID: to.Ptr("70d90f65-8a70-4e42-b8d5-86gv25e0a90f"),
 	// 			Version: to.Ptr("Notebook/1.0"),
 	// 		},

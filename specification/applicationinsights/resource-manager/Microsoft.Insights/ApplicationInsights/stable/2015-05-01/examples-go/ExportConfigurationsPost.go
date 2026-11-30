@@ -16,7 +16,7 @@ func ExampleExportConfigurationsClient_Create() {
 		log.Fatalf("failed to obtain a credential: %v", err)
 	}
 	ctx := context.Background()
-	clientFactory, err := armapplicationinsights.NewClientFactory("subid", cred, nil)
+	clientFactory, err := armapplicationinsights.NewClientFactory("00000000-0000-0000-0000-000000000000", cred, nil)
 	if err != nil {
 		log.Fatalf("failed to create client: %v", err)
 	}
@@ -58,7 +58,7 @@ func ExampleExportConfigurationsClient_Create() {
 	// 			RecordTypes: to.Ptr("Requests, Event, Exceptions, Metrics, PageViews, PageViewPerformance, Rdd, PerformanceCounters, Availability"),
 	// 			ResourceGroup: to.Ptr("2"),
 	// 			StorageName: to.Ptr("mystorageblob"),
-	// 			SubscriptionID: to.Ptr("subid"),
+	// 			SubscriptionID: to.Ptr("00000000-0000-0000-0000-000000000000"),
 	// 		},
 	// 	},
 	// }

@@ -1,0 +1,90 @@
+package armdigitalassets_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azcore/to"
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/digitalassets/armdigitalassets"
+)
+
+// Generated from example definition: 2025-09-01-preview/ZkpRollups_UpdateConfiguration.json
+func ExampleZKPRollupsClient_BeginUpdate_updateZkpRollupConfiguration() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armdigitalassets.NewClientFactory("00000000-0000-0000-0000-000000000000", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	poller, err := clientFactory.NewZKPRollupsClient().BeginUpdate(ctx, "testrg", "Jack", armdigitalassets.ZKPRollupUpdate{
+		Properties: &armdigitalassets.ZKPRollupPatchProperties{
+			TokenOwnerAccounts: []*string{
+				to.Ptr("0x2222222222222222222222222222222222222222"),
+			},
+			BootNodeID:      to.Ptr("79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798483ada7726a3c4655da4fbfc0e1108a8fd17b448a68554199c47d08ffb10d4b8"),
+			BootNodeIP:      to.Ptr("10.0.0.5"),
+			BootNodeP2PPort: to.Ptr[int32](30304),
+			BootNodeRPCPort: to.Ptr[int32](8546),
+		},
+	}, nil)
+	if err != nil {
+		log.Fatalf("failed to finish the request: %v", err)
+	}
+	res, err := poller.PollUntilDone(ctx, nil)
+	if err != nil {
+		log.Fatalf("failed to poll the result: %v", err)
+	}
+	// You could use response here. We use blank identifier for just demo purposes.
+	_ = res
+	// If the HTTP response code is 200 as defined in example definition, your response structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+	// res = armdigitalassets.ZKPRollupsClientUpdateResponse{
+	// 	ZKPRollup: armdigitalassets.ZKPRollup{
+	// 		ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/testrg/providers/Microsoft.DigitalAssets/zkpRollups/Jack"),
+	// 		Name: to.Ptr("Jack"),
+	// 		Type: to.Ptr("Microsoft.DigitalAssets/zkpRollups"),
+	// 		Location: to.Ptr("eastus"),
+	// 		Tags: map[string]*string{
+	// 			"env": to.Ptr("test"),
+	// 		},
+	// 		Identity: &armdigitalassets.ManagedServiceIdentity{
+	// 			Type: to.Ptr(armdigitalassets.ManagedServiceIdentityTypeUserAssigned),
+	// 			UserAssignedIdentities: map[string]*armdigitalassets.UserAssignedIdentity{
+	// 				"/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/testrg/providers/Microsoft.ManagedIdentity/userAssignedIdentities/kvReader": &armdigitalassets.UserAssignedIdentity{
+	// 					PrincipalID: to.Ptr("11111111-1111-1111-1111-111111111111"),
+	// 					ClientID: to.Ptr("22222222-2222-2222-2222-222222222222"),
+	// 				},
+	// 			},
+	// 		},
+	// 		Properties: &armdigitalassets.ZKPRollupProperties{
+	// 			TokenOwnerAccounts: []*string{
+	// 				to.Ptr("0x2222222222222222222222222222222222222222"),
+	// 			},
+	// 			BootNodeID: to.Ptr("79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798483ada7726a3c4655da4fbfc0e1108a8fd17b448a68554199c47d08ffb10d4b8"),
+	// 			BootNodeIP: to.Ptr("10.0.0.5"),
+	// 			BootNodeP2PPort: to.Ptr[int32](30304),
+	// 			BootNodeRPCPort: to.Ptr[int32](8546),
+	// 			KeyVaultID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg1/providers/Microsoft.KeyVault/vaults/myKv"),
+	// 			KeyVaultUserAssignedIdentityResourceID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/testrg/providers/Microsoft.ManagedIdentity/userAssignedIdentities/kvReader"),
+	// 			BlocksPerProof: to.Ptr[int32](2),
+	// 			CustomerVPNPublicIP: to.Ptr("203.0.113.10"),
+	// 			CustomerOnPremAddressPrefixes: []*string{
+	// 				to.Ptr("192.168.100.0/24"),
+	// 			},
+	// 			ServiceVPNPublicIP: to.Ptr("20.62.129.44"),
+	// 			ServiceVPNAddressSpace: to.Ptr("10.160.0.0/21"),
+	// 			ServiceBusEndpoint: to.Ptr("https://sb-da-customer.servicebus.windows.net"),
+	// 			ServiceBusQueueName: to.Ptr("proofs-output"),
+	// 			ProvisioningState: to.Ptr(armdigitalassets.ProvisioningStateSucceeded),
+	// 			OperationalStatus: &armdigitalassets.OperationalStatus{
+	// 				Status: to.Ptr("Available"),
+	// 				EvaluatedAt: to.Ptr(time.Date(2026, time.September, 18, 14, 30, 0, 0, time.UTC)),
+	// 				ValidUntil: to.Ptr(time.Date(2026, time.September, 18, 14, 32, 0, 0, time.UTC)),
+	// 			},
+	// 		},
+	// 	},
+	// }
+}

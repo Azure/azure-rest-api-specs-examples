@@ -40,7 +40,7 @@ func ExampleWorkbooksClient_Get_workbookGet() {
 	// 			Revision: to.Ptr("1e2f8435b98248febee70c64ac22e1bb"),
 	// 			SerializedData: to.Ptr("{\"version\":\"Notebook/1.0\",\"items\":[{\"type\":1,\"content\":\"{\"json\":\"## New workbook\\r\\n---\\r\\n\\r\\nWelcome to your new workbook.  This area will display text formatted as markdown.\\r\\n\\r\\n\\r\\nWe've included a basic analytics query to get you started. Use the `Edit` button below each section to configure it or add more sections.\"}\",\"halfWidth\":null,\"conditionalVisibility\":null},{\"type\":3,\"content\":\"{\"version\":\"KqlItem/1.0\",\"query\":\"union withsource=TableName *\\n| summarize Count=count() by TableName\\n| render barchart\",\"showQuery\":false,\"size\":1,\"aggregation\":0,\"showAnnotations\":false}\",\"halfWidth\":null,\"conditionalVisibility\":null}],\"isLocked\":false}"),
 	// 			StorageURI: nil,
-	// 			TimeModified: to.Ptr(func() time.Time { t, _ := time.Parse(time.RFC3339Nano, "2021-08-24T06:56:31.6301521Z"); return t}()),
+	// 			TimeModified: to.Ptr(time.Date(2021, time.August, 24, 6, 56, 31, 630152100, time.UTC)),
 	// 			UserID: to.Ptr("userId"),
 	// 			Version: to.Ptr("Notebook/1.0"),
 	// 		},

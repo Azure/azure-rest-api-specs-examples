@@ -50,7 +50,7 @@ func ExampleWorkbooksClient_Get_workbookManagedGet() {
 	// 			SerializedData: to.Ptr("{\"version\":\"Notebook/1.0\",\"items\":[{\"type\":1,\"content\":{\"json\":\"testing1\"},\"showPin\":false,\"name\":\"text - 0\"}],\"isLocked\":true,\"fallbackResourceIds\":[\"Azure Monitor\"]}"),
 	// 			SourceID: to.Ptr("azure monitor"),
 	// 			StorageURI: to.Ptr("/subscriptions/6b643656-33eb-422f-aee8-3ac145d124af/resourceGroups/my-resource-group/providers/Microsoft.Storage/storageAccounts/mystorage/blobServices/default/containers/mycontainer"),
-	// 			TimeModified: to.Ptr(func() time.Time { t, _ := time.Parse(time.RFC3339Nano, "2020-09-04T09:07:17.735638Z"); return t}()),
+	// 			TimeModified: to.Ptr(time.Date(2020, time.September, 4, 9, 7, 17, 735638000, time.UTC)),
 	// 			UserID: to.Ptr("51d1409c-d725-4550-ac03-98c0bef9ef07"),
 	// 			Version: to.Ptr("Notebook/1.0"),
 	// 		},

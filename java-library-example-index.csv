@@ -7997,3 +7997,4 @@ id,name,language,tag,package,version,date_epoch,date
 7996,azure-mgmt-networksecurity@1.0.0b2,python,azure-mgmt-networksecurity_1.0.0b2,azure-mgmt-networksecurity,1.0.0b2,1796006426,11/30/2026
 7997,com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0,java,com.azure.resourcemanager+azure-resourcemanager-consumption_1.1.0,com.azure.resourcemanager+azure-resourcemanager-consumption,1.1.0,1796009841,11/30/2026
 7998,"Azure.ResourceManager.NetApp,1.20.0",dotnet,Azure.ResourceManager.NetApp_1.20.0,Azure.ResourceManager.NetApp,1.20.0,1795684077,11/26/2026
+7999,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters@v1.1.0-beta.3,go,sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters/v1.1.0-beta.3,sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters,v1.1.0-beta.3,1796064902,11/30/2026

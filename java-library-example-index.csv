@@ -7998,3 +7998,4 @@ id,name,language,tag,package,version,date_epoch,date
 7997,com.azure.resourcemanager:azure-resourcemanager-consumption:1.1.0,java,com.azure.resourcemanager+azure-resourcemanager-consumption_1.1.0,com.azure.resourcemanager+azure-resourcemanager-consumption,1.1.0,1796009841,11/30/2026
 7998,"Azure.ResourceManager.NetApp,1.20.0",dotnet,Azure.ResourceManager.NetApp_1.20.0,Azure.ResourceManager.NetApp,1.20.0,1795684077,11/26/2026
 7999,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters@v1.1.0-beta.3,go,sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters/v1.1.0-beta.3,sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters,v1.1.0-beta.3,1796064902,11/30/2026
+8000,@azure/arm-servicefabricmanagedclusters@1.1.0-beta.3,js,@azure/arm-servicefabricmanagedclusters_1.1.0-beta.3,@azure/arm-servicefabricmanagedclusters,1.1.0-beta.3,1796064643,11/30/2026

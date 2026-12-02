@@ -1,0 +1,96 @@
+package armservicefabricmanagedclusters_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters"
+)
+
+// Generated from example definition: 2026-09-01-preview/faultSimulation/NodeTypeListFaultSimulation_example.json
+func ExampleNodeTypesClient_NewListFaultSimulationPager() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armservicefabricmanagedclusters.NewClientFactory("00000000-0000-0000-0000-000000000000", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	pager := clientFactory.NewNodeTypesClient().NewListFaultSimulationPager("resRg", "myCluster", "BE", nil)
+	for pager.More() {
+		page, err := pager.NextPage(ctx)
+		if err != nil {
+			log.Fatalf("failed to advance page: %v", err)
+		}
+		for _, v := range page.Value {
+			// You could use page here. We use blank identifier for just demo purposes.
+			_ = v
+		}
+		// If the HTTP response code is 200 as defined in example definition, your page structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+		// page = armservicefabricmanagedclusters.NodeTypesClientListFaultSimulationResponse{
+		// 	FaultSimulationListResult: armservicefabricmanagedclusters.FaultSimulationListResult{
+		// 		Value: []*armservicefabricmanagedclusters.FaultSimulation{
+		// 			{
+		// 				EndTime: to.Ptr(time.Time{}),
+		// 				SimulationID: to.Ptr("1bb61ba9-8a41-4d73-b5f0-7fc93b1edfe3"),
+		// 				StartTime: to.Ptr(time.Date(2024, time.November, 21, 21, 27, 55, 445267500, time.UTC)),
+		// 				Status: to.Ptr(armservicefabricmanagedclusters.FaultSimulationStatusActive),
+		// 				Details: &armservicefabricmanagedclusters.FaultSimulationDetails{
+		// 					OperationID: to.Ptr("00000000-0000-0000-0000-000000000000"),
+		// 					ClusterID: to.Ptr("dd65fb6d-753b-4664-8798-4f077d4a2e18"),
+		// 					NodeTypeFaultSimulation: []*armservicefabricmanagedclusters.NodeTypeFaultSimulation{
+		// 						{
+		// 							OperationID: to.Ptr("bff10003-af96-465c-b849-99c18e1f4af6"),
+		// 							NodeTypeName: to.Ptr("BE"),
+		// 							OperationStatus: to.Ptr(armservicefabricmanagedclusters.SfmcOperationStatusSucceeded),
+		// 							Status: to.Ptr(armservicefabricmanagedclusters.FaultSimulationStatusActive),
+		// 						},
+		// 					},
+		// 					Parameters: &armservicefabricmanagedclusters.ZoneFaultSimulationContent{
+		// 						Constraints: &armservicefabricmanagedclusters.FaultSimulationConstraints{
+		// 							ExpirationTime: to.Ptr(time.Time{}),
+		// 						},
+		// 						FaultKind: to.Ptr(armservicefabricmanagedclusters.FaultKindZone),
+		// 						Force: to.Ptr(false),
+		// 						Zones: []*string{
+		// 							to.Ptr("3"),
+		// 						},
+		// 					},
+		// 				},
+		// 			},
+		// 			{
+		// 				EndTime: to.Ptr(time.Date(2024, time.November, 21, 21, 24, 13, 82339000, time.UTC)),
+		// 				SimulationID: to.Ptr("aec13cc2-1d39-4ba6-a1a8-2fc35b00643c"),
+		// 				StartTime: to.Ptr(time.Date(2024, time.November, 21, 18, 11, 11, 347174200, time.UTC)),
+		// 				Status: to.Ptr(armservicefabricmanagedclusters.FaultSimulationStatusDone),
+		// 				Details: &armservicefabricmanagedclusters.FaultSimulationDetails{
+		// 					OperationID: to.Ptr("00000000-0000-0000-0000-000000000000"),
+		// 					ClusterID: to.Ptr("dd65fb6d-753b-4664-8798-4f077d4a2e18"),
+		// 					NodeTypeFaultSimulation: []*armservicefabricmanagedclusters.NodeTypeFaultSimulation{
+		// 						{
+		// 							OperationID: to.Ptr("391d0003-0d46-474c-9839-cbc345938704"),
+		// 							NodeTypeName: to.Ptr("BE"),
+		// 							OperationStatus: to.Ptr(armservicefabricmanagedclusters.SfmcOperationStatusSucceeded),
+		// 							Status: to.Ptr(armservicefabricmanagedclusters.FaultSimulationStatusDone),
+		// 						},
+		// 					},
+		// 					Parameters: &armservicefabricmanagedclusters.ZoneFaultSimulationContent{
+		// 						Constraints: &armservicefabricmanagedclusters.FaultSimulationConstraints{
+		// 							ExpirationTime: to.Ptr(time.Time{}),
+		// 						},
+		// 						FaultKind: to.Ptr(armservicefabricmanagedclusters.FaultKindZone),
+		// 						Force: to.Ptr(false),
+		// 						Zones: []*string{
+		// 							to.Ptr("2"),
+		// 						},
+		// 					},
+		// 				},
+		// 			},
+		// 		},
+		// 	},
+		// }
+	}
+}

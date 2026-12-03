@@ -472130,3 +472130,16 @@ id,file,release_id
 928931,specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection/stable/2026-07-01/examples-js/JobCRUD/TriggerExportJobs.js,8009
 928932,specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection/stable/2026-07-01/examples-js/BackupInstanceOperations/ListBackupInstancesExtensionRouting.js,8009
 928933,specification/dataprotection/resource-manager/Microsoft.DataProtection/DataProtection/stable/2026-07-01/examples-js/BackupInstanceOperations/SyncBackupInstance.js,8009
+928934,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/Partitions_CreateOrUpdate.py,8010
+928935,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/Partitions_Delete.py,8010
+928936,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/ZkpRollups_UpdateConfiguration.py,8010
+928937,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/Partitions_Update.py,8010
+928938,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/ZkpRollups_ListBySubscription.py,8010
+928939,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/ZkpRollups_Get.py,8010
+928940,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/ZkpRollups_CreateOrUpdate.py,8010
+928941,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/ZkpRollups_ListByResourceGroup.py,8010
+928942,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/Partitions_Get.py,8010
+928943,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/ZkpRollups_Delete.py,8010
+928944,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/ZkpRollups_Update.py,8010
+928945,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/Operations_List.py,8010
+928946,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-python/2025-09-01-preview/Partitions_ListByParent.py,8010

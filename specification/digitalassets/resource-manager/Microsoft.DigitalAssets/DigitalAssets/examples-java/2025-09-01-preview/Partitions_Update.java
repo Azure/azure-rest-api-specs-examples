@@ -1,0 +1,35 @@
+
+import com.azure.resourcemanager.digitalassets.models.Partition;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * Samples for Partitions Update.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2025-09-01-preview/Partitions_Update.json
+     */
+    /**
+     * Sample code: UpdatePartition.
+     * 
+     * @param manager Entry point to DigitalAssetsManager.
+     */
+    public static void updatePartition(com.azure.resourcemanager.digitalassets.DigitalAssetsManager manager) {
+        Partition resource = manager.partitions()
+            .getWithResponse("testrg", "Jack", "Partition1", com.azure.core.util.Context.NONE).getValue();
+        resource.update().withTags(mapOf("env", "test")).apply();
+    }
+
+    // Use "Map.of" if available
+    @SuppressWarnings("unchecked")
+    private static <T> Map<String, T> mapOf(Object... inputs) {
+        Map<String, T> map = new HashMap<>();
+        for (int i = 0; i < inputs.length; i += 2) {
+            String key = (String) inputs[i];
+            T value = (T) inputs[i + 1];
+            map.put(key, value);
+        }
+        return map;
+    }
+}

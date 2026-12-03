@@ -8011,3 +8011,4 @@ id,name,language,tag,package,version,date_epoch,date
 8010,azure-mgmt-digitalassets@1.0.0b1,python,azure-mgmt-digitalassets_1.0.0b1,azure-mgmt-digitalassets,1.0.0b1,1796244618,12/02/2026
 8011,com.azure.resourcemanager:azure-resourcemanager-compute:2.63.2,java,com.azure.resourcemanager+azure-resourcemanager-compute_2.63.2,com.azure.resourcemanager+azure-resourcemanager-compute,2.63.2,1796288339,12/03/2026
 8012,com.azure.resourcemanager:azure-resourcemanager-digitalassets:1.0.0-beta.1,java,com.azure.resourcemanager+azure-resourcemanager-digitalassets_1.0.0-beta.1,com.azure.resourcemanager+azure-resourcemanager-digitalassets,1.0.0-beta.1,1796248724,12/02/2026
+8013,"Azure.ResourceManager.Batch,1.8.0",dotnet,Azure.ResourceManager.Batch_1.8.0,Azure.ResourceManager.Batch,1.8.0,1796275991,12/03/2026

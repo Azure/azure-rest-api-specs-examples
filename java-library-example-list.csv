@@ -472144,3 +472144,16 @@ id,file,release_id
 929612,specification/compute/resource-manager/Microsoft.Compute/Compute/stable/2026-04-01/examples-java/runCommandExamples/RunCommand_List.java,8011
 929613,specification/compute/resource-manager/Microsoft.Compute/Compute/stable/2026-04-01/examples-java/virtualMachineScaleSetExamples/VirtualMachineScaleSetVMExtension_Delete.java,8011
 929614,specification/compute/resource-manager/Microsoft.Compute/Compute/stable/2026-03-03/examples-java/galleryExamples/Gallery_ListBySubscription.java,8011
+929615,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/ZkpRollups_Delete.java,8012
+929616,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/Operations_List.java,8012
+929617,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/ZkpRollups_Get.java,8012
+929618,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/Partitions_Update.java,8012
+929619,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/ZkpRollups_CreateOrUpdate.java,8012
+929620,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/Partitions_Get.java,8012
+929621,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/Partitions_Delete.java,8012
+929622,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/ZkpRollups_Update.java,8012
+929623,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/ZkpRollups_UpdateConfiguration.java,8012
+929624,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/ZkpRollups_ListByResourceGroup.java,8012
+929625,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/Partitions_ListByParent.java,8012
+929626,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/Partitions_CreateOrUpdate.java,8012
+929627,specification/digitalassets/resource-manager/Microsoft.DigitalAssets/DigitalAssets/examples-java/2025-09-01-preview/ZkpRollups_ListBySubscription.java,8012

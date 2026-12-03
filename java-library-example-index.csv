@@ -8007,3 +8007,4 @@ id,name,language,tag,package,version,date_epoch,date
 8006,azure-mgmt-batch@20.0.0,python,azure-mgmt-batch_20.0.0,azure-mgmt-batch,20.0.0,1796178674,12/02/2026
 8007,com.azure.resourcemanager:azure-resourcemanager-mongocluster:1.4.0-beta.1,java,com.azure.resourcemanager+azure-resourcemanager-mongocluster_1.4.0-beta.1,com.azure.resourcemanager+azure-resourcemanager-mongocluster,1.4.0-beta.1,1796146292,12/01/2026
 8008,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/dataprotection/armdataprotection/v4@v4.3.0,go,sdk/resourcemanager/dataprotection/armdataprotection/v4.3.0,sdk/resourcemanager/dataprotection/armdataprotection,v4.3.0,1796277388,12/03/2026
+8009,@azure/arm-dataprotection@5.1.0,js,@azure/arm-dataprotection_5.1.0,@azure/arm-dataprotection,5.1.0,1796277085,12/03/2026

@@ -8012,3 +8012,6 @@ id,name,language,tag,package,version,date_epoch,date
 8011,com.azure.resourcemanager:azure-resourcemanager-compute:2.63.2,java,com.azure.resourcemanager+azure-resourcemanager-compute_2.63.2,com.azure.resourcemanager+azure-resourcemanager-compute,2.63.2,1796288339,12/03/2026
 8012,com.azure.resourcemanager:azure-resourcemanager-digitalassets:1.0.0-beta.1,java,com.azure.resourcemanager+azure-resourcemanager-digitalassets_1.0.0-beta.1,com.azure.resourcemanager+azure-resourcemanager-digitalassets,1.0.0-beta.1,1796248724,12/02/2026
 8013,"Azure.ResourceManager.Batch,1.8.0",dotnet,Azure.ResourceManager.Batch_1.8.0,Azure.ResourceManager.Batch,1.8.0,1796275991,12/03/2026
+8014,azure-mgmt-mongocluster@1.4.0b1,python,azure-mgmt-mongocluster_1.4.0b1,azure-mgmt-mongocluster,1.4.0b1,1796355742,12/04/2026
+8015,com.azure.resourcemanager:azure-resourcemanager-batch:4.0.0,java,com.azure.resourcemanager+azure-resourcemanager-batch_4.0.0,com.azure.resourcemanager+azure-resourcemanager-batch,4.0.0,1796342143,12/03/2026
+8016,"Azure.ResourceManager.NetApp,1.21.0-beta.1",dotnet,Azure.ResourceManager.NetApp_1.21.0-beta.1,Azure.ResourceManager.NetApp,1.21.0-beta.1,1796273305,12/03/2026

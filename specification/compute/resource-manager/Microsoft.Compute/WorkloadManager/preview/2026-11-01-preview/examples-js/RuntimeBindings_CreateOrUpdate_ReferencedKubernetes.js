@@ -16,7 +16,6 @@ async function attachAReferencedKubernetesRuntimeBinding() {
     "managed-agents-prod",
     "customer-aks",
     {
-      location: "eastus2",
       kind: "Kubernetes",
       properties: {
         provisioningMode: "Referenced",

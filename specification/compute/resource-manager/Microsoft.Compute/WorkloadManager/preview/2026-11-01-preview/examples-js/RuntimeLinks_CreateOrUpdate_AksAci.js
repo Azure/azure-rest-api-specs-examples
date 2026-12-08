@@ -16,7 +16,6 @@ async function createARuntimeLinkBetweenKubernetesAndServerlessContainers() {
     "managed-agents-prod",
     "default",
     {
-      location: "eastus2",
       properties: {
         orchestratorBindingResourceId:
           "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/runtimeBindings/kubernetes-default",

@@ -15,7 +15,7 @@ async function enableTheAgentSandboxCapability() {
     "rg-workload",
     "managed-agents-prod",
     "agentSandbox",
-    { location: "eastus2", kind: "AgentSandbox", properties: { versionPolicy: "ServiceManaged" } },
+    { kind: "AgentSandbox", properties: { versionPolicy: "ServiceManaged" } },
   );
   console.log(result);
 }

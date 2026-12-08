@@ -472372,3 +472372,4 @@ id,file,release_id
 930878,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinks_Get.java,8022
 930879,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinkMembers_CreateOrUpdate.java,8022
 930880,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinks_CreateOrUpdate.java,8022
+930881,specification/terraform/resource-manager/Microsoft.AzureTerraform/AzureTerraform/preview/2025-09-01-preview/examples-dotnet/ExportTerraform.cs,8023

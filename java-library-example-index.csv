@@ -8016,3 +8016,4 @@ id,name,language,tag,package,version,date_epoch,date
 8015,com.azure.resourcemanager:azure-resourcemanager-batch:4.0.0,java,com.azure.resourcemanager+azure-resourcemanager-batch_4.0.0,com.azure.resourcemanager+azure-resourcemanager-batch,4.0.0,1796342143,12/03/2026
 8016,"Azure.ResourceManager.NetApp,1.21.0-beta.1",dotnet,Azure.ResourceManager.NetApp_1.21.0-beta.1,Azure.ResourceManager.NetApp,1.21.0-beta.1,1796273305,12/03/2026
 8017,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/networksecurity/armnetworksecurity@v0.2.0,go,sdk/resourcemanager/networksecurity/armnetworksecurity/v0.2.0,sdk/resourcemanager/networksecurity/armnetworksecurity,v0.2.0,1796673198,12/07/2026
+8018,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armbulkactions@v1.0.0,go,sdk/resourcemanager/compute/armbulkactions/v1.0.0,sdk/resourcemanager/compute/armbulkactions,v1.0.0,1796668399,12/07/2026

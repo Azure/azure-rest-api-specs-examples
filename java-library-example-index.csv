@@ -8022,3 +8022,4 @@ id,name,language,tag,package,version,date_epoch,date
 8021,@azure/arm-compute-bulkactions@1.0.0,js,@azure/arm-compute-bulkactions_1.0.0,@azure/arm-compute-bulkactions,1.0.0,1796667660,12/07/2026
 8022,com.azure.resourcemanager:azure-resourcemanager-appnetwork:1.0.0,java,com.azure.resourcemanager+azure-resourcemanager-appnetwork_1.0.0,com.azure.resourcemanager+azure-resourcemanager-appnetwork,1.0.0,1796716151,12/08/2026
 8023,"Azure.ResourceManager.Terraform,1.0.0-beta.4",dotnet,Azure.ResourceManager.Terraform_1.0.0-beta.4,Azure.ResourceManager.Terraform,1.0.0-beta.4,1796725659,12/08/2026
+8024,"Azure.ResourceManager.Consumption,1.2.0-beta.1",dotnet,Azure.ResourceManager.Consumption_1.2.0-beta.1,Azure.ResourceManager.Consumption,1.2.0-beta.1,1796718111,12/08/2026

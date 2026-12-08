@@ -8020,3 +8020,4 @@ id,name,language,tag,package,version,date_epoch,date
 8019,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armcompute/v9@v9.0.1,go,sdk/resourcemanager/compute/armcompute/v9.0.1,sdk/resourcemanager/compute/armcompute,v9.0.1,1796664896,12/07/2026
 8020,@azure/arm-computeworkloadmanager@1.0.0-beta.2,js,@azure/arm-computeworkloadmanager_1.0.0-beta.2,@azure/arm-computeworkloadmanager,1.0.0-beta.2,1796689553,12/08/2026
 8021,@azure/arm-compute-bulkactions@1.0.0,js,@azure/arm-compute-bulkactions_1.0.0,@azure/arm-compute-bulkactions,1.0.0,1796667660,12/07/2026
+8022,com.azure.resourcemanager:azure-resourcemanager-appnetwork:1.0.0,java,com.azure.resourcemanager+azure-resourcemanager-appnetwork_1.0.0,com.azure.resourcemanager+azure-resourcemanager-appnetwork,1.0.0,1796716151,12/08/2026

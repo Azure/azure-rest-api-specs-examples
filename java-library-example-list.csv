@@ -472357,3 +472357,18 @@ id,file,release_id
 930863,specification/compute/resource-manager/Microsoft.Compute/Bulkactions/stable/2026-10-16/examples-js/Operations_List_MaximumSet_Gen copy.js,8021
 930864,specification/compute/resource-manager/Microsoft.Compute/Bulkactions/stable/2026-10-16/examples-js/Operations_List_MaximumSet_Gen.js,8021
 930865,specification/compute/resource-manager/Microsoft.Compute/Bulkactions/stable/2026-10-16/examples-js/Operations_List_MinimumSet_Gen.js,8021
+930866,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinkMembers_Update.java,8022
+930867,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinks_Update.java,8022
+930868,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinkMembers_Delete.java,8022
+930869,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinks_ListBySubscription.java,8022
+930870,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AvailableVersions_ListByLocationWithFilter.java,8022
+930871,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AvailableVersions_ListByLocation.java,8022
+930872,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinks_ListByResourceGroup.java,8022
+930873,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/Operations_List.java,8022
+930874,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinkMembers_Get.java,8022
+930875,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinkMembers_ListByAppLink.java,8022
+930876,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinks_Delete.java,8022
+930877,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/UpgradeHistories_ListByAppLinkMember.java,8022
+930878,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinks_Get.java,8022
+930879,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinkMembers_CreateOrUpdate.java,8022
+930880,specification/applink/resource-manager/Microsoft.AppLink/stable/2026-11-01/examples-java/AppLinks_CreateOrUpdate.java,8022

@@ -8025,3 +8025,4 @@ id,name,language,tag,package,version,date_epoch,date
 8024,"Azure.ResourceManager.Consumption,1.2.0-beta.1",dotnet,Azure.ResourceManager.Consumption_1.2.0-beta.1,Azure.ResourceManager.Consumption,1.2.0-beta.1,1796718111,12/08/2026
 8025,"Azure.ResourceManager.MongoCluster,1.3.0-beta.1",dotnet,Azure.ResourceManager.MongoCluster_1.3.0-beta.1,Azure.ResourceManager.MongoCluster,1.3.0-beta.1,1796703458,12/08/2026
 8026,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/resourcehealth/armresourcehealth@v1.5.0,go,sdk/resourcemanager/resourcehealth/armresourcehealth/v1.5.0,sdk/resourcemanager/resourcehealth/armresourcehealth,v1.5.0,1796760112,12/08/2026
+8027,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armworkloadmanager@v0.2.0,go,sdk/resourcemanager/compute/armworkloadmanager/v0.2.0,sdk/resourcemanager/compute/armworkloadmanager,v0.2.0,1796756362,12/08/2026

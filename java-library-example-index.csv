@@ -8032,3 +8032,4 @@ id,name,language,tag,package,version,date_epoch,date
 8031,azure-mgmt-computeworkloadmanager@1.0.0b3,python,azure-mgmt-computeworkloadmanager_1.0.0b3,azure-mgmt-computeworkloadmanager,1.0.0b3,1796782464,12/09/2026
 8032,azure-mgmt-appnetwork@1.0.0,python,azure-mgmt-appnetwork_1.0.0,azure-mgmt-appnetwork,1.0.0,1796764355,12/08/2026
 8033,azure-mgmt-resourcehealth@1.1.0,python,azure-mgmt-resourcehealth_1.1.0,azure-mgmt-resourcehealth,1.1.0,1796763645,12/08/2026
+8034,com.azure.resourcemanager:azure-resourcemanager-dataprotection:1.7.0,java,com.azure.resourcemanager+azure-resourcemanager-dataprotection_1.7.0,com.azure.resourcemanager+azure-resourcemanager-dataprotection,1.7.0,1796807792,12/09/2026

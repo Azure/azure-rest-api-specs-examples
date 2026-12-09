@@ -24,7 +24,7 @@ func ExampleRuntimeBindingsClient_BeginUpdate() {
 		Properties: &armworkloadmanager.RuntimeBindingUpdateProperties{
 			NetworkProfile: &armworkloadmanager.RuntimeNetworkProfile{
 				SubnetResourceID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-network/providers/Microsoft.Network/virtualNetworks/workload-vnet/subnets/execution"),
-				EgressMode:       to.Ptr(armworkloadmanager.EgressModeCustomerManaged),
+				EgressMode:       to.Ptr(armworkloadmanager.EgressModeServiceManaged),
 			},
 		},
 	}, nil)
@@ -43,7 +43,6 @@ func ExampleRuntimeBindingsClient_BeginUpdate() {
 	// 		ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/runtimeBindings/serverless-default"),
 	// 		Name: to.Ptr("serverless-default"),
 	// 		Type: to.Ptr("Microsoft.Compute/workloadSpaces/runtimeBindings"),
-	// 		Location: to.Ptr("eastus2"),
 	// 		Kind: to.Ptr(armworkloadmanager.RuntimeBindingKindServerlessContainers),
 	// 		Properties: &armworkloadmanager.ManagedRuntimeBindingProperties{
 	// 			ProvisioningMode: to.Ptr(armworkloadmanager.RuntimeBindingProvisioningModeManaged),
@@ -52,9 +51,11 @@ func ExampleRuntimeBindingsClient_BeginUpdate() {
 	// 			},
 	// 			NetworkProfile: &armworkloadmanager.RuntimeNetworkProfile{
 	// 				SubnetResourceID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-network/providers/Microsoft.Network/virtualNetworks/workload-vnet/subnets/execution"),
-	// 				EgressMode: to.Ptr(armworkloadmanager.EgressModeCustomerManaged),
+	// 				EgressMode: to.Ptr(armworkloadmanager.EgressModeServiceManaged),
 	// 			},
 	// 			ProvisioningState: to.Ptr(armworkloadmanager.ProvisioningStateSucceeded),
+	// 			State: to.Ptr(armworkloadmanager.RuntimeStateReady),
+	// 			Ownership: to.Ptr(armworkloadmanager.RuntimeOwnershipCreated),
 	// 		},
 	// 	},
 	// }

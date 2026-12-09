@@ -10,7 +10,7 @@ import (
 )
 
 // Generated from example definition: 2026-11-01-preview/Capabilities_CreateOrUpdate_AgentSandbox.json
-func ExampleCapabilitiesClient_BeginCreateOrUpdate() {
+func ExampleCapabilitiesClient_BeginCreateOrUpdate_enableTheAgentSandboxCapability() {
 	cred, err := azidentity.NewDefaultAzureCredential(nil)
 	if err != nil {
 		log.Fatalf("failed to obtain a credential: %v", err)
@@ -21,8 +21,7 @@ func ExampleCapabilitiesClient_BeginCreateOrUpdate() {
 		log.Fatalf("failed to create client: %v", err)
 	}
 	poller, err := clientFactory.NewCapabilitiesClient().BeginCreateOrUpdate(ctx, "rg-workload", "managed-agents-prod", "agentSandbox", armworkloadmanager.Capability{
-		Location: to.Ptr("eastus2"),
-		Kind:     to.Ptr(armworkloadmanager.CapabilityKindAgentSandbox),
+		Kind: to.Ptr(armworkloadmanager.CapabilityKindAgentSandbox),
 		Properties: &armworkloadmanager.CapabilityProperties{
 			VersionPolicy: to.Ptr(armworkloadmanager.VersionPolicyServiceManaged),
 		},
@@ -42,12 +41,12 @@ func ExampleCapabilitiesClient_BeginCreateOrUpdate() {
 	// 		ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/capabilities/agentSandbox"),
 	// 		Name: to.Ptr("agentSandbox"),
 	// 		Type: to.Ptr("Microsoft.Compute/workloadSpaces/capabilities"),
-	// 		Location: to.Ptr("eastus2"),
 	// 		Kind: to.Ptr(armworkloadmanager.CapabilityKindAgentSandbox),
 	// 		Properties: &armworkloadmanager.CapabilityProperties{
 	// 			VersionPolicy: to.Ptr(armworkloadmanager.VersionPolicyServiceManaged),
-	// 			EffectiveVersion: to.Ptr("service-selected"),
 	// 			ProvisioningState: to.Ptr(armworkloadmanager.ProvisioningStateSucceeded),
+	// 			State: to.Ptr(armworkloadmanager.CapabilityStateReady),
+	// 			Message: to.Ptr("The AKS core profile is enabled. Workload runtime capacity and data-plane configuration are not verified by this operation."),
 	// 		},
 	// 	},
 	// }

@@ -37,7 +37,6 @@ func ExampleRuntimeBindingsClient_NewListByWorkloadSpacePager() {
 		// 				ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/runtimeBindings/kubernetes-default"),
 		// 				Name: to.Ptr("kubernetes-default"),
 		// 				Type: to.Ptr("Microsoft.Compute/workloadSpaces/runtimeBindings"),
-		// 				Location: to.Ptr("eastus2"),
 		// 				Kind: to.Ptr(armworkloadmanager.RuntimeBindingKindKubernetes),
 		// 				Properties: &armworkloadmanager.ManagedRuntimeBindingProperties{
 		// 					ProvisioningMode: to.Ptr(armworkloadmanager.RuntimeBindingProvisioningModeManaged),
@@ -45,6 +44,8 @@ func ExampleRuntimeBindingsClient_NewListByWorkloadSpacePager() {
 		// 						Offering: to.Ptr("Automatic"),
 		// 					},
 		// 					ProvisioningState: to.Ptr(armworkloadmanager.ProvisioningStateSucceeded),
+		// 					State: to.Ptr(armworkloadmanager.RuntimeStateReady),
+		// 					Ownership: to.Ptr(armworkloadmanager.RuntimeOwnershipCreated),
 		// 				},
 		// 			},
 		// 		},

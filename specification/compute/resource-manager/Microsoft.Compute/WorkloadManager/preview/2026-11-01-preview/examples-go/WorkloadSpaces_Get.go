@@ -37,6 +37,24 @@ func ExampleWorkloadSpacesClient_Get() {
 	// 		},
 	// 		Properties: &armworkloadmanager.WorkloadSpaceProperties{
 	// 			ProvisioningState: to.Ptr(armworkloadmanager.ProvisioningStateSucceeded),
+	// 			State: to.Ptr(armworkloadmanager.WorkloadSpaceStateReady),
+	// 			OperationStatus: &armworkloadmanager.AggregateOperationStatus{
+	// 				KubernetesBinding: &armworkloadmanager.DependencyStatus{
+	// 					State: to.Ptr(armworkloadmanager.DependencyStateSucceeded),
+	// 				},
+	// 				ServerlessBinding: &armworkloadmanager.DependencyStatus{
+	// 					State: to.Ptr(armworkloadmanager.DependencyStateSucceeded),
+	// 				},
+	// 				RuntimeLink: &armworkloadmanager.DependencyStatus{
+	// 					State: to.Ptr(armworkloadmanager.DependencyStateSucceeded),
+	// 				},
+	// 				Capabilities: []*armworkloadmanager.CapabilityDependencyStatus{
+	// 					{
+	// 						Name: to.Ptr("agentSandbox"),
+	// 						State: to.Ptr(armworkloadmanager.DependencyStateSucceeded),
+	// 					},
+	// 				},
+	// 			},
 	// 		},
 	// 	},
 	// }

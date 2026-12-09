@@ -40,6 +40,18 @@ func ExampleWorkloadSpacesClient_NewListByResourceGroupPager() {
 		// 				Location: to.Ptr("eastus2"),
 		// 				Properties: &armworkloadmanager.WorkloadSpaceProperties{
 		// 					ProvisioningState: to.Ptr(armworkloadmanager.ProvisioningStateSucceeded),
+		// 					State: to.Ptr(armworkloadmanager.WorkloadSpaceStatePendingConfiguration),
+		// 					OperationStatus: &armworkloadmanager.AggregateOperationStatus{
+		// 						KubernetesBinding: &armworkloadmanager.DependencyStatus{
+		// 							State: to.Ptr(armworkloadmanager.DependencyStateNotRequested),
+		// 						},
+		// 						ServerlessBinding: &armworkloadmanager.DependencyStatus{
+		// 							State: to.Ptr(armworkloadmanager.DependencyStateNotRequested),
+		// 						},
+		// 						RuntimeLink: &armworkloadmanager.DependencyStatus{
+		// 							State: to.Ptr(armworkloadmanager.DependencyStateNotRequested),
+		// 						},
+		// 					},
 		// 				},
 		// 			},
 		// 		},

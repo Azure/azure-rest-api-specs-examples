@@ -16,7 +16,6 @@ async function createAManagedKubernetesRuntimeBinding() {
     "managed-agents-prod",
     "kubernetes-default",
     {
-      location: "eastus2",
       kind: "Kubernetes",
       properties: { provisioningMode: "Managed", managedProfile: { offering: "Automatic" } },
     },

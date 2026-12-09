@@ -16,14 +16,11 @@ async function createAManagedServerlessContainerRuntimeBinding() {
     "managed-agents-prod",
     "serverless-default",
     {
-      location: "eastus2",
       kind: "ServerlessContainers",
       properties: {
         provisioningMode: "Managed",
         managedProfile: { provider: "ACI" },
-        identityProfile: {
-          executionIdentity: { provisioningMode: "ServiceManaged", scope: "SandboxGroup" },
-        },
+        networkProfile: { egressMode: "ServiceManaged" },
       },
     },
   );

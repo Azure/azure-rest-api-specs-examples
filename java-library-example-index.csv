@@ -8027,3 +8027,4 @@ id,name,language,tag,package,version,date_epoch,date
 8026,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/resourcehealth/armresourcehealth@v1.5.0,go,sdk/resourcemanager/resourcehealth/armresourcehealth/v1.5.0,sdk/resourcemanager/resourcehealth/armresourcehealth,v1.5.0,1796760112,12/08/2026
 8027,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/compute/armworkloadmanager@v0.2.0,go,sdk/resourcemanager/compute/armworkloadmanager/v0.2.0,sdk/resourcemanager/compute/armworkloadmanager,v0.2.0,1796756362,12/08/2026
 8028,azure-mgmt-compute@39.1.0,python,azure-mgmt-compute_39.1.0,azure-mgmt-compute,39.1.0,1796785770,12/09/2026
+8029,azure-mgmt-dataprotection@2.3.0,python,azure-mgmt-dataprotection_2.3.0,azure-mgmt-dataprotection,2.3.0,1796783784,12/09/2026

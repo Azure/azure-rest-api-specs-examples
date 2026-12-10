@@ -1,0 +1,19 @@
+
+/**
+ * Samples for LinkedStorageAccounts ListByWorkspace.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-03-01/LinkedStorageAccountsListByWorkspace.json
+     */
+    /**
+     * Sample code: Gets list of linked storage accounts on a workspace.
+     * 
+     * @param manager Entry point to LogAnalyticsManager.
+     */
+    public static void getsListOfLinkedStorageAccountsOnAWorkspace(
+        com.azure.resourcemanager.loganalytics.LogAnalyticsManager manager) {
+        manager.linkedStorageAccounts().listByWorkspace("mms-eus", "testLinkStorageAccountsWS",
+            com.azure.core.util.Context.NONE);
+    }
+}

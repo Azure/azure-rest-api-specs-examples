@@ -1,0 +1,18 @@
+
+/**
+ * Samples for Tables Get.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-03-01/TablesGet.json
+     */
+    /**
+     * Sample code: TablesGet.
+     * 
+     * @param manager Entry point to LogAnalyticsManager.
+     */
+    public static void tablesGet(com.azure.resourcemanager.loganalytics.LogAnalyticsManager manager) {
+        manager.tables().getWithResponse("oiautorest6685", "oiautorest6685", "table1_SRCH",
+            com.azure.core.util.Context.NONE);
+    }
+}

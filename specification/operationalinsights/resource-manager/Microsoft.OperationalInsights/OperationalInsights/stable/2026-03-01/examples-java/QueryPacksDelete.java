@@ -1,0 +1,18 @@
+
+/**
+ * Samples for QueryPacks Delete.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-03-01/QueryPacksDelete.json
+     */
+    /**
+     * Sample code: QueryPacksDelete.
+     * 
+     * @param manager Entry point to LogAnalyticsManager.
+     */
+    public static void queryPacksDelete(com.azure.resourcemanager.loganalytics.LogAnalyticsManager manager) {
+        manager.queryPacks().deleteByResourceGroupWithResponse("my-resource-group", "my-querypack",
+            com.azure.core.util.Context.NONE);
+    }
+}

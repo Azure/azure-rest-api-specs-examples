@@ -1,0 +1,25 @@
+
+import com.azure.resourcemanager.loganalytics.models.DataSourceType;
+import java.util.Arrays;
+
+/**
+ * Samples for LinkedStorageAccounts CreateOrUpdate.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-03-01/LinkedStorageAccountsCreate.json
+     */
+    /**
+     * Sample code: LinkedStorageAccountsCreate.
+     * 
+     * @param manager Entry point to LogAnalyticsManager.
+     */
+    public static void linkedStorageAccountsCreate(com.azure.resourcemanager.loganalytics.LogAnalyticsManager manager) {
+        manager.linkedStorageAccounts().define(DataSourceType.CUSTOM_LOGS)
+            .withExistingWorkspace("mms-eus", "testLinkStorageAccountsWS")
+            .withStorageAccountIds(Arrays.asList(
+                "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mms-eus/providers/Microsoft.Storage/storageAccounts/testStorageA",
+                "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/mms-eus/providers/Microsoft.Storage/storageAccounts/testStorageB"))
+            .create();
+    }
+}

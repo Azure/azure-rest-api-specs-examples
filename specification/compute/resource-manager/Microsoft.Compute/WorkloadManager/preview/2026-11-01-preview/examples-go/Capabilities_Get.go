@@ -31,12 +31,12 @@ func ExampleCapabilitiesClient_Get() {
 	// 		ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/capabilities/agentSandbox"),
 	// 		Name: to.Ptr("agentSandbox"),
 	// 		Type: to.Ptr("Microsoft.Compute/workloadSpaces/capabilities"),
-	// 		Location: to.Ptr("eastus2"),
 	// 		Kind: to.Ptr(armworkloadmanager.CapabilityKindAgentSandbox),
 	// 		Properties: &armworkloadmanager.CapabilityProperties{
 	// 			VersionPolicy: to.Ptr(armworkloadmanager.VersionPolicyServiceManaged),
-	// 			EffectiveVersion: to.Ptr("service-selected"),
 	// 			ProvisioningState: to.Ptr(armworkloadmanager.ProvisioningStateSucceeded),
+	// 			State: to.Ptr(armworkloadmanager.CapabilityStateReady),
+	// 			Message: to.Ptr("The AKS core profile is enabled. Workload runtime capacity and data-plane configuration are not verified by this operation."),
 	// 		},
 	// 	},
 	// }

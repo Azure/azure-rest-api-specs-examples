@@ -21,18 +21,14 @@ func ExampleRuntimeBindingsClient_BeginCreateOrUpdate_createAManagedServerlessCo
 		log.Fatalf("failed to create client: %v", err)
 	}
 	poller, err := clientFactory.NewRuntimeBindingsClient().BeginCreateOrUpdate(ctx, "rg-workload", "managed-agents-prod", "serverless-default", armworkloadmanager.RuntimeBinding{
-		Location: to.Ptr("eastus2"),
-		Kind:     to.Ptr(armworkloadmanager.RuntimeBindingKindServerlessContainers),
+		Kind: to.Ptr(armworkloadmanager.RuntimeBindingKindServerlessContainers),
 		Properties: &armworkloadmanager.ManagedRuntimeBindingProperties{
 			ProvisioningMode: to.Ptr(armworkloadmanager.RuntimeBindingProvisioningModeManaged),
 			ManagedProfile: &armworkloadmanager.ManagedRuntimeProfile{
 				Provider: to.Ptr("ACI"),
 			},
-			IdentityProfile: &armworkloadmanager.RuntimeIdentityProfile{
-				ExecutionIdentity: &armworkloadmanager.ServiceManagedExecutionIdentity{
-					ProvisioningMode: to.Ptr(armworkloadmanager.ExecutionIdentityProvisioningModeServiceManaged),
-					Scope:            to.Ptr(armworkloadmanager.ExecutionIdentityScopeSandboxGroup),
-				},
+			NetworkProfile: &armworkloadmanager.RuntimeNetworkProfile{
+				EgressMode: to.Ptr(armworkloadmanager.EgressModeServiceManaged),
 			},
 		},
 	}, nil)
@@ -51,14 +47,18 @@ func ExampleRuntimeBindingsClient_BeginCreateOrUpdate_createAManagedServerlessCo
 	// 		ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/runtimeBindings/serverless-default"),
 	// 		Name: to.Ptr("serverless-default"),
 	// 		Type: to.Ptr("Microsoft.Compute/workloadSpaces/runtimeBindings"),
-	// 		Location: to.Ptr("eastus2"),
 	// 		Kind: to.Ptr(armworkloadmanager.RuntimeBindingKindServerlessContainers),
 	// 		Properties: &armworkloadmanager.ManagedRuntimeBindingProperties{
 	// 			ProvisioningMode: to.Ptr(armworkloadmanager.RuntimeBindingProvisioningModeManaged),
 	// 			ManagedProfile: &armworkloadmanager.ManagedRuntimeProfile{
 	// 				Provider: to.Ptr("ACI"),
 	// 			},
+	// 			NetworkProfile: &armworkloadmanager.RuntimeNetworkProfile{
+	// 				EgressMode: to.Ptr(armworkloadmanager.EgressModeServiceManaged),
+	// 			},
 	// 			ProvisioningState: to.Ptr(armworkloadmanager.ProvisioningStateSucceeded),
+	// 			State: to.Ptr(armworkloadmanager.RuntimeStateReady),
+	// 			Ownership: to.Ptr(armworkloadmanager.RuntimeOwnershipCreated),
 	// 		},
 	// 	},
 	// }

@@ -21,7 +21,6 @@ func ExampleRuntimeLinksClient_BeginCreateOrUpdate_createARuntimeLinkBetweenKube
 		log.Fatalf("failed to create client: %v", err)
 	}
 	poller, err := clientFactory.NewRuntimeLinksClient().BeginCreateOrUpdate(ctx, "rg-workload", "managed-agents-prod", "default", armworkloadmanager.RuntimeLink{
-		Location: to.Ptr("eastus2"),
 		Properties: &armworkloadmanager.RuntimeLinkProperties{
 			OrchestratorBindingResourceID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/runtimeBindings/kubernetes-default"),
 			ExecutionBindingResourceID:    to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/runtimeBindings/serverless-default"),
@@ -46,7 +45,6 @@ func ExampleRuntimeLinksClient_BeginCreateOrUpdate_createARuntimeLinkBetweenKube
 	// 		ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/runtimeLinks/default"),
 	// 		Name: to.Ptr("default"),
 	// 		Type: to.Ptr("Microsoft.Compute/workloadSpaces/runtimeLinks"),
-	// 		Location: to.Ptr("eastus2"),
 	// 		Properties: &armworkloadmanager.RuntimeLinkProperties{
 	// 			OrchestratorBindingResourceID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/runtimeBindings/kubernetes-default"),
 	// 			ExecutionBindingResourceID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-workload/providers/Microsoft.Compute/workloadSpaces/managed-agents-prod/runtimeBindings/serverless-default"),
@@ -55,6 +53,7 @@ func ExampleRuntimeLinksClient_BeginCreateOrUpdate_createARuntimeLinkBetweenKube
 	// 				MaximumNodes: to.Ptr[int32](100),
 	// 			},
 	// 			ProvisioningState: to.Ptr(armworkloadmanager.ProvisioningStateSucceeded),
+	// 			State: to.Ptr(armworkloadmanager.RuntimeStatePending),
 	// 		},
 	// 	},
 	// }

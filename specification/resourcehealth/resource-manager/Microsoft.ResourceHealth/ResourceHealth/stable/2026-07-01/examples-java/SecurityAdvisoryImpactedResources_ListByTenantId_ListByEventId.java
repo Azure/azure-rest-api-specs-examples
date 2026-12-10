@@ -1,0 +1,19 @@
+
+/**
+ * Samples for SecurityAdvisoryImpactedResources ListByTenantIdAndEventId.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-07-01/SecurityAdvisoryImpactedResources_ListByTenantId_ListByEventId.json
+     */
+    /**
+     * Sample code: ListSecurityAdvisoryImpactedResourcesByTenantId.
+     * 
+     * @param manager Entry point to ResourceHealthManager.
+     */
+    public static void listSecurityAdvisoryImpactedResourcesByTenantId(
+        com.azure.resourcemanager.resourcehealth.ResourceHealthManager manager) {
+        manager.securityAdvisoryImpactedResources().listByTenantIdAndEventId("BC_1-FXZ", null,
+            com.azure.core.util.Context.NONE);
+    }
+}

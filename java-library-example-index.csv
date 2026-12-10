@@ -8036,3 +8036,4 @@ id,name,language,tag,package,version,date_epoch,date
 8035,"Azure.ResourceManager.ContainerRegistry,1.5.0-beta.5",dotnet,Azure.ResourceManager.ContainerRegistry_1.5.0-beta.5,Azure.ResourceManager.ContainerRegistry,1.5.0-beta.5,1796793207,12/09/2026
 8036,@azure/arm-compute@25.3.1,js,@azure/arm-compute_25.3.1,@azure/arm-compute,25.3.1,1796881171,12/10/2026
 8037,@azure/arm-resourcehealth@5.1.0,js,@azure/arm-resourcehealth_5.1.0,@azure/arm-resourcehealth,5.1.0,1796825850,12/09/2026
+8038,com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.3.0,java,com.azure.resourcemanager+azure-resourcemanager-loganalytics_2.3.0,com.azure.resourcemanager+azure-resourcemanager-loganalytics,2.3.0,1796898801,12/10/2026

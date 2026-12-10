@@ -8038,3 +8038,4 @@ id,name,language,tag,package,version,date_epoch,date
 8037,@azure/arm-resourcehealth@5.1.0,js,@azure/arm-resourcehealth_5.1.0,@azure/arm-resourcehealth,5.1.0,1796825850,12/09/2026
 8038,com.azure.resourcemanager:azure-resourcemanager-loganalytics:2.3.0,java,com.azure.resourcemanager+azure-resourcemanager-loganalytics_2.3.0,com.azure.resourcemanager+azure-resourcemanager-loganalytics,2.3.0,1796898801,12/10/2026
 8039,com.azure.resourcemanager:azure-resourcemanager-napsteromniagentapi:1.0.0,java,com.azure.resourcemanager+azure-resourcemanager-napsteromniagentapi_1.0.0,com.azure.resourcemanager+azure-resourcemanager-napsteromniagentapi,1.0.0,1796898757,12/10/2026
+8040,com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0,java,com.azure.resourcemanager+azure-resourcemanager-resourcehealth_1.1.0,com.azure.resourcemanager+azure-resourcemanager-resourcehealth,1.1.0,1796849900,12/09/2026

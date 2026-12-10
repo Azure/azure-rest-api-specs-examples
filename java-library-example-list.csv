@@ -472600,3 +472600,17 @@ id,file,release_id
 932900,specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights/stable/2026-03-01/examples-java/StorageInsightsDelete.java,8038
 932901,specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights/stable/2026-03-01/examples-java/WorkspacesListUsages.java,8038
 932902,specification/operationalinsights/resource-manager/Microsoft.OperationalInsights/OperationalInsights/stable/2026-03-01/examples-java/SummaryLogsStop.java,8038
+932903,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_Get_MaximumSet_Gen.java,8039
+932904,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_LinkSaaS_MaximumSet_Gen.java,8039
+932905,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_CreateOrUpdate_MaximumSet_Gen.java,8039
+932906,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_Delete_MaximumSet_Gen.java,8039
+932907,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_Update_MaximumSet_Gen.java,8039
+932908,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/SaaSOperationGroup_ActivateResource_MinimumSet_Gen.java,8039
+932909,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/SaaSOperationGroup_ActivateResource_MaximumSet_Gen.java,8039
+932910,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_ListBySubscription_MaximumSet_Gen.java,8039
+932911,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_ListBySubscription_MinimumSet_Gen.java,8039
+932912,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Operations_List_MaximumSet_Gen.java,8039
+932913,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Operations_List_MinimumSet_Gen.java,8039
+932914,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_LatestLinkedSaaS_MaximumSet_Gen.java,8039
+932915,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_ListByResourceGroup_MinimumSet_Gen.java,8039
+932916,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-java/Organizations_ListByResourceGroup_MaximumSet_Gen.java,8039

@@ -8041,3 +8041,11 @@ id,name,language,tag,package,version,date_epoch,date
 8040,com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0,java,com.azure.resourcemanager+azure-resourcemanager-resourcehealth_1.1.0,com.azure.resourcemanager+azure-resourcemanager-resourcehealth,1.1.0,1796849900,12/09/2026
 8041,com.azure.resourcemanager:azure-resourcemanager-netapp:2.7.0,java,com.azure.resourcemanager+azure-resourcemanager-netapp_2.7.0,com.azure.resourcemanager+azure-resourcemanager-netapp,2.7.0,1796848584,12/09/2026
 8042,"Azure.ResourceManager.ApplicationInsights,1.2.0-beta.1",dotnet,Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1,Azure.ResourceManager.ApplicationInsights,1.2.0-beta.1,1796872843,12/10/2026
+8043,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/batch/armbatch/v5@v5.0.0,go,sdk/resourcemanager/batch/armbatch/v5.0.0,sdk/resourcemanager/batch/armbatch,v5.0.0,1796959532,12/11/2026
+8044,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/appnetwork/armappnetwork@v1.0.0,go,sdk/resourcemanager/appnetwork/armappnetwork/v1.0.0,sdk/resourcemanager/appnetwork/armappnetwork,v1.0.0,1796935304,12/10/2026
+8045,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerinstance/armcontainerinstance/v4@v4.0.0,go,sdk/resourcemanager/containerinstance/armcontainerinstance/v4.0.0,sdk/resourcemanager/containerinstance/armcontainerinstance,v4.0.0,1796925826,12/10/2026
+8046,@azure/arm-appnetwork@1.0.0,js,@azure/arm-appnetwork_1.0.0,@azure/arm-appnetwork,1.0.0,1796950271,12/11/2026
+8047,@azure/arm-netapp@26.1.0,js,@azure/arm-netapp_26.1.0,@azure/arm-netapp,26.1.0,1796930009,12/10/2026
+8048,azure-mgmt-netapp@19.1.0,python,azure-mgmt-netapp_19.1.0,azure-mgmt-netapp,19.1.0,1796933196,12/10/2026
+8049,azure-mgmt-containerinstance@12.0.0,python,azure-mgmt-containerinstance_12.0.0,azure-mgmt-containerinstance,12.0.0,1796926091,12/10/2026
+8050,"Azure.ResourceManager.DesktopVirtualization,1.4.0-beta.2",dotnet,Azure.ResourceManager.DesktopVirtualization_1.4.0-beta.2,Azure.ResourceManager.DesktopVirtualization,1.4.0-beta.2,1796979362,12/11/2026

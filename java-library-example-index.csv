@@ -8041,3 +8041,4 @@ id,name,language,tag,package,version,date_epoch,date
 8040,com.azure.resourcemanager:azure-resourcemanager-resourcehealth:1.1.0,java,com.azure.resourcemanager+azure-resourcemanager-resourcehealth_1.1.0,com.azure.resourcemanager+azure-resourcemanager-resourcehealth,1.1.0,1796849900,12/09/2026
 8041,com.azure.resourcemanager:azure-resourcemanager-netapp:2.7.0,java,com.azure.resourcemanager+azure-resourcemanager-netapp_2.7.0,com.azure.resourcemanager+azure-resourcemanager-netapp,2.7.0,1796848584,12/09/2026
 8042,"Azure.ResourceManager.ApplicationInsights,1.2.0-beta.1",dotnet,Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1,Azure.ResourceManager.ApplicationInsights,1.2.0-beta.1,1796872843,12/10/2026
+8043,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/batch/armbatch/v5@v5.0.0,go,sdk/resourcemanager/batch/armbatch/v5.0.0,sdk/resourcemanager/batch/armbatch,v5.0.0,1796959532,12/11/2026

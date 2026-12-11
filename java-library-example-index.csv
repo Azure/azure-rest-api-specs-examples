@@ -8045,3 +8045,4 @@ id,name,language,tag,package,version,date_epoch,date
 8044,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/appnetwork/armappnetwork@v1.0.0,go,sdk/resourcemanager/appnetwork/armappnetwork/v1.0.0,sdk/resourcemanager/appnetwork/armappnetwork,v1.0.0,1796935304,12/10/2026
 8045,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerinstance/armcontainerinstance/v4@v4.0.0,go,sdk/resourcemanager/containerinstance/armcontainerinstance/v4.0.0,sdk/resourcemanager/containerinstance/armcontainerinstance,v4.0.0,1796925826,12/10/2026
 8046,@azure/arm-appnetwork@1.0.0,js,@azure/arm-appnetwork_1.0.0,@azure/arm-appnetwork,1.0.0,1796950271,12/11/2026
+8047,@azure/arm-netapp@26.1.0,js,@azure/arm-netapp_26.1.0,@azure/arm-netapp,26.1.0,1796930009,12/10/2026

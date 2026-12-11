@@ -1,0 +1,17 @@
+
+/**
+ * Samples for Tables ListByWorkspace.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-03-01/TablesList.json
+     */
+    /**
+     * Sample code: TablesListByWorkspace.
+     * 
+     * @param manager Entry point to LogAnalyticsManager.
+     */
+    public static void tablesListByWorkspace(com.azure.resourcemanager.loganalytics.LogAnalyticsManager manager) {
+        manager.tables().listByWorkspace("oiautorest6685", "oiautorest6685", com.azure.core.util.Context.NONE);
+    }
+}

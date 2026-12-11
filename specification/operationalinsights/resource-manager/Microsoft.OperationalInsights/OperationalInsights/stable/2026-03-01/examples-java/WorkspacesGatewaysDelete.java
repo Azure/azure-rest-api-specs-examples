@@ -1,0 +1,18 @@
+
+/**
+ * Samples for Gateways Delete.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-03-01/WorkspacesGatewaysDelete.json
+     */
+    /**
+     * Sample code: DeleteGateways.
+     * 
+     * @param manager Entry point to LogAnalyticsManager.
+     */
+    public static void deleteGateways(com.azure.resourcemanager.loganalytics.LogAnalyticsManager manager) {
+        manager.gateways().deleteWithResponse("OIAutoRest5123", "aztest5048", "00000000-0000-0000-0000-000000000000",
+            com.azure.core.util.Context.NONE);
+    }
+}

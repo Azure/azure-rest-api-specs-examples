@@ -8050,3 +8050,4 @@ id,name,language,tag,package,version,date_epoch,date
 8049,azure-mgmt-containerinstance@12.0.0,python,azure-mgmt-containerinstance_12.0.0,azure-mgmt-containerinstance,12.0.0,1796926091,12/10/2026
 8050,"Azure.ResourceManager.DesktopVirtualization,1.4.0-beta.2",dotnet,Azure.ResourceManager.DesktopVirtualization_1.4.0-beta.2,Azure.ResourceManager.DesktopVirtualization,1.4.0-beta.2,1796979362,12/11/2026
 8051,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/netapp/armnetapp/v12@v12.0.1,go,sdk/resourcemanager/netapp/armnetapp/v12.0.1,sdk/resourcemanager/netapp/armnetapp,v12.0.1,1797018221,12/11/2026
+8052,@azure/arm-containerinstance@11.0.0,js,@azure/arm-containerinstance_11.0.0,@azure/arm-containerinstance,11.0.0,1797005554,12/11/2026

@@ -8061,3 +8061,4 @@ id,name,language,tag,package,version,date_epoch,date
 8060,com.azure.resourcemanager:azure-resourcemanager-cosmos:2.56.2,java,com.azure.resourcemanager+azure-resourcemanager-cosmos_2.56.2,com.azure.resourcemanager+azure-resourcemanager-cosmos,2.56.2,1797094978,12/12/2026
 8061,com.azure.resourcemanager:azure-resourcemanager-appservice:2.57.2,java,com.azure.resourcemanager+azure-resourcemanager-appservice_2.57.2,com.azure.resourcemanager+azure-resourcemanager-appservice,2.57.2,1797094964,12/12/2026
 8062,com.azure.resourcemanager:azure-resourcemanager-sql:2.55.2,java,com.azure.resourcemanager+azure-resourcemanager-sql_2.55.2,com.azure.resourcemanager+azure-resourcemanager-sql,2.55.2,1797094937,12/12/2026
+8063,com.azure.resourcemanager:azure-resourcemanager-compute:2.63.3,java,com.azure.resourcemanager+azure-resourcemanager-compute_2.63.3,com.azure.resourcemanager+azure-resourcemanager-compute,2.63.3,1797094923,12/12/2026

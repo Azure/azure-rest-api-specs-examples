@@ -67,7 +67,7 @@ public final class Main {
             .withOsType(OperatingSystemTypes.LINUX)
             .withVolumes(Arrays.asList(new Volume().withName("volume1")
                 .withAzureFile(new AzureFileVolume().withShareName("shareName").withStorageAccountName("accountName")
-                    .withUserAssignedIdentityClientId("00000000-0000-0000-0000-000000000000")),
+                    .withUserManagedIdentityClientId("00000000-0000-0000-0000-000000000000")),
                 new Volume().withName("volume2")
                     .withEmptyDir(SerializerFactory.createDefaultManagementSerializerAdapter().deserialize("{}",
                         Object.class, SerializerEncoding.JSON)),

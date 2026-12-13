@@ -8054,3 +8054,4 @@ id,name,language,tag,package,version,date_epoch,date
 8053,com.azure.resourcemanager:azure-resourcemanager-containerinstance:2.56.0,java,com.azure.resourcemanager+azure-resourcemanager-containerinstance_2.56.0,com.azure.resourcemanager+azure-resourcemanager-containerinstance,2.56.0,1797008429,12/11/2026
 8054,com.azure.resourcemanager:azure-resourcemanager-search:2.56.1,java,com.azure.resourcemanager+azure-resourcemanager-search_2.56.1,com.azure.resourcemanager+azure-resourcemanager-search,2.56.1,1797095130,12/12/2026
 8055,com.azure.resourcemanager:azure-resourcemanager-cdn:2.55.2,java,com.azure.resourcemanager+azure-resourcemanager-cdn_2.55.2,com.azure.resourcemanager+azure-resourcemanager-cdn,2.55.2,1797095117,12/12/2026
+8056,com.azure.resourcemanager:azure-resourcemanager-trafficmanager:2.55.2,java,com.azure.resourcemanager+azure-resourcemanager-trafficmanager_2.55.2,com.azure.resourcemanager+azure-resourcemanager-trafficmanager,2.55.2,1797095089,12/12/2026

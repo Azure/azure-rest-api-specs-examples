@@ -473656,3 +473656,17 @@ id,file,release_id
 938088,specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/preview/2026-07-29-preview/examples-go/CertificateObjectLocalRulestack_Get_MinimumSet_Gen.go,8069
 938089,specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/preview/2026-07-29-preview/examples-go/CertificateObjectLocalRulestack_ListByLocalRulestacks_MaximumSet_Gen.go,8069
 938090,specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/preview/2026-07-29-preview/examples-go/CertificateObjectLocalRulestack_ListByLocalRulestacks_MinimumSet_Gen.go,8069
+938091,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/SaaSOperationGroup_ActivateResource_MaximumSet_Gen.go,8070
+938092,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/SaaSOperationGroup_ActivateResource_MinimumSet_Gen.go,8070
+938093,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Operations_List_MaximumSet_Gen.go,8070
+938094,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Operations_List_MinimumSet_Gen.go,8070
+938095,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_CreateOrUpdate_MaximumSet_Gen.go,8070
+938096,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_Delete_MaximumSet_Gen.go,8070
+938097,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_LinkSaaS_MaximumSet_Gen.go,8070
+938098,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_Update_MaximumSet_Gen.go,8070
+938099,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_Get_MaximumSet_Gen.go,8070
+938100,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_LatestLinkedSaaS_MaximumSet_Gen.go,8070
+938101,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_ListByResourceGroup_MaximumSet_Gen.go,8070
+938102,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_ListByResourceGroup_MinimumSet_Gen.go,8070
+938103,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_ListBySubscription_MaximumSet_Gen.go,8070
+938104,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-go/Organizations_ListBySubscription_MinimumSet_Gen.go,8070

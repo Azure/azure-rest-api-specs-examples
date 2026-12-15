@@ -474635,3 +474635,17 @@ id,file,release_id
 939067,specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/preview/2026-07-29-preview/examples-js/PrefixListGlobalRulestack_Delete_MinimumSet_Gen.js,8075
 939068,specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/preview/2026-07-29-preview/examples-js/CertificateObjectLocalRulestack_Get_MaximumSet_Gen.js,8075
 939069,specification/paloaltonetworks/resource-manager/PaloAltoNetworks.Cloudngfw/Cloudngfw/preview/2026-07-29-preview/examples-js/CertificateObjectLocalRulestack_Get_MinimumSet_Gen.js,8075
+939070,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_ListBySubscription_MaximumSet_Gen.js,8076
+939071,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_ListBySubscription_MinimumSet_Gen.js,8076
+939072,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_LatestLinkedSaaS_MaximumSet_Gen.js,8076
+939073,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_Delete_MaximumSet_Gen.js,8076
+939074,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_CreateOrUpdate_MaximumSet_Gen.js,8076
+939075,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Operations_List_MaximumSet_Gen.js,8076
+939076,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Operations_List_MinimumSet_Gen.js,8076
+939077,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_Update_MaximumSet_Gen.js,8076
+939078,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_Get_MaximumSet_Gen.js,8076
+939079,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/SaaSOperationGroup_ActivateResource_MaximumSet_Gen.js,8076
+939080,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/SaaSOperationGroup_ActivateResource_MinimumSet_Gen.js,8076
+939081,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_ListByResourceGroup_MaximumSet_Gen.js,8076
+939082,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_ListByResourceGroup_MinimumSet_Gen.js,8076
+939083,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-js/Organizations_LinkSaaS_MaximumSet_Gen.js,8076

@@ -8078,3 +8078,4 @@ id,name,language,tag,package,version,date_epoch,date
 8077,@azure/arm-networkcloud@2.1.0-beta.1,js,@azure/arm-networkcloud_2.1.0-beta.1,@azure/arm-networkcloud,2.1.0-beta.1,1797320403,12/15/2026
 8078,@azure/arm-netapp@26.2.0-beta.1,js,@azure/arm-netapp_26.2.0-beta.1,@azure/arm-netapp,26.2.0-beta.1,1797311476,12/15/2026
 8079,@azure/arm-batch@12.0.0,js,@azure/arm-batch_12.0.0,@azure/arm-batch,12.0.0,1797280052,12/14/2026
+8080,azure-mgmt-azurestackhci@8.3.0,python,azure-mgmt-azurestackhci_8.3.0,azure-mgmt-azurestackhci,8.3.0,1797336146,12/15/2026

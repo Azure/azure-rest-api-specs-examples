@@ -8072,3 +8072,4 @@ id,name,language,tag,package,version,date_epoch,date
 8071,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/netapp/armnetapp/v13@v13.0.0-beta.1,go,sdk/resourcemanager/netapp/armnetapp/v13.0.0-beta.1,sdk/resourcemanager/netapp/armnetapp,v13.0.0-beta.1,1797311616,12/15/2026
 8072,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/networkcloud/armnetworkcloud/v2@v2.1.0-beta.1,go,sdk/resourcemanager/networkcloud/armnetworkcloud/v2.1.0-beta.1,sdk/resourcemanager/networkcloud/armnetworkcloud,v2.1.0-beta.1,1797309639,12/15/2026
 8073,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/managednetworkfabric/armmanagednetworkfabric/v3@v3.0.0-beta.1,go,sdk/resourcemanager/managednetworkfabric/armmanagednetworkfabric/v3.0.0-beta.1,sdk/resourcemanager/managednetworkfabric/armmanagednetworkfabric,v3.0.0-beta.1,1797307102,12/15/2026
+8074,@azure/arm-azurestackhci@4.3.0,js,@azure/arm-azurestackhci_4.3.0,@azure/arm-azurestackhci,4.3.0,1797331794,12/15/2026

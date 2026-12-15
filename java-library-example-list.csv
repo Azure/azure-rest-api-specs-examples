@@ -475249,3 +475249,17 @@ id,file,release_id
 939681,specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI/stable/2027-01-01/examples-python/ClusterJobs_CreateOrUpdate_ConfigureSdnIntegration_Enable.py,8080
 939682,specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI/stable/2027-01-01/examples-python/ValidateOwnershipVouchers_ByResourceGroup.py,8080
 939683,specification/azurestackhci/resource-manager/Microsoft.AzureStackHCI/StackHCI/stable/2027-01-01/examples-python/ListUpdates.py,8080
+939684,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_ListByResourceGroup_MaximumSet_Gen.py,8081
+939685,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_LinkSaaS_MaximumSet_Gen.py,8081
+939686,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_Get_MaximumSet_Gen.py,8081
+939687,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_ListBySubscription_MinimumSet_Gen.py,8081
+939688,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_Update_MaximumSet_Gen.py,8081
+939689,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/SaaSOperationGroup_ActivateResource_MinimumSet_Gen.py,8081
+939690,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_ListByResourceGroup_MinimumSet_Gen.py,8081
+939691,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_LatestLinkedSaaS_MaximumSet_Gen.py,8081
+939692,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_CreateOrUpdate_MaximumSet_Gen.py,8081
+939693,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_ListBySubscription_MaximumSet_Gen.py,8081
+939694,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Operations_List_MaximumSet_Gen.py,8081
+939695,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Organizations_Delete_MaximumSet_Gen.py,8081
+939696,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/Operations_List_MinimumSet_Gen.py,8081
+939697,specification/napster/resource-manager/Napster.CompanionAPI/stable/2026-08-11/examples-python/SaaSOperationGroup_ActivateResource_MaximumSet_Gen.py,8081

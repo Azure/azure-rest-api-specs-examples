@@ -8075,3 +8075,4 @@ id,name,language,tag,package,version,date_epoch,date
 8074,@azure/arm-azurestackhci@4.3.0,js,@azure/arm-azurestackhci_4.3.0,@azure/arm-azurestackhci,4.3.0,1797331794,12/15/2026
 8075,@azure/arm-paloaltonetworksngfw@2.0.0-beta.2,js,@azure/arm-paloaltonetworksngfw_2.0.0-beta.2,@azure/arm-paloaltonetworksngfw,2.0.0-beta.2,1797330118,12/15/2026
 8076,@azure/arm-napsteromniagentapi@1.0.0,js,@azure/arm-napsteromniagentapi_1.0.0,@azure/arm-napsteromniagentapi,1.0.0,1797329941,12/15/2026
+8077,@azure/arm-networkcloud@2.1.0-beta.1,js,@azure/arm-networkcloud_2.1.0-beta.1,@azure/arm-networkcloud,2.1.0-beta.1,1797320403,12/15/2026

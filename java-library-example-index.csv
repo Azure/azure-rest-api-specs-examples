@@ -8081,3 +8081,4 @@ id,name,language,tag,package,version,date_epoch,date
 8080,azure-mgmt-azurestackhci@8.3.0,python,azure-mgmt-azurestackhci_8.3.0,azure-mgmt-azurestackhci,8.3.0,1797336146,12/15/2026
 8081,azure-mgmt-napsteromniagentapi@1.0.0,python,azure-mgmt-napsteromniagentapi_1.0.0,azure-mgmt-napsteromniagentapi,1.0.0,1797325572,12/15/2026
 8082,azure-mgmt-paloaltonetworksngfw@2.0.0b3,python,azure-mgmt-paloaltonetworksngfw_2.0.0b3,azure-mgmt-paloaltonetworksngfw,2.0.0b3,1797325534,12/15/2026
+8083,azure-mgmt-loganalytics@14.1.0,python,azure-mgmt-loganalytics_14.1.0,azure-mgmt-loganalytics,14.1.0,1797325500,12/15/2026

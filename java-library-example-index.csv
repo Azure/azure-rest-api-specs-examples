@@ -8066,3 +8066,4 @@ id,name,language,tag,package,version,date_epoch,date
 8065,com.azure.resourcemanager:azure-resourcemanager-keyvault:2.57.2,java,com.azure.resourcemanager+azure-resourcemanager-keyvault_2.57.2,com.azure.resourcemanager+azure-resourcemanager-keyvault,2.57.2,1797094881,12/12/2026
 8066,com.azure.resourcemanager:azure-resourcemanager-storage:2.60.2,java,com.azure.resourcemanager+azure-resourcemanager-storage_2.60.2,com.azure.resourcemanager+azure-resourcemanager-storage,2.60.2,1797094852,12/12/2026
 8067,com.azure.resourcemanager:azure-resourcemanager-resources:2.56.2,java,com.azure.resourcemanager+azure-resourcemanager-resources_2.56.2,com.azure.resourcemanager+azure-resourcemanager-resources,2.56.2,1797094838,12/12/2026
+8068,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/azurestackhci/armazurestackhci/v3@v3.3.0,go,sdk/resourcemanager/azurestackhci/armazurestackhci/v3.3.0,sdk/resourcemanager/azurestackhci/armazurestackhci,v3.3.0,1797332335,12/15/2026

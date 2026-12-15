@@ -8076,3 +8076,4 @@ id,name,language,tag,package,version,date_epoch,date
 8075,@azure/arm-paloaltonetworksngfw@2.0.0-beta.2,js,@azure/arm-paloaltonetworksngfw_2.0.0-beta.2,@azure/arm-paloaltonetworksngfw,2.0.0-beta.2,1797330118,12/15/2026
 8076,@azure/arm-napsteromniagentapi@1.0.0,js,@azure/arm-napsteromniagentapi_1.0.0,@azure/arm-napsteromniagentapi,1.0.0,1797329941,12/15/2026
 8077,@azure/arm-networkcloud@2.1.0-beta.1,js,@azure/arm-networkcloud_2.1.0-beta.1,@azure/arm-networkcloud,2.1.0-beta.1,1797320403,12/15/2026
+8078,@azure/arm-netapp@26.2.0-beta.1,js,@azure/arm-netapp_26.2.0-beta.1,@azure/arm-netapp,26.2.0-beta.1,1797311476,12/15/2026

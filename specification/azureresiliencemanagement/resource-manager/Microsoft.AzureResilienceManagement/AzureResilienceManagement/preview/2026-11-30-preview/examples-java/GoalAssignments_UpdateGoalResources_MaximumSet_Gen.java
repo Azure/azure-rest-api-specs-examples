@@ -1,0 +1,39 @@
+
+import com.azure.resourcemanager.resiliencemanagement.fluent.models.GoalResourceInner;
+import com.azure.resourcemanager.resiliencemanagement.models.AttestationState;
+import com.azure.resourcemanager.resiliencemanagement.models.ExclusionState;
+import com.azure.resourcemanager.resiliencemanagement.models.GoalResourceProperties;
+import com.azure.resourcemanager.resiliencemanagement.models.ResiliencyProperties;
+import com.azure.resourcemanager.resiliencemanagement.models.UpdateGoalResourceRequest;
+import java.util.Arrays;
+
+/**
+ * Samples for GoalAssignments UpdateGoalResources.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-11-30-preview/GoalAssignments_UpdateGoalResources_MaximumSet_Gen.json
+     */
+    /**
+     * Sample code: GoalAssignments_UpdateGoalResources_MaximumSet.
+     * 
+     * @param manager Entry point to ResilienceManagementManager.
+     */
+    public static void goalAssignmentsUpdateGoalResourcesMaximumSet(
+        com.azure.resourcemanager.resiliencemanagement.ResilienceManagementManager manager) {
+        manager.goalAssignments().updateGoalResources("sg1", "ga1", new UpdateGoalResourceRequest().withResources(
+            Arrays.asList(new GoalResourceInner().withProperties(new GoalResourceProperties().withResourceArmId(
+                "/subscriptions/12345678-1234-1234-1234-123456789012/resourceGroups/MyResourceGroup/providers/Microsoft.Compute/virtualMachines/MyVirtualMachine")
+                .withZonalResiliency(new ResiliencyProperties().withGoalParticipation(ExclusionState.EXCLUDED)
+                    .withAttestationStatus(AttestationState.MANUALLY_ATTESTED))
+                .withRegionalResiliency(new ResiliencyProperties().withGoalParticipation(ExclusionState.EXCLUDED)
+                    .withAttestationStatus(AttestationState.MANUALLY_ATTESTED))),
+                new GoalResourceInner().withProperties(new GoalResourceProperties().withResourceArmId(
+                    "/subscriptions/12345678-1234-1234-1234-123456789012/resourceGroups/MyResourceGroup/providers/Microsoft.Compute/virtualMachines/MyVirtualMachine1")
+                    .withZonalResiliency(new ResiliencyProperties().withGoalParticipation(ExclusionState.EXCLUDED)
+                        .withAttestationStatus(AttestationState.MANUALLY_ATTESTED))
+                    .withRegionalResiliency(new ResiliencyProperties().withGoalParticipation(ExclusionState.EXCLUDED)
+                        .withAttestationStatus(AttestationState.MANUALLY_ATTESTED))))),
+            com.azure.core.util.Context.NONE);
+    }
+}

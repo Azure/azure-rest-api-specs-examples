@@ -8084,3 +8084,4 @@ id,name,language,tag,package,version,date_epoch,date
 8083,azure-mgmt-loganalytics@14.1.0,python,azure-mgmt-loganalytics_14.1.0,azure-mgmt-loganalytics,14.1.0,1797325500,12/15/2026
 8084,azure-mgmt-resource-deploymentstacks@1.0.1,python,azure-mgmt-resource-deploymentstacks_1.0.1,azure-mgmt-resource-deploymentstacks,1.0.1,1797320009,12/15/2026
 8085,azure-mgmt-networkcloud@3.1.0b1,python,azure-mgmt-networkcloud_3.1.0b1,azure-mgmt-networkcloud,3.1.0b1,1797309416,12/15/2026
+8086,com.azure.resourcemanager:azure-resourcemanager-netapp:2.8.0-beta.1,java,com.azure.resourcemanager+azure-resourcemanager-netapp_2.8.0-beta.1,com.azure.resourcemanager+azure-resourcemanager-netapp,2.8.0-beta.1,1797354328,12/15/2026

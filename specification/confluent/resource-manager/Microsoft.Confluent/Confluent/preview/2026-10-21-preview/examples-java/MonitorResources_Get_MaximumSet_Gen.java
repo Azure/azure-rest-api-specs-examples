@@ -1,0 +1,18 @@
+
+/**
+ * Samples for MonitorResources Get.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-10-21-preview/MonitorResources_Get_MaximumSet_Gen.json
+     */
+    /**
+     * Sample code: MonitorResources_Get_MaximumSet.
+     * 
+     * @param manager Entry point to ConfluentManager.
+     */
+    public static void monitorResourcesGetMaximumSet(com.azure.resourcemanager.confluent.ConfluentManager manager) {
+        manager.monitorResources().getWithResponse("rgconfluent", "myOrganization", "productionLogs",
+            com.azure.core.util.Context.NONE);
+    }
+}

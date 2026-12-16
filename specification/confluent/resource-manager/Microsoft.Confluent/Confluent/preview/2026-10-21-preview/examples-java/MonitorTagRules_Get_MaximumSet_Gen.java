@@ -1,0 +1,18 @@
+
+/**
+ * Samples for MonitorTagRules Get.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-10-21-preview/MonitorTagRules_Get_MaximumSet_Gen.json
+     */
+    /**
+     * Sample code: MonitorTagRules_Get_MaximumSet.
+     * 
+     * @param manager Entry point to ConfluentManager.
+     */
+    public static void monitorTagRulesGetMaximumSet(com.azure.resourcemanager.confluent.ConfluentManager manager) {
+        manager.monitorTagRules().getWithResponse("rgconfluent", "myOrganization", "productionLogs", "logRules",
+            com.azure.core.util.Context.NONE);
+    }
+}

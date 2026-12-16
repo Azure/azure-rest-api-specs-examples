@@ -1,0 +1,71 @@
+
+import com.azure.resourcemanager.desktopvirtualization.models.AgentUpdatePatchProperties;
+import com.azure.resourcemanager.desktopvirtualization.models.AllowRDPShortPathWithPrivateLink;
+import com.azure.resourcemanager.desktopvirtualization.models.DayOfWeek;
+import com.azure.resourcemanager.desktopvirtualization.models.DirectUDP;
+import com.azure.resourcemanager.desktopvirtualization.models.HostPool;
+import com.azure.resourcemanager.desktopvirtualization.models.LoadBalancerType;
+import com.azure.resourcemanager.desktopvirtualization.models.MaintenanceWindowPatchProperties;
+import com.azure.resourcemanager.desktopvirtualization.models.ManagedPrivateUDP;
+import com.azure.resourcemanager.desktopvirtualization.models.PersonalDesktopAssignmentType;
+import com.azure.resourcemanager.desktopvirtualization.models.PublicUDP;
+import com.azure.resourcemanager.desktopvirtualization.models.RegistrationInfoPatch;
+import com.azure.resourcemanager.desktopvirtualization.models.RegistrationTokenOperation;
+import com.azure.resourcemanager.desktopvirtualization.models.RelayUDP;
+import com.azure.resourcemanager.desktopvirtualization.models.SessionHostComponentUpdateType;
+import com.azure.resourcemanager.desktopvirtualization.models.SsoSecretType;
+import java.time.OffsetDateTime;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * Samples for HostPools Update.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/HostPools_Update.json
+     */
+    /**
+     * Sample code: HostPools_Update.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void
+        hostPoolsUpdate(com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        HostPool resource = manager.hostPools()
+            .getByResourceGroupWithResponse("resourceGroup1", "hostPool1", com.azure.core.util.Context.NONE).getValue();
+        resource.update().withTags(mapOf("tag1", "value1", "tag2", "value2")).withFriendlyName("friendly")
+            .withDescription("des1").withMaxSessionLimit(999999)
+            .withPersonalDesktopAssignmentType(PersonalDesktopAssignmentType.AUTOMATIC)
+            .withLoadBalancerType(LoadBalancerType.BREADTH_FIRST)
+            .withRegistrationInfo(
+                new RegistrationInfoPatch().withExpirationTime(OffsetDateTime.parse("2020-10-01T15:01:54.9571247Z"))
+                    .withRegistrationTokenOperation(RegistrationTokenOperation.UPDATE))
+            .withVmTemplate("{json:json}").withSsoadfsAuthority("https://adfs").withSsoClientId("client")
+            .withSsoClientSecretKeyVaultPath("https://keyvault/secret").withSsoSecretType(SsoSecretType.SHARED_KEY)
+            .withStartVMOnConnect(false)
+            .withAgentUpdate(
+                new AgentUpdatePatchProperties().withType(SessionHostComponentUpdateType.SCHEDULED)
+                    .withUseSessionHostLocalTime(false).withMaintenanceWindowTimeZone("Alaskan Standard Time")
+                    .withMaintenanceWindows(Arrays.asList(
+                        new MaintenanceWindowPatchProperties().withHour(7).withDayOfWeek(DayOfWeek.FRIDAY),
+                        new MaintenanceWindowPatchProperties().withHour(8).withDayOfWeek(DayOfWeek.SATURDAY))))
+            .withManagedPrivateUDP(ManagedPrivateUDP.ENABLED).withDirectUDP(DirectUDP.ENABLED)
+            .withPublicUDP(PublicUDP.ENABLED).withRelayUDP(RelayUDP.ENABLED)
+            .withAllowRDPShortPathWithPrivateLink(AllowRDPShortPathWithPrivateLink.ENABLED)
+            .withConditionalRdpProperty("drivestoredirect:s:*:AuthContext:c1").apply();
+    }
+
+    // Use "Map.of" if available
+    @SuppressWarnings("unchecked")
+    private static <T> Map<String, T> mapOf(Object... inputs) {
+        Map<String, T> map = new HashMap<>();
+        for (int i = 0; i < inputs.length; i += 2) {
+            String key = (String) inputs[i];
+            T value = (T) inputs[i + 1];
+            map.put(key, value);
+        }
+        return map;
+    }
+}

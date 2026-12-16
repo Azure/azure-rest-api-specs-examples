@@ -1,0 +1,30 @@
+
+import com.azure.resourcemanager.desktopvirtualization.models.Application;
+import com.azure.resourcemanager.desktopvirtualization.models.CommandLineSetting;
+import com.azure.resourcemanager.desktopvirtualization.models.RemoteApplicationType;
+import com.azure.resourcemanager.desktopvirtualization.models.ShortcutsExtension;
+
+/**
+ * Samples for Applications Update.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/Applications_Update.json
+     */
+    /**
+     * Sample code: Applications_Update.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void
+        applicationsUpdate(com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        Application resource = manager.applications()
+            .getWithResponse("resourceGroup1", "applicationGroup1", "application1", com.azure.core.util.Context.NONE)
+            .getValue();
+        resource.update().withDescription("des1").withFriendlyName("friendly").withFilePath("path")
+            .withCommandLineSetting(CommandLineSetting.ALLOW).withCommandLineArguments("arguments")
+            .withShowInPortal(true).withIconPath("icon").withIconIndex(1)
+            .withApplicationType(RemoteApplicationType.IN_BUILT)
+            .withShortcutsExtension(new ShortcutsExtension().withPutShortcutOnDesktop(true)).apply();
+    }
+}

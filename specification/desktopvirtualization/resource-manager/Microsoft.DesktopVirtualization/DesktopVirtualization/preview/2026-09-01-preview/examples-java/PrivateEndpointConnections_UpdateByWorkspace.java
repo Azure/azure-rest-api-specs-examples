@@ -1,0 +1,27 @@
+
+import com.azure.resourcemanager.desktopvirtualization.fluent.models.PrivateEndpointConnectionWithSystemDataInner;
+import com.azure.resourcemanager.desktopvirtualization.models.PrivateEndpointServiceConnectionStatus;
+import com.azure.resourcemanager.desktopvirtualization.models.PrivateLinkServiceConnectionState;
+
+/**
+ * Samples for PrivateEndpointConnections UpdateByWorkspace.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/PrivateEndpointConnections_UpdateByWorkspace.json
+     */
+    /**
+     * Sample code: PrivateEndpointConnections_UpdateByWorkspace.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void privateEndpointConnectionsUpdateByWorkspace(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.privateEndpointConnections().updateByWorkspaceWithResponse("resourceGroup1", "workspace1",
+            "workspace1.377103f1-5179-4bdf-8556-4cdd3207cc5b",
+            new PrivateEndpointConnectionWithSystemDataInner().withPrivateLinkServiceConnectionState(
+                new PrivateLinkServiceConnectionState().withStatus(PrivateEndpointServiceConnectionStatus.APPROVED)
+                    .withDescription("Approved by admin@contoso.com").withActionsRequired("None")),
+            com.azure.core.util.Context.NONE);
+    }
+}

@@ -1,0 +1,18 @@
+
+/**
+ * Samples for HostPools ListRegistrationTokens.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/HostPools_ListRegistrationTokens.json
+     */
+    /**
+     * Sample code: HostPools_ListRegistrationTokens.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void hostPoolsListRegistrationTokens(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.hostPools().listRegistrationTokens("resourceGroup1", "hostPool1", com.azure.core.util.Context.NONE);
+    }
+}

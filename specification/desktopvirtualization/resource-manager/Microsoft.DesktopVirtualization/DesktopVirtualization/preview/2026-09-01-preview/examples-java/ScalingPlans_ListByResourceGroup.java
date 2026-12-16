@@ -1,0 +1,18 @@
+
+/**
+ * Samples for ScalingPlans ListByResourceGroup.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/ScalingPlans_ListByResourceGroup.json
+     */
+    /**
+     * Sample code: ScalingPlans_ListByResourceGroup.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void scalingPlansListByResourceGroup(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.scalingPlans().listByResourceGroup("resourceGroup1", 10, true, 0, com.azure.core.util.Context.NONE);
+    }
+}

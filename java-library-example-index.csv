@@ -8086,3 +8086,4 @@ id,name,language,tag,package,version,date_epoch,date
 8085,azure-mgmt-networkcloud@3.1.0b1,python,azure-mgmt-networkcloud_3.1.0b1,azure-mgmt-networkcloud,3.1.0b1,1797309416,12/15/2026
 8086,com.azure.resourcemanager:azure-resourcemanager-netapp:2.8.0-beta.1,java,com.azure.resourcemanager+azure-resourcemanager-netapp_2.8.0-beta.1,com.azure.resourcemanager+azure-resourcemanager-netapp,2.8.0-beta.1,1797354328,12/15/2026
 8087,com.azure.resourcemanager:azure-resourcemanager-resiliencemanagement:1.1.0-beta.1,java,com.azure.resourcemanager+azure-resourcemanager-resiliencemanagement_1.1.0-beta.1,com.azure.resourcemanager+azure-resourcemanager-resiliencemanagement,1.1.0-beta.1,1797335225,12/15/2026
+8088,com.azure.resourcemanager:azure-resourcemanager-managedops:1.0.0-beta.3,java,com.azure.resourcemanager+azure-resourcemanager-managedops_1.0.0-beta.3,com.azure.resourcemanager+azure-resourcemanager-managedops,1.0.0-beta.3,1797334577,12/15/2026

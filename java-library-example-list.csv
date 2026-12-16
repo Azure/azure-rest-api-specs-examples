@@ -476025,3 +476025,9 @@ id,file,release_id
 940490,specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement/preview/2026-11-30-preview/examples-java/Drills_Update_MaximumSet_Gen.java,8087
 940491,specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement/preview/2026-11-30-preview/examples-java/Enrollments_List_MaximumSet_Gen.java,8087
 940492,specification/azureresiliencemanagement/resource-manager/Microsoft.AzureResilienceManagement/AzureResilienceManagement/preview/2026-11-30-preview/examples-java/Drills_Start_MaximumSet_Gen.java,8087
+940493,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-java/ManagedOps_CreateOrUpdate.java,8088
+940494,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-java/ManagedOps_List.java,8088
+940495,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-java/ManagedOps_Get.java,8088
+940496,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-java/ManagedOps_Delete.java,8088
+940497,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-java/Operations_List.java,8088
+940498,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-java/ManagedOps_Update.java,8088

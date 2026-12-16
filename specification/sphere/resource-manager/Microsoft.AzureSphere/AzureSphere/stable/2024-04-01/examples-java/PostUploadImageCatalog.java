@@ -1,0 +1,22 @@
+
+import com.azure.resourcemanager.sphere.fluent.models.ImageInner;
+import com.azure.resourcemanager.sphere.models.ImageProperties;
+
+/**
+ * Samples for Catalogs UploadImage.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2024-04-01/PostUploadImageCatalog.json
+     */
+    /**
+     * Sample code: Catalogs_UploadImage.
+     * 
+     * @param manager Entry point to AzureSphereManager.
+     */
+    public static void catalogsUploadImage(com.azure.resourcemanager.sphere.AzureSphereManager manager) {
+        manager.catalogs().uploadImage("MyResourceGroup1", "MyCatalog1",
+            new ImageInner().withProperties(new ImageProperties().withImage("bXliYXNlNjRzdHJpbmc=")),
+            com.azure.core.util.Context.NONE);
+    }
+}

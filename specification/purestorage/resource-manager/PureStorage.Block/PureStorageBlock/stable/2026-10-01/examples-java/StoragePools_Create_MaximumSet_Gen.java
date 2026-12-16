@@ -1,0 +1,48 @@
+
+import com.azure.resourcemanager.purestorageblock.models.ManagedServiceIdentity;
+import com.azure.resourcemanager.purestorageblock.models.ManagedServiceIdentityType;
+import com.azure.resourcemanager.purestorageblock.models.StoragePoolProperties;
+import com.azure.resourcemanager.purestorageblock.models.UserAssignedIdentity;
+import com.azure.resourcemanager.purestorageblock.models.VnetInjection;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * Samples for StoragePools Create.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-10-01/StoragePools_Create_MaximumSet_Gen.json
+     */
+    /**
+     * Sample code: StoragePools_Create.
+     * 
+     * @param manager Entry point to PureStorageBlockManager.
+     */
+    public static void storagePoolsCreate(com.azure.resourcemanager.purestorageblock.PureStorageBlockManager manager) {
+        manager.storagePools().define("storagepool-01").withRegion("eastus").withExistingResourceGroup("rgpurestorage")
+            .withTags(mapOf("environment", "production"))
+            .withProperties(new StoragePoolProperties().withAvailabilityZone("1").withVnetInjection(new VnetInjection()
+                .withSubnetId(
+                    "/subscriptions/11111111-1111-1111-1111-111111111111/resourceGroups/rgpurestorage/providers/Microsoft.Network/virtualNetworks/vnet-01/subnets/subnet-01")
+                .withVnetId(
+                    "/subscriptions/11111111-1111-1111-1111-111111111111/resourceGroups/rgpurestorage/providers/Microsoft.Network/virtualNetworks/vnet-01"))
+                .withProvisionedBandwidthMbPerSec(17L).withReservationResourceId(
+                    "/subscriptions/11111111-1111-1111-1111-111111111111/resourceGroups/rgpurestorage/providers/PureStorage.Block/reservations/reservation-01"))
+            .withIdentity(new ManagedServiceIdentity().withType(ManagedServiceIdentityType.NONE)
+                .withUserAssignedIdentities(mapOf("identity-01", new UserAssignedIdentity())))
+            .create();
+    }
+
+    // Use "Map.of" if available
+    @SuppressWarnings("unchecked")
+    private static <T> Map<String, T> mapOf(Object... inputs) {
+        Map<String, T> map = new HashMap<>();
+        for (int i = 0; i < inputs.length; i += 2) {
+            String key = (String) inputs[i];
+            T value = (T) inputs[i + 1];
+            map.put(key, value);
+        }
+        return map;
+    }
+}

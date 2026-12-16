@@ -1,0 +1,20 @@
+
+/**
+ * Samples for RecoveryPointFromDppCrossTenantVault Get.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file:
+     * 2026-08-31-preview/CrossTenantVaultMappingOperations/RecoveryPointFromDppCrossTenantVault_Get.json
+     */
+    /**
+     * Sample code: Get a recovery point from a cross-tenant vault.
+     * 
+     * @param manager Entry point to DataProtectionManager.
+     */
+    public static void
+        getARecoveryPointFromACrossTenantVault(com.azure.resourcemanager.dataprotection.DataProtectionManager manager) {
+        manager.recoveryPointFromDppCrossTenantVaults().getWithResponse("000pikumar", "PratikPrivatePreviewVault1",
+            "sampleCrossTenantMapping", "testInstance1", "hardcodedRP", com.azure.core.util.Context.NONE);
+    }
+}

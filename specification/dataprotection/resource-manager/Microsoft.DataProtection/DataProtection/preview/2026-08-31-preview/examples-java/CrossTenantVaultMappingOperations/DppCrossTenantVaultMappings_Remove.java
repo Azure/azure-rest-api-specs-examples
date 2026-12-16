@@ -1,0 +1,19 @@
+
+/**
+ * Samples for DppCrossTenantVaultMappings Remove.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-08-31-preview/CrossTenantVaultMappingOperations/DppCrossTenantVaultMappings_Remove.json
+     */
+    /**
+     * Sample code: Remove a cross-tenant vault mapping.
+     * 
+     * @param manager Entry point to DataProtectionManager.
+     */
+    public static void
+        removeACrossTenantVaultMapping(com.azure.resourcemanager.dataprotection.DataProtectionManager manager) {
+        manager.dppCrossTenantVaultMappings().removeWithResponse("000pikumar", "PratikPrivatePreviewVault1",
+            "sampleCrossTenantMapping", null, com.azure.core.util.Context.NONE);
+    }
+}

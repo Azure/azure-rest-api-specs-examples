@@ -1,0 +1,28 @@
+
+import com.azure.resourcemanager.datatransfer.models.CommonTransferFlowStatus;
+import com.azure.resourcemanager.datatransfer.models.DataClassType;
+import com.azure.resourcemanager.datatransfer.models.ListTransferFlowsByPipelineRequestBody;
+import com.azure.resourcemanager.datatransfer.models.ListTransferFlowsRequestBody;
+import java.util.Arrays;
+
+/**
+ * Samples for Pipelines ListTransferFlows.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-29-preview/listTransferFlowsByPipeline.json
+     */
+    /**
+     * Sample code: Lists the storage and messaging transfer flows that use a pipeline.
+     * 
+     * @param manager Entry point to DataTransferManager.
+     */
+    public static void listsTheStorageAndMessagingTransferFlowsThatUseAPipeline(
+        com.azure.resourcemanager.datatransfer.DataTransferManager manager) {
+        manager.pipelines().listTransferFlows("testRG", "testPipeline",
+            new ListTransferFlowsByPipelineRequestBody()
+                .withFlows(new ListTransferFlowsRequestBody().withStatus(CommonTransferFlowStatus.ENABLED)
+                    .withDataClassTypes(Arrays.asList(DataClassType.FILES, DataClassType.MESSAGING))),
+            com.azure.core.util.Context.NONE);
+    }
+}

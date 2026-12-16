@@ -1,0 +1,19 @@
+
+/**
+ * Samples for StorageTransferFlows LinkRemoteFlow.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-29-preview/linkRemoteFlowStorageTransferFlow.json
+     */
+    /**
+     * Sample code: Links the storage transfer flow to its remote storage transfer flow.
+     * 
+     * @param manager Entry point to DataTransferManager.
+     */
+    public static void linksTheStorageTransferFlowToItsRemoteStorageTransferFlow(
+        com.azure.resourcemanager.datatransfer.DataTransferManager manager) {
+        manager.storageTransferFlows().linkRemoteFlow("testRG", "testStorageTransferFlow",
+            com.azure.core.util.Context.NONE);
+    }
+}

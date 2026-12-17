@@ -1,0 +1,36 @@
+
+import com.azure.resourcemanager.confluent.models.MonitorResource;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * Samples for MonitorResources Update.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-10-21-preview/MonitorResources_Update_MaximumSet_Gen.json
+     */
+    /**
+     * Sample code: MonitorResources_Update_MaximumSet.
+     * 
+     * @param manager Entry point to ConfluentManager.
+     */
+    public static void monitorResourcesUpdateMaximumSet(com.azure.resourcemanager.confluent.ConfluentManager manager) {
+        MonitorResource resource = manager.monitorResources()
+            .getWithResponse("rgconfluent", "myOrganization", "productionLogs", com.azure.core.util.Context.NONE)
+            .getValue();
+        resource.update().withTags(mapOf("environment", "staging")).apply();
+    }
+
+    // Use "Map.of" if available
+    @SuppressWarnings("unchecked")
+    private static <T> Map<String, T> mapOf(Object... inputs) {
+        Map<String, T> map = new HashMap<>();
+        for (int i = 0; i < inputs.length; i += 2) {
+            String key = (String) inputs[i];
+            T value = (T) inputs[i + 1];
+            map.put(key, value);
+        }
+        return map;
+    }
+}

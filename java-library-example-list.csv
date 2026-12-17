@@ -477457,3 +477457,9 @@ id,file,release_id
 941922,specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor/stable/2026-04-01/examples-go/FrontdoorRulesEngineDelete.go,8106
 941923,specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor/stable/2026-04-01/examples-go/FrontdoorRulesEngineGet.go,8106
 941924,specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor/stable/2026-04-01/examples-go/FrontdoorRulesEngineList.go,8106
+941925,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-go/ManagedOps_CreateOrUpdate.go,8107
+941926,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-go/ManagedOps_Delete.go,8107
+941927,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-go/ManagedOps_Update.go,8107
+941928,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-go/ManagedOps_Get.go,8107
+941929,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-go/ManagedOps_List.go,8107
+941930,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-go/Operations_List.go,8107

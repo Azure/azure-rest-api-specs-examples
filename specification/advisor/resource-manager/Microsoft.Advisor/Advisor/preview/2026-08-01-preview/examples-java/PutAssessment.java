@@ -1,0 +1,18 @@
+
+/**
+ * Samples for Assessments Put.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-08-01-preview/PutAssessment.json
+     */
+    /**
+     * Sample code: PutAssessment.
+     * 
+     * @param manager Entry point to AdvisorManager.
+     */
+    public static void putAssessment(com.azure.resourcemanager.advisor.AdvisorManager manager) {
+        manager.assessments().define("assessment1").withWorkloadId("f72b7134-800f-4f1b-a5bd-691e2140c7d5")
+            .withTypeId("23513bdb-e8a2-4f0b-8b6b-191ee1f52d34").withLocale("en-us").create();
+    }
+}

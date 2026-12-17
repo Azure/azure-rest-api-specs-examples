@@ -1,0 +1,19 @@
+
+/**
+ * Samples for ScalingPlanPersonalSchedules Delete.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/ScalingPlanPersonalSchedules_Delete.json
+     */
+    /**
+     * Sample code: ScalingPlanPersonalSchedules_Delete.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void scalingPlanPersonalSchedulesDelete(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.scalingPlanPersonalSchedules().deleteWithResponse("resourceGroup1", "scalingPlan1",
+            "scalingPlanScheduleWeekdays1", com.azure.core.util.Context.NONE);
+    }
+}

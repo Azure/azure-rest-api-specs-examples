@@ -1,0 +1,18 @@
+
+/**
+ * Samples for ApplicationGroups List.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/ApplicationGroups_ListBySubscription.json
+     */
+    /**
+     * Sample code: ApplicationGroup_List.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void
+        applicationGroupList(com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.applicationGroups().list("applicationGroupType eq 'RailApplication'", com.azure.core.util.Context.NONE);
+    }
+}

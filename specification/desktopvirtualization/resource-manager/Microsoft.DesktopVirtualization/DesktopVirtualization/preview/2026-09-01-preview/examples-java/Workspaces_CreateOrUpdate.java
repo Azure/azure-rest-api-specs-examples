@@ -1,0 +1,37 @@
+
+import com.azure.resourcemanager.desktopvirtualization.models.DeploymentScope;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * Samples for Workspaces CreateOrUpdate.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/Workspaces_CreateOrUpdate.json
+     */
+    /**
+     * Sample code: Workspace_Create.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void
+        workspaceCreate(com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.workspaces().define("workspace1").withRegion("centralus").withExistingResourceGroup("resourceGroup1")
+            .withTags(mapOf("tag1", "value1", "tag2", "value2")).withDescription("des1").withFriendlyName("friendly")
+            .withOboTenantId("CD48BF6F-60D9-44CD-AB66-039D89C2E995").withDeploymentScope(DeploymentScope.GEOGRAPHICAL)
+            .create();
+    }
+
+    // Use "Map.of" if available
+    @SuppressWarnings("unchecked")
+    private static <T> Map<String, T> mapOf(Object... inputs) {
+        Map<String, T> map = new HashMap<>();
+        for (int i = 0; i < inputs.length; i += 2) {
+            String key = (String) inputs[i];
+            T value = (T) inputs[i + 1];
+            map.put(key, value);
+        }
+        return map;
+    }
+}

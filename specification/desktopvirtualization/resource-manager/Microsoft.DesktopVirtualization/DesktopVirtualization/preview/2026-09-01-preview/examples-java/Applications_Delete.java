@@ -1,0 +1,19 @@
+
+/**
+ * Samples for Applications Delete.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/Applications_Delete.json
+     */
+    /**
+     * Sample code: Applications_Delete.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void
+        applicationsDelete(com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.applications().deleteWithResponse("resourceGroup1", "applicationGroup1", "application1",
+            com.azure.core.util.Context.NONE);
+    }
+}

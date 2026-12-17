@@ -1,0 +1,20 @@
+
+/**
+ * Samples for UserSessions ListByHostPool.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/UserSessions_ListByHostPool.json
+     */
+    /**
+     * Sample code: UserSession_ListByHostPool.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void userSessionListByHostPool(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.userSessions().listByHostPool("resourceGroup1", "hostPool1",
+            "userPrincipalName eq 'user1@microsoft.com' and state eq 'active'", 10, true, 0,
+            com.azure.core.util.Context.NONE);
+    }
+}

@@ -1,0 +1,19 @@
+
+/**
+ * Samples for Desktops Get.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/Desktops_Get.json
+     */
+    /**
+     * Sample code: Desktops_Get.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void
+        desktopsGet(com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.desktops().getWithResponse("resourceGroup1", "applicationGroup1", "SessionDesktop",
+            com.azure.core.util.Context.NONE);
+    }
+}

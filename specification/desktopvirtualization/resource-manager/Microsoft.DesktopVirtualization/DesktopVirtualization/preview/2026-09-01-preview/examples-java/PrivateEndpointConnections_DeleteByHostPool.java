@@ -1,0 +1,19 @@
+
+/**
+ * Samples for PrivateEndpointConnections DeleteByHostPool.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/PrivateEndpointConnections_DeleteByHostPool.json
+     */
+    /**
+     * Sample code: PrivateEndpointConnections_DeleteByHostPool.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void privateEndpointConnectionsDeleteByHostPool(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.privateEndpointConnections().deleteByHostPoolWithResponse("resourceGroup1", "hostPool1",
+            "hostPool1.377103f1-5179-4bdf-8556-4cdd3207cc5b", com.azure.core.util.Context.NONE);
+    }
+}

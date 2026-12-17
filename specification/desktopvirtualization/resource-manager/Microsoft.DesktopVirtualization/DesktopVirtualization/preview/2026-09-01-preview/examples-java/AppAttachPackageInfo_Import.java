@@ -1,0 +1,24 @@
+
+import com.azure.resourcemanager.desktopvirtualization.models.AppAttachPackageArchitectures;
+import com.azure.resourcemanager.desktopvirtualization.models.ImportPackageInfoRequest;
+
+/**
+ * Samples for AppAttachPackageInfo ImportMethod.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/AppAttachPackageInfo_Import.json
+     */
+    /**
+     * Sample code: AppAttachPackageInfo_Import.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void appAttachPackageInfoImport(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.appAttachPackageInfoes()
+            .importMethod("resourceGroup1", "hostpool1", new ImportPackageInfoRequest()
+                .withPath("https://url.com/imagePath").withPackageArchitecture(AppAttachPackageArchitectures.X64),
+                com.azure.core.util.Context.NONE);
+    }
+}

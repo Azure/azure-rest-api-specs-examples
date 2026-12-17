@@ -1,0 +1,55 @@
+
+import com.azure.resourcemanager.desktopvirtualization.models.AppAttachPackage;
+import com.azure.resourcemanager.desktopvirtualization.models.AppAttachPackageInfoProperties;
+import com.azure.resourcemanager.desktopvirtualization.models.AppAttachPackagePatchProperties;
+import com.azure.resourcemanager.desktopvirtualization.models.FailHealthCheckOnStagingFailure;
+import com.azure.resourcemanager.desktopvirtualization.models.MsixPackageApplications;
+import com.azure.resourcemanager.desktopvirtualization.models.MsixPackageDependencies;
+import java.time.OffsetDateTime;
+import java.util.Arrays;
+
+/**
+ * Samples for AppAttachPackage Update.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/AppAttachPackage_Update.json
+     */
+    /**
+     * Sample code: AppAttachPackage_Update.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void
+        appAttachPackageUpdate(com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        AppAttachPackage resource = manager.appAttachPackages()
+            .getByResourceGroupWithResponse("resourceGroup1", "msixpackagefullname", com.azure.core.util.Context.NONE)
+            .getValue();
+        resource.update()
+            .withProperties(
+                new AppAttachPackagePatchProperties()
+                    .withImage(new AppAttachPackageInfoProperties().withPackageAlias("msixpackagealias")
+                        .withImagePath("imagepath").withPackageName("MsixPackageName")
+                        .withPackageFamilyName("MsixPackage_FamilyName").withPackageFullName("MsixPackage_FullName")
+                        .withDisplayName("displayname").withPackageRelativePath("packagerelativepath")
+                        .withIsRegularRegistration(false).withIsActive(false)
+                        .withPackageDependencies(Arrays.asList(new MsixPackageDependencies()
+                            .withDependencyName("MsixPackage_Dependency_Name")
+                            .withPublisher("MsixPackage_Dependency_Publisher").withMinVersion("packageDep_version")))
+                        .withVersion("packageversion")
+                        .withLastUpdated(OffsetDateTime.parse("2008-09-22T14:01:54.9571247Z"))
+                        .withPackageApplications(Arrays.asList(new MsixPackageApplications().withAppId("AppId")
+                            .withDescription("PackageApplicationDescription").withAppUserModelId("AppUserModelId")
+                            .withFriendlyName("FriendlyName").withIconImageName("Iconimagename")
+                            .withRawIcon("VGhpcyBpcyBhIHN0cmluZyB0byBoYXNo".getBytes())
+                            .withRawPng("VGhpcyBpcyBhIHN0cmluZyB0byBoYXNo".getBytes())))
+                        .withCertificateName("certName")
+                        .withCertificateExpiry(OffsetDateTime.parse("2023-01-02T17:18:19.1234567Z")))
+                    .withHostPoolReferences(Arrays.asList(
+                        "/subscriptions/d15725f7-6577-4a8c-95f1-3da903b42364/resourcegroups/charlesk-southcentralus/providers/Microsoft.DesktopVirtualization/hostPool/hp1",
+                        "/subscriptions/d15725f7-6577-4a8c-95f1-3da903b42364/resourcegroups/charlesk-southcentralus/providers/Microsoft.DesktopVirtualization/hostPool/hp2"))
+                    .withKeyVaultUrl("fakeTokenPlaceholder")
+                    .withFailHealthCheckOnStagingFailure(FailHealthCheckOnStagingFailure.DO_NOT_FAIL))
+            .apply();
+    }
+}

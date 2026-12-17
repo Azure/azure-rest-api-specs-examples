@@ -1,0 +1,19 @@
+
+/**
+ * Samples for SessionHosts RetryProvisioning.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/SessionHost_RetryProvisioning_Post.json
+     */
+    /**
+     * Sample code: SessionHosts_RetryProvisioning_Post.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void sessionHostsRetryProvisioningPost(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.sessionHosts().retryProvisioningWithResponse("resourceGroup1", "hostPool1",
+            "sessionHost1.microsoft.com", com.azure.core.util.Context.NONE);
+    }
+}

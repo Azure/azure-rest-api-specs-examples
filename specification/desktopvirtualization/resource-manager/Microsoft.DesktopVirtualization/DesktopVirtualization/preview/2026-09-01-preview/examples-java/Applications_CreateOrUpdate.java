@@ -1,0 +1,26 @@
+
+import com.azure.resourcemanager.desktopvirtualization.models.CommandLineSetting;
+import com.azure.resourcemanager.desktopvirtualization.models.ShortcutsExtension;
+
+/**
+ * Samples for Applications CreateOrUpdate.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/Applications_CreateOrUpdate.json
+     */
+    /**
+     * Sample code: Applications_CreateOrUpdate.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void applicationsCreateOrUpdate(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.applications().define("application1")
+            .withExistingApplicationGroup("resourceGroup1", "applicationGroup1")
+            .withCommandLineSetting(CommandLineSetting.ALLOW).withDescription("des1").withFriendlyName("friendly")
+            .withFilePath("path").withShortcutsExtension(new ShortcutsExtension().withPutShortcutOnDesktop(true))
+            .withCommandLineArguments("arguments").withShowInPortal(true).withIconPath("icon").withIconIndex(1)
+            .create();
+    }
+}

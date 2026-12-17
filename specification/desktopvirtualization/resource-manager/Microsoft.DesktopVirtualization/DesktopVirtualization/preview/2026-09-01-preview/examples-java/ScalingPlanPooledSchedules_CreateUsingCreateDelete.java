@@ -1,0 +1,40 @@
+
+import com.azure.resourcemanager.desktopvirtualization.models.CreateDeleteProperties;
+import com.azure.resourcemanager.desktopvirtualization.models.DayOfWeek;
+import com.azure.resourcemanager.desktopvirtualization.models.ScalingMethodType;
+import com.azure.resourcemanager.desktopvirtualization.models.SessionHostLoadBalancingAlgorithm;
+import com.azure.resourcemanager.desktopvirtualization.models.Time;
+import java.util.Arrays;
+
+/**
+ * Samples for ScalingPlanPooledSchedules Create.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/ScalingPlanPooledSchedules_CreateUsingCreateDelete.json
+     */
+    /**
+     * Sample code: ScalingPlanPooledSchedules_CreateUsingCreateDelete.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void scalingPlanPooledSchedulesCreateUsingCreateDelete(
+        com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.scalingPlanPooledSchedules().define("scalingPlanScheduleWeekdays1")
+            .withExistingScalingPlan("resourceGroup1", "scalingPlan1")
+            .withDaysOfWeek(Arrays
+                .asList(DayOfWeek.MONDAY, DayOfWeek.TUESDAY, DayOfWeek.WEDNESDAY, DayOfWeek.THURSDAY, DayOfWeek.FRIDAY))
+            .withScalingMethod(ScalingMethodType.CREATE_DELETE_POWER_MANAGE)
+            .withCreateDelete(new CreateDeleteProperties().withRampUpMaximumHostPoolSize(10)
+                .withRampUpMinimumHostPoolSize(5).withRampDownMaximumHostPoolSize(7).withRampDownMinimumHostPoolSize(2))
+            .withRampUpStartTime(new Time().withHour(6).withMinute(0))
+            .withRampUpLoadBalancingAlgorithm(SessionHostLoadBalancingAlgorithm.DEPTH_FIRST)
+            .withRampUpCapacityThresholdPct(80).withPeakStartTime(new Time().withHour(8).withMinute(0))
+            .withPeakLoadBalancingAlgorithm(SessionHostLoadBalancingAlgorithm.BREADTH_FIRST)
+            .withRampDownStartTime(new Time().withHour(18).withMinute(0))
+            .withRampDownLoadBalancingAlgorithm(SessionHostLoadBalancingAlgorithm.DEPTH_FIRST)
+            .withRampDownCapacityThresholdPct(50).withRampDownForceLogoffUsers(true).withRampDownWaitTimeMinutes(30)
+            .withRampDownNotificationMessage("message").withOffPeakStartTime(new Time().withHour(20).withMinute(0))
+            .withOffPeakLoadBalancingAlgorithm(SessionHostLoadBalancingAlgorithm.DEPTH_FIRST).create();
+    }
+}

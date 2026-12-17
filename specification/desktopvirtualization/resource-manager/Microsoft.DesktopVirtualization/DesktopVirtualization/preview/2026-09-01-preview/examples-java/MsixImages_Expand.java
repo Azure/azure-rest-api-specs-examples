@@ -1,0 +1,21 @@
+
+import com.azure.resourcemanager.desktopvirtualization.models.MsixImageUri;
+
+/**
+ * Samples for MsixImages Expand.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-09-01-preview/MsixImages_Expand.json
+     */
+    /**
+     * Sample code: MsixImages_Expand.
+     * 
+     * @param manager Entry point to DesktopVirtualizationManager.
+     */
+    public static void
+        msixImagesExpand(com.azure.resourcemanager.desktopvirtualization.DesktopVirtualizationManager manager) {
+        manager.msixImages().expand("resourceGroup1", "hostpool1",
+            new MsixImageUri().withUri("https://url.com/imagePath"), com.azure.core.util.Context.NONE);
+    }
+}

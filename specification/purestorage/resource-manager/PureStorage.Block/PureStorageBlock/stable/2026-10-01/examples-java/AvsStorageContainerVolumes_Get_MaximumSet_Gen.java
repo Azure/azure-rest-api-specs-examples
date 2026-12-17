@@ -1,0 +1,19 @@
+
+/**
+ * Samples for AvsStorageContainerVolumes Get.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-10-01/AvsStorageContainerVolumes_Get_MaximumSet_Gen.json
+     */
+    /**
+     * Sample code: AvsStorageContainerVolumes_Get.
+     * 
+     * @param manager Entry point to PureStorageBlockManager.
+     */
+    public static void
+        avsStorageContainerVolumesGet(com.azure.resourcemanager.purestorageblock.PureStorageBlockManager manager) {
+        manager.avsStorageContainerVolumes().getWithResponse("rgpurestorage", "storagepool-01", "container-01",
+            "a1b2c3d4-e5f6", com.azure.core.util.Context.NONE);
+    }
+}

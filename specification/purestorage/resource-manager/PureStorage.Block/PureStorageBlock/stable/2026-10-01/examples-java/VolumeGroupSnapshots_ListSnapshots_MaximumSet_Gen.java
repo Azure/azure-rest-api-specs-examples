@@ -1,0 +1,23 @@
+
+import com.azure.resourcemanager.purestorageblock.models.VolumeGroupSnapshotListRequest;
+
+/**
+ * Samples for VolumeGroupSnapshots ListSnapshots.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-10-01/VolumeGroupSnapshots_ListSnapshots_MaximumSet_Gen.json
+     */
+    /**
+     * Sample code: VolumeGroupSnapshots_ListSnapshots.
+     * 
+     * @param manager Entry point to PureStorageBlockManager.
+     */
+    public static void
+        volumeGroupSnapshotsListSnapshots(com.azure.resourcemanager.purestorageblock.PureStorageBlockManager manager) {
+        manager.volumeGroupSnapshots().listSnapshotsWithResponse(
+            "rgpurestorage", "storagepool-01", "volumegroup-01", new VolumeGroupSnapshotListRequest()
+                .withFilter("substringof('snapshot', name)").withOrderby("name asc").withTop(10).withSkip(0),
+            com.azure.core.util.Context.NONE);
+    }
+}

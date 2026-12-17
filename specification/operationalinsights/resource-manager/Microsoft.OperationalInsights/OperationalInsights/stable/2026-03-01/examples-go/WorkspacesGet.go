@@ -1,0 +1,58 @@
+package armoperationalinsights_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/operationalinsights/armoperationalinsights/v3"
+)
+
+// Generated from example definition: 2026-03-01/WorkspacesGet.json
+func ExampleWorkspacesClient_Get() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armoperationalinsights.NewClientFactory("00000000-0000-0000-0000-000000000000", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	res, err := clientFactory.NewWorkspacesClient().Get(ctx, "oiautorest6685", "oiautorest6685", nil)
+	if err != nil {
+		log.Fatalf("failed to finish the request: %v", err)
+	}
+	// You could use response here. We use blank identifier for just demo purposes.
+	_ = res
+	// If the HTTP response code is 200 as defined in example definition, your response structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+	// res = armoperationalinsights.WorkspacesClientGetResponse{
+	// 	Workspace: armoperationalinsights.Workspace{
+	// 		Name: to.Ptr("oiautorest6685"),
+	// 		Type: to.Ptr("Microsoft.OperationalInsights/workspaces"),
+	// 		ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourcegroups/oiautorest6685/providers/microsoft.operationalinsights/workspaces/oiautorest6685"),
+	// 		Location: to.Ptr("eastus"),
+	// 		Properties: &armoperationalinsights.WorkspaceProperties{
+	// 			CustomerID: to.Ptr("5b02755b-5bf4-430c-9487-45502a2a7e62"),
+	// 			Failover: &armoperationalinsights.WorkspaceFailoverProperties{
+	// 				LastModifiedDate: to.Ptr(time.Date(2020, time.July, 5, 7, 35, 51, 0, time.UTC)),
+	// 				State: to.Ptr(armoperationalinsights.WorkspaceFailoverStateActive),
+	// 			},
+	// 			ProvisioningState: to.Ptr(armoperationalinsights.WorkspaceEntityStatusSucceeded),
+	// 			PublicNetworkAccessForIngestion: to.Ptr(armoperationalinsights.PublicNetworkAccessTypeEnabled),
+	// 			PublicNetworkAccessForQuery: to.Ptr(armoperationalinsights.PublicNetworkAccessTypeEnabled),
+	// 			Replication: &armoperationalinsights.WorkspaceReplicationProperties{
+	// 				CreatedDate: to.Ptr(time.Date(2020, time.July, 4, 7, 35, 51, 0, time.UTC)),
+	// 				Enabled: to.Ptr(true),
+	// 				LastModifiedDate: to.Ptr(time.Date(2020, time.July, 4, 7, 35, 51, 0, time.UTC)),
+	// 				Location: to.Ptr("westus3"),
+	// 				ProvisioningState: to.Ptr(armoperationalinsights.WorkspaceReplicationStateSucceeded),
+	// 			},
+	// 			RetentionInDays: to.Ptr[int32](30),
+	// 			SKU: &armoperationalinsights.WorkspaceSKU{
+	// 				Name: to.Ptr(armoperationalinsights.WorkspaceSKUNameEnumPerGB2018),
+	// 			},
+	// 		},
+	// 	},
+	// }
+}

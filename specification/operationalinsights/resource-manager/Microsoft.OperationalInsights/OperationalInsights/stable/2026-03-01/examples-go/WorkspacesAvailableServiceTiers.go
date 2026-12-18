@@ -1,0 +1,49 @@
+package armoperationalinsights_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/operationalinsights/armoperationalinsights/v3"
+)
+
+// Generated from example definition: 2026-03-01/WorkspacesAvailableServiceTiers.json
+func ExampleAvailableServiceTiersClient_ListByWorkspace() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armoperationalinsights.NewClientFactory("00000000-0000-0000-0000-000000000000", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	res, err := clientFactory.NewAvailableServiceTiersClient().ListByWorkspace(ctx, "rg1", "workspace1", nil)
+	if err != nil {
+		log.Fatalf("failed to finish the request: %v", err)
+	}
+	// You could use response here. We use blank identifier for just demo purposes.
+	_ = res
+	// If the HTTP response code is 200 as defined in example definition, your response structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+	// res = armoperationalinsights.AvailableServiceTiersClientListByWorkspaceResponse{
+	// 	AvailableServiceTierArray: []*armoperationalinsights.AvailableServiceTier{
+	// 		{
+	// 			DefaultRetention: to.Ptr[int64](7),
+	// 			Enabled: to.Ptr(true),
+	// 			MaximumRetention: to.Ptr[int64](30),
+	// 			MinimumRetention: to.Ptr[int64](7),
+	// 			ServiceTier: to.Ptr(armoperationalinsights.SKUNameEnumPerNode),
+	// 		},
+	// 		{
+	// 			CapacityReservationLevel: to.Ptr[int64](200),
+	// 			DefaultRetention: to.Ptr[int64](30),
+	// 			Enabled: to.Ptr(true),
+	// 			LastSKUUpdate: to.Ptr("2020-02-04T08:55:03.871Z"),
+	// 			MaximumRetention: to.Ptr[int64](300),
+	// 			MinimumRetention: to.Ptr[int64](30),
+	// 			ServiceTier: to.Ptr(armoperationalinsights.SKUNameEnumCapacityReservation),
+	// 		},
+	// 	},
+	// }
+}

@@ -478924,3 +478924,11 @@ id,file,release_id
 943389,specification/deviceregistry/resource-manager/Microsoft.DeviceRegistry/DeviceRegistry/stable/2026-11-01/examples-go/Get_Asset_With_SyncStatus.go,8119
 943390,specification/deviceregistry/resource-manager/Microsoft.DeviceRegistry/DeviceRegistry/stable/2026-11-01/examples-go/List_Assets_ByResourceGroup.go,8119
 943391,specification/deviceregistry/resource-manager/Microsoft.DeviceRegistry/DeviceRegistry/stable/2026-11-01/examples-go/List_Assets_BySubscription.go,8119
+943392,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-go/UpdateInstances_Create.go,8120
+943393,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-go/UpdateInstances_Delete.go,8120
+943394,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-go/UpdateInstances_Update.go,8120
+943395,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-go/UpdateInstances_CheckNameAvailability.go,8120
+943396,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-go/UpdateInstances_Get.go,8120
+943397,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-go/UpdateInstances_ListByResourceGroup.go,8120
+943398,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-go/UpdateInstances_ListBySubscription.go,8120
+943399,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-go/Operations_List.go,8120

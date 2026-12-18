@@ -8127,3 +8127,4 @@ id,name,language,tag,package,version,date_epoch,date
 8126,@azure/arm-costmanagement@1.1.0,js,@azure/arm-costmanagement_1.1.0,@azure/arm-costmanagement,1.1.0,1797576100,12/18/2026
 8127,@azure/arm-appservice@19.1.0,js,@azure/arm-appservice_19.1.0,@azure/arm-appservice,19.1.0,1797576085,12/18/2026
 8128,@azure/arm-iotoperations@3.0.0,js,@azure/arm-iotoperations_3.0.0,@azure/arm-iotoperations,3.0.0,1797576043,12/18/2026
+8129,@azure/arm-quota@2.1.0-beta.1,js,@azure/arm-quota_2.1.0-beta.1,@azure/arm-quota,2.1.0-beta.1,1797574461,12/18/2026

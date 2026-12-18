@@ -1,0 +1,339 @@
+package armresiliencemanagement_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/resiliencemanagement/armresiliencemanagement"
+)
+
+// Generated from example definition: 2026-11-30-preview/RecoveryResources_List_MaximumSet_Gen.json
+func ExampleRecoveryResourcesClient_NewListPager() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armresiliencemanagement.NewClientFactory("<subscriptionID>", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	pager := clientFactory.NewRecoveryResourcesClient().NewListPager("sampleServiceGroupName", "plan1", nil)
+	for pager.More() {
+		page, err := pager.NextPage(ctx)
+		if err != nil {
+			log.Fatalf("failed to advance page: %v", err)
+		}
+		for _, v := range page.Value {
+			// You could use page here. We use blank identifier for just demo purposes.
+			_ = v
+		}
+		// If the HTTP response code is 200 as defined in example definition, your page structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+		// page = armresiliencemanagement.RecoveryResourcesClientListResponse{
+		// 	RecoveryResourceListResult: armresiliencemanagement.RecoveryResourceListResult{
+		// 		Value: []*armresiliencemanagement.RecoveryResource{
+		// 			{
+		// 				Properties: &armresiliencemanagement.RecoveryResourceProperties{
+		// 					ProvisioningState: to.Ptr(armresiliencemanagement.ProvisioningStateSucceeded),
+		// 					ResourceID: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/cosmos-rg/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-account-1"),
+		// 					RecoveryResourceUniqueID: to.Ptr("11111111-1111-4111-8111-111111111111"),
+		// 					ProtectionStatus: to.Ptr(armresiliencemanagement.ResourceProtectionStatusProtected),
+		// 					InclusionState: to.Ptr(armresiliencemanagement.ResourceInclusionState("NotIncluded")),
+		// 					InclusionDisabledReasons: []*armresiliencemanagement.ResourceInclusionDisabledReason{
+		// 						to.Ptr(armresiliencemanagement.ResourceInclusionDisabledReasonResourceActiveActiveProtection),
+		// 					},
+		// 					NeedsAttention: to.Ptr(true),
+		// 					AttentionReasons: []*string{
+		// 						to.Ptr("ResourceActiveActiveProtection"),
+		// 					},
+		// 					RecoveryGroupID: to.Ptr("aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa"),
+		// 					AssociatedIdentity: &armresiliencemanagement.AssociatedIdentity{
+		// 						Type: to.Ptr(armresiliencemanagement.ManagedServiceIdentityTypeUserAssigned),
+		// 						UserAssignedIdentity: to.Ptr("/subscriptions/4e88bed3-114f-443d-9975-28f64122ec5e/resourcegroups/resourceGroup1/providers/Microsoft.ManagedIdentity/userAssignedIdentities/uami1"),
+		// 					},
+		// 					ErrorDetails: &armresiliencemanagement.ErrorDetail{
+		// 						Code: to.Ptr("ResourceActiveActiveProtection"),
+		// 						Message: to.Ptr("The Cosmos DB account is active in multiple regions."),
+		// 						Target: to.Ptr("resourceId"),
+		// 						Details: []*armresiliencemanagement.ErrorDetail{
+		// 						},
+		// 						AdditionalInfo: []*armresiliencemanagement.ErrorAdditionalInfo{
+		// 							{
+		// 								Type: to.Ptr("ResourceInclusionDisabled"),
+		// 								Info: map[string]any{
+		// 								},
+		// 							},
+		// 						},
+		// 					},
+		// 					ResourceProtectionSolutions: []*armresiliencemanagement.ResourceProtectionSolutionSettings{
+		// 						{
+		// 							ProtectionSolutionType: to.Ptr(armresiliencemanagement.ResourceProtectionSolutionTypeAzureCosmosDB),
+		// 							ReplicationMode: to.Ptr(armresiliencemanagement.ReplicationModeActiveActive),
+		// 							ProtectionStatus: to.Ptr(armresiliencemanagement.ResourceProtectionStatusProtected),
+		// 							ResourceID: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/cosmos-rg/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-account-1"),
+		// 							ActiveLocation: to.Ptr("eastus2"),
+		// 							RecoveryLocations: []*string{
+		// 								to.Ptr("westus2"),
+		// 							},
+		// 							ReplicationRole: to.Ptr(armresiliencemanagement.ResourceReplicationRolePrimary),
+		// 							PrimaryResource: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/cosmos-rg/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-account-1"),
+		// 							ReplicaResources: []*string{
+		// 								to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/cosmos-rg/providers/Microsoft.DocumentDB/databaseAccounts/cosmos-account-1"),
+		// 							},
+		// 							IsAutoFailover: to.Ptr(true),
+		// 							FailoverState: to.Ptr(armresiliencemanagement.FailoverStateNone),
+		// 							TestFailoverState: to.Ptr(armresiliencemanagement.TestFailoverStateNone),
+		// 							ActiveLocations: []*string{
+		// 								to.Ptr("eastus2"),
+		// 								to.Ptr("westus2"),
+		// 							},
+		// 							ActivePhysicalZones: []*string{
+		// 								to.Ptr("eastus2-az1"),
+		// 								to.Ptr("westus2-az1"),
+		// 							},
+		// 						},
+		// 					},
+		// 					SelectedProtectionSolutionType: to.Ptr(armresiliencemanagement.ResourceProtectionSolutionTypeAzureCosmosDB),
+		// 					ResourceLocation: to.Ptr("eastus2"),
+		// 					ResourcePhysicalZones: []*string{
+		// 						to.Ptr("eastus2-az1"),
+		// 					},
+		// 				},
+		// 				ID: to.Ptr("/providers/Microsoft.Management/serviceGroups/sampleServiceGroupName/providers/Microsoft.AzureResilienceManagement/recoveryPlans/plan1/recoveryResources/11111111-1111-4111-8111-111111111111"),
+		// 				Name: to.Ptr("11111111-1111-4111-8111-111111111111"),
+		// 				Type: to.Ptr("Microsoft.AzureResilienceManagement/recoveryPlans/recoveryResources"),
+		// 				SystemData: &armresiliencemanagement.SystemData{
+		// 					CreatedBy: to.Ptr("wmfonl"),
+		// 					CreatedByType: to.Ptr(armresiliencemanagement.CreatedByTypeUser),
+		// 					CreatedAt: to.Ptr(time.Date(2025, time.February, 15, 9, 19, 54, 175000000, time.UTC)),
+		// 					LastModifiedBy: to.Ptr("paiugykk"),
+		// 					LastModifiedByType: to.Ptr(armresiliencemanagement.CreatedByTypeUser),
+		// 					LastModifiedAt: to.Ptr(time.Date(2025, time.February, 15, 9, 19, 54, 176000000, time.UTC)),
+		// 				},
+		// 			},
+		// 			{
+		// 				Properties: &armresiliencemanagement.RecoveryResourceProperties{
+		// 					ProvisioningState: to.Ptr(armresiliencemanagement.ProvisioningStateSucceeded),
+		// 					ResourceID: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/storage-rg/providers/Microsoft.Storage/storageAccounts/recoverystorage1"),
+		// 					RecoveryResourceUniqueID: to.Ptr("22222222-2222-4222-8222-222222222222"),
+		// 					ProtectionStatus: to.Ptr(armresiliencemanagement.ResourceProtectionStatusProtected),
+		// 					InclusionState: to.Ptr(armresiliencemanagement.ResourceInclusionState("NotIncluded")),
+		// 					InclusionDisabledReasons: []*armresiliencemanagement.ResourceInclusionDisabledReason{
+		// 						to.Ptr(armresiliencemanagement.ResourceInclusionDisabledReasonResourceHighlyAvailable),
+		// 					},
+		// 					NeedsAttention: to.Ptr(true),
+		// 					AttentionReasons: []*string{
+		// 						to.Ptr("ResourceHighlyAvailable"),
+		// 					},
+		// 					RecoveryGroupID: to.Ptr("bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb"),
+		// 					AssociatedIdentity: &armresiliencemanagement.AssociatedIdentity{
+		// 						Type: to.Ptr(armresiliencemanagement.ManagedServiceIdentityTypeUserAssigned),
+		// 						UserAssignedIdentity: to.Ptr("/subscriptions/4e88bed3-114f-443d-9975-28f64122ec5e/resourcegroups/resourceGroup1/providers/Microsoft.ManagedIdentity/userAssignedIdentities/uami1"),
+		// 					},
+		// 					ErrorDetails: &armresiliencemanagement.ErrorDetail{
+		// 						Code: to.Ptr("ResourceHighlyAvailable"),
+		// 						Message: to.Ptr("The storage account is highly available and does not require recovery-plan inclusion."),
+		// 						Target: to.Ptr("resourceId"),
+		// 						Details: []*armresiliencemanagement.ErrorDetail{
+		// 						},
+		// 						AdditionalInfo: []*armresiliencemanagement.ErrorAdditionalInfo{
+		// 							{
+		// 								Type: to.Ptr("ResourceInclusionDisabled"),
+		// 								Info: map[string]any{
+		// 								},
+		// 							},
+		// 						},
+		// 					},
+		// 					ResourceProtectionSolutions: []*armresiliencemanagement.ResourceProtectionSolutionSettings{
+		// 						{
+		// 							ProtectionSolutionType: to.Ptr(armresiliencemanagement.ResourceProtectionSolutionTypeAzureStorageAccount),
+		// 							ReplicationMode: to.Ptr(armresiliencemanagement.ReplicationModeActivePassive),
+		// 							ProtectionStatus: to.Ptr(armresiliencemanagement.ResourceProtectionStatusProtected),
+		// 							ResourceID: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/storage-rg/providers/Microsoft.Storage/storageAccounts/recoverystorage1"),
+		// 							ActiveLocation: to.Ptr("eastus2"),
+		// 							RecoveryLocations: []*string{
+		// 								to.Ptr("centralus"),
+		// 							},
+		// 							ReplicationRole: to.Ptr(armresiliencemanagement.ResourceReplicationRolePrimary),
+		// 							PrimaryResource: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/storage-rg/providers/Microsoft.Storage/storageAccounts/recoverystorage1"),
+		// 							ReplicaResources: []*string{
+		// 								to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/storage-rg/providers/Microsoft.Storage/storageAccounts/recoverystorage1"),
+		// 							},
+		// 							IsAutoFailover: to.Ptr(false),
+		// 							FailoverState: to.Ptr(armresiliencemanagement.FailoverStateNone),
+		// 							TestFailoverState: to.Ptr(armresiliencemanagement.TestFailoverStateNone),
+		// 							ActiveLocations: []*string{
+		// 								to.Ptr("eastus2"),
+		// 							},
+		// 							ActivePhysicalZones: []*string{
+		// 								to.Ptr("eastus2-az1"),
+		// 							},
+		// 						},
+		// 					},
+		// 					SelectedProtectionSolutionType: to.Ptr(armresiliencemanagement.ResourceProtectionSolutionTypeAzureStorageAccount),
+		// 					ResourceLocation: to.Ptr("eastus2"),
+		// 					ResourcePhysicalZones: []*string{
+		// 						to.Ptr("eastus2-az1"),
+		// 					},
+		// 				},
+		// 				ID: to.Ptr("/providers/Microsoft.Management/serviceGroups/sampleServiceGroupName/providers/Microsoft.AzureResilienceManagement/recoveryPlans/plan1/recoveryResources/22222222-2222-4222-8222-222222222222"),
+		// 				Name: to.Ptr("22222222-2222-4222-8222-222222222222"),
+		// 				Type: to.Ptr("Microsoft.AzureResilienceManagement/recoveryPlans/recoveryResources"),
+		// 				SystemData: &armresiliencemanagement.SystemData{
+		// 					CreatedBy: to.Ptr("wmfonl"),
+		// 					CreatedByType: to.Ptr(armresiliencemanagement.CreatedByTypeUser),
+		// 					CreatedAt: to.Ptr(time.Date(2025, time.February, 15, 9, 19, 54, 175000000, time.UTC)),
+		// 					LastModifiedBy: to.Ptr("paiugykk"),
+		// 					LastModifiedByType: to.Ptr(armresiliencemanagement.CreatedByTypeUser),
+		// 					LastModifiedAt: to.Ptr(time.Date(2025, time.February, 15, 9, 19, 54, 176000000, time.UTC)),
+		// 				},
+		// 			},
+		// 			{
+		// 				Properties: &armresiliencemanagement.RecoveryResourceProperties{
+		// 					ProvisioningState: to.Ptr(armresiliencemanagement.ProvisioningStateSucceeded),
+		// 					ResourceID: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/servicebus-rg/providers/Microsoft.ServiceBus/namespaces/recovery-servicebus-1"),
+		// 					RecoveryResourceUniqueID: to.Ptr("33333333-3333-4333-8333-333333333333"),
+		// 					ProtectionStatus: to.Ptr(armresiliencemanagement.ResourceProtectionStatusProtected),
+		// 					InclusionState: to.Ptr(armresiliencemanagement.ResourceInclusionStateIncluded),
+		// 					InclusionDisabledReasons: []*armresiliencemanagement.ResourceInclusionDisabledReason{
+		// 					},
+		// 					NeedsAttention: to.Ptr(false),
+		// 					AttentionReasons: []*string{
+		// 					},
+		// 					RecoveryGroupID: to.Ptr("cccccccc-cccc-4ccc-8ccc-cccccccccccc"),
+		// 					AssociatedIdentity: &armresiliencemanagement.AssociatedIdentity{
+		// 						Type: to.Ptr(armresiliencemanagement.ManagedServiceIdentityTypeUserAssigned),
+		// 						UserAssignedIdentity: to.Ptr("/subscriptions/4e88bed3-114f-443d-9975-28f64122ec5e/resourcegroups/resourceGroup1/providers/Microsoft.ManagedIdentity/userAssignedIdentities/uami1"),
+		// 					},
+		// 					ErrorDetails: &armresiliencemanagement.ErrorDetail{
+		// 						Code: to.Ptr("None"),
+		// 						Message: to.Ptr("The Service Bus namespace is ready for recovery orchestration."),
+		// 						Target: to.Ptr("resourceId"),
+		// 						Details: []*armresiliencemanagement.ErrorDetail{
+		// 						},
+		// 						AdditionalInfo: []*armresiliencemanagement.ErrorAdditionalInfo{
+		// 						},
+		// 					},
+		// 					ResourceProtectionSolutions: []*armresiliencemanagement.ResourceProtectionSolutionSettings{
+		// 						{
+		// 							ProtectionSolutionType: to.Ptr(armresiliencemanagement.ResourceProtectionSolutionTypeAzureServiceBus),
+		// 							ReplicationMode: to.Ptr(armresiliencemanagement.ReplicationModeActiveActive),
+		// 							ProtectionStatus: to.Ptr(armresiliencemanagement.ResourceProtectionStatusProtected),
+		// 							ResourceID: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/servicebus-rg/providers/Microsoft.ServiceBus/namespaces/recovery-servicebus-1"),
+		// 							ActiveLocation: to.Ptr("eastus2"),
+		// 							RecoveryLocations: []*string{
+		// 								to.Ptr("westus2"),
+		// 							},
+		// 							ReplicationRole: to.Ptr(armresiliencemanagement.ResourceReplicationRolePrimary),
+		// 							PrimaryResource: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/servicebus-rg/providers/Microsoft.ServiceBus/namespaces/recovery-servicebus-1"),
+		// 							ReplicaResources: []*string{
+		// 								to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/servicebus-rg/providers/Microsoft.ServiceBus/namespaces/recovery-servicebus-1"),
+		// 							},
+		// 							IsAutoFailover: to.Ptr(true),
+		// 							FailoverState: to.Ptr(armresiliencemanagement.FailoverStateNone),
+		// 							TestFailoverState: to.Ptr(armresiliencemanagement.TestFailoverStateNone),
+		// 							ActiveLocations: []*string{
+		// 								to.Ptr("eastus2"),
+		// 								to.Ptr("westus2"),
+		// 							},
+		// 							ActivePhysicalZones: []*string{
+		// 								to.Ptr("eastus2-az1"),
+		// 								to.Ptr("westus2-az1"),
+		// 							},
+		// 						},
+		// 					},
+		// 					SelectedProtectionSolutionType: to.Ptr(armresiliencemanagement.ResourceProtectionSolutionTypeAzureServiceBus),
+		// 					ResourceLocation: to.Ptr("eastus2"),
+		// 					ResourcePhysicalZones: []*string{
+		// 						to.Ptr("eastus2-az1"),
+		// 					},
+		// 				},
+		// 				ID: to.Ptr("/providers/Microsoft.Management/serviceGroups/sampleServiceGroupName/providers/Microsoft.AzureResilienceManagement/recoveryPlans/plan1/recoveryResources/33333333-3333-4333-8333-333333333333"),
+		// 				Name: to.Ptr("33333333-3333-4333-8333-333333333333"),
+		// 				Type: to.Ptr("Microsoft.AzureResilienceManagement/recoveryPlans/recoveryResources"),
+		// 				SystemData: &armresiliencemanagement.SystemData{
+		// 					CreatedBy: to.Ptr("wmfonl"),
+		// 					CreatedByType: to.Ptr(armresiliencemanagement.CreatedByTypeUser),
+		// 					CreatedAt: to.Ptr(time.Date(2025, time.February, 15, 9, 19, 54, 175000000, time.UTC)),
+		// 					LastModifiedBy: to.Ptr("paiugykk"),
+		// 					LastModifiedByType: to.Ptr(armresiliencemanagement.CreatedByTypeUser),
+		// 					LastModifiedAt: to.Ptr(time.Date(2025, time.February, 15, 9, 19, 54, 176000000, time.UTC)),
+		// 				},
+		// 			},
+		// 			{
+		// 				Properties: &armresiliencemanagement.RecoveryResourceProperties{
+		// 					ProvisioningState: to.Ptr(armresiliencemanagement.ProvisioningStateSucceeded),
+		// 					ResourceID: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/netapp-rg/providers/Microsoft.NetApp/netAppAccounts/recovery-netapp/capacityPools/recovery-pool/volumes/recovery-volume"),
+		// 					RecoveryResourceUniqueID: to.Ptr("44444444-4444-4444-8444-444444444444"),
+		// 					ProtectionStatus: to.Ptr(armresiliencemanagement.ResourceProtectionStatusProtected),
+		// 					InclusionState: to.Ptr(armresiliencemanagement.ResourceInclusionStateIncluded),
+		// 					InclusionDisabledReasons: []*armresiliencemanagement.ResourceInclusionDisabledReason{
+		// 					},
+		// 					NeedsAttention: to.Ptr(false),
+		// 					AttentionReasons: []*string{
+		// 					},
+		// 					RecoveryGroupID: to.Ptr("dddddddd-dddd-4ddd-8ddd-dddddddddddd"),
+		// 					AssociatedIdentity: &armresiliencemanagement.AssociatedIdentity{
+		// 						Type: to.Ptr(armresiliencemanagement.ManagedServiceIdentityTypeUserAssigned),
+		// 						UserAssignedIdentity: to.Ptr("/subscriptions/4e88bed3-114f-443d-9975-28f64122ec5e/resourcegroups/resourceGroup1/providers/Microsoft.ManagedIdentity/userAssignedIdentities/uami1"),
+		// 					},
+		// 					ErrorDetails: &armresiliencemanagement.ErrorDetail{
+		// 						Code: to.Ptr("None"),
+		// 						Message: to.Ptr("The Azure NetApp Files volume is ready for recovery orchestration."),
+		// 						Target: to.Ptr("resourceId"),
+		// 						Details: []*armresiliencemanagement.ErrorDetail{
+		// 						},
+		// 						AdditionalInfo: []*armresiliencemanagement.ErrorAdditionalInfo{
+		// 						},
+		// 					},
+		// 					ResourceProtectionSolutions: []*armresiliencemanagement.ResourceProtectionSolutionSettings{
+		// 						{
+		// 							ProtectionSolutionType: to.Ptr(armresiliencemanagement.ResourceProtectionSolutionTypeAzureNetAppFiles),
+		// 							ReplicationMode: to.Ptr(armresiliencemanagement.ReplicationModeActivePassive),
+		// 							ProtectionStatus: to.Ptr(armresiliencemanagement.ResourceProtectionStatusProtected),
+		// 							ResourceID: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/netapp-rg/providers/Microsoft.NetApp/netAppAccounts/recovery-netapp/capacityPools/recovery-pool/volumes/recovery-volume"),
+		// 							ActiveLocation: to.Ptr("eastus2"),
+		// 							RecoveryLocations: []*string{
+		// 								to.Ptr("centralus"),
+		// 							},
+		// 							ReplicationRole: to.Ptr(armresiliencemanagement.ResourceReplicationRolePrimary),
+		// 							PrimaryResource: to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/netapp-rg/providers/Microsoft.NetApp/netAppAccounts/recovery-netapp/capacityPools/recovery-pool/volumes/recovery-volume"),
+		// 							ReplicaResources: []*string{
+		// 								to.Ptr("/subscriptions/ad261018-e582-488a-815d-c2ebe28ca544/resourceGroups/netapp-recovery-rg/providers/Microsoft.NetApp/netAppAccounts/recovery-netapp-secondary/capacityPools/recovery-pool/volumes/recovery-volume-secondary"),
+		// 							},
+		// 							IsAutoFailover: to.Ptr(false),
+		// 							FailoverState: to.Ptr(armresiliencemanagement.FailoverStateNone),
+		// 							TestFailoverState: to.Ptr(armresiliencemanagement.TestFailoverStateNone),
+		// 							ActiveLocations: []*string{
+		// 								to.Ptr("eastus2"),
+		// 							},
+		// 							ActivePhysicalZones: []*string{
+		// 								to.Ptr("eastus2-az1"),
+		// 							},
+		// 						},
+		// 					},
+		// 					SelectedProtectionSolutionType: to.Ptr(armresiliencemanagement.ResourceProtectionSolutionTypeAzureNetAppFiles),
+		// 					ResourceLocation: to.Ptr("eastus2"),
+		// 					ResourcePhysicalZones: []*string{
+		// 						to.Ptr("eastus2-az1"),
+		// 					},
+		// 				},
+		// 				ID: to.Ptr("/providers/Microsoft.Management/serviceGroups/sampleServiceGroupName/providers/Microsoft.AzureResilienceManagement/recoveryPlans/plan1/recoveryResources/44444444-4444-4444-8444-444444444444"),
+		// 				Name: to.Ptr("44444444-4444-4444-8444-444444444444"),
+		// 				Type: to.Ptr("Microsoft.AzureResilienceManagement/recoveryPlans/recoveryResources"),
+		// 				SystemData: &armresiliencemanagement.SystemData{
+		// 					CreatedBy: to.Ptr("wmfonl"),
+		// 					CreatedByType: to.Ptr(armresiliencemanagement.CreatedByTypeUser),
+		// 					CreatedAt: to.Ptr(time.Date(2025, time.February, 15, 9, 19, 54, 175000000, time.UTC)),
+		// 					LastModifiedBy: to.Ptr("paiugykk"),
+		// 					LastModifiedByType: to.Ptr(armresiliencemanagement.CreatedByTypeUser),
+		// 					LastModifiedAt: to.Ptr(time.Date(2025, time.February, 15, 9, 19, 54, 176000000, time.UTC)),
+		// 				},
+		// 			},
+		// 		},
+		// 		NextLink: to.Ptr("https://management.azure.com/providers/Microsoft.Management/serviceGroups/sampleServiceGroupName/providers/Microsoft.AzureResilienceManagement/recoveryPlans/plan1/recoveryResources?api-version=2026-11-30-preview&$skipToken=eyJuZXh0UGFnZSI6Mn0%3D"),
+		// 	},
+		// }
+	}
+}

@@ -1,0 +1,70 @@
+package armsql_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azcore/to"
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/sql/armsql/v2"
+)
+
+// Generated from example definition: 2026-11-01-preview/ReaderEndpointUpdate.json
+func ExampleReaderEndpointsClient_BeginUpdate_updateAReaderEndpointWithAllMutableProperties() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armsql.NewClientFactory("00000000-1111-2222-3333-444444444444", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	poller, err := clientFactory.NewReaderEndpointsClient().BeginUpdate(ctx, "Default", "reader-endpoint-server", "reader-endpoint-test-1", armsql.ReaderEndpointUpdate{
+		Properties: &armsql.ReaderEndpointUpdateProperties{
+			Databases: []*string{
+				to.Ptr("/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/Default/providers/Microsoft.Sql/servers/reader-endpoint-server/databases/testdb"),
+				to.Ptr("/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/Default/providers/Microsoft.Sql/servers/reader-endpoint-server/databases/testdb2"),
+				to.Ptr("/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/Default/providers/Microsoft.Sql/servers/reader-endpoint-server/databases/testdb3"),
+			},
+		},
+		Tags: map[string]*string{
+			"tagKey1": to.Ptr("TagValue1Updated"),
+			"tagKey2": to.Ptr("TagValue2"),
+		},
+	}, nil)
+	if err != nil {
+		log.Fatalf("failed to finish the request: %v", err)
+	}
+	res, err := poller.PollUntilDone(ctx, nil)
+	if err != nil {
+		log.Fatalf("failed to poll the result: %v", err)
+	}
+	// You could use response here. We use blank identifier for just demo purposes.
+	_ = res
+	// If the HTTP response code is 200 as defined in example definition, your response structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+	// res = armsql.ReaderEndpointsClientUpdateResponse{
+	// 	ReaderEndpoint: armsql.ReaderEndpoint{
+	// 		ID: to.Ptr("/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/Default/providers/Microsoft.Sql/servers/reader-endpoint-server/readerEndpoints/reader-endpoint-test-1"),
+	// 		Name: to.Ptr("reader-endpoint-test-1"),
+	// 		Type: to.Ptr("Microsoft.Sql/servers/readerEndpoints"),
+	// 		Location: to.Ptr("East US"),
+	// 		Tags: map[string]*string{
+	// 			"tagKey1": to.Ptr("TagValue1Updated"),
+	// 			"tagKey2": to.Ptr("TagValue2"),
+	// 		},
+	// 		Properties: &armsql.ReaderEndpointProperties{
+	// 			ReaderEndpointPrimaryInfo: &armsql.ReaderEndpointPrimaryInfo{
+	// 				PrimaryDatabaseID: to.Ptr("/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/Default/providers/Microsoft.Sql/servers/primary-server/databases/primary-database"),
+	// 				PrimaryServerID: to.Ptr("/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/Default/providers/Microsoft.Sql/servers/primary-server"),
+	// 			},
+	// 			Databases: []*string{
+	// 				to.Ptr("/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/Default/providers/Microsoft.Sql/servers/reader-endpoint-server/databases/testdb"),
+	// 				to.Ptr("/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/Default/providers/Microsoft.Sql/servers/reader-endpoint-server/databases/testdb2"),
+	// 				to.Ptr("/subscriptions/00000000-1111-2222-3333-444444444444/resourceGroups/Default/providers/Microsoft.Sql/servers/reader-endpoint-server/databases/testdb3"),
+	// 			},
+	// 			ProvisioningState: to.Ptr(armsql.ReaderEndpointProvisioningStateSucceeded),
+	// 		},
+	// 	},
+	// }
+}

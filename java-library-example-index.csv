@@ -8126,3 +8126,4 @@ id,name,language,tag,package,version,date_epoch,date
 8125,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/sql/armsql/v2@v2.0.0-beta.11,go,sdk/resourcemanager/sql/armsql/v2.0.0-beta.11,sdk/resourcemanager/sql/armsql,v2.0.0-beta.11,1797478721,12/17/2026
 8126,@azure/arm-costmanagement@1.1.0,js,@azure/arm-costmanagement_1.1.0,@azure/arm-costmanagement,1.1.0,1797576100,12/18/2026
 8127,@azure/arm-appservice@19.1.0,js,@azure/arm-appservice_19.1.0,@azure/arm-appservice,19.1.0,1797576085,12/18/2026
+8128,@azure/arm-iotoperations@3.0.0,js,@azure/arm-iotoperations_3.0.0,@azure/arm-iotoperations,3.0.0,1797576043,12/18/2026

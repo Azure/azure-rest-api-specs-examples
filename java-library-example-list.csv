@@ -479147,3 +479147,17 @@ id,file,release_id
 943612,specification/mission/resource-manager/Microsoft.Mission/Mission/preview/2026-10-01-preview/examples-go/VirtualEnclave_Get.go,8123
 943613,specification/mission/resource-manager/Microsoft.Mission/Mission/preview/2026-10-01-preview/examples-go/VirtualEnclave_ListByResourceGroup.go,8123
 943614,specification/mission/resource-manager/Microsoft.Mission/Mission/preview/2026-10-01-preview/examples-go/VirtualEnclave_ListBySubscription.go,8123
+943615,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_CreateOrUpdateWithTargetResourceIdentityMappings.go,8124
+943616,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_CreateWithMultipleUserAssignedIdentities.go,8124
+943617,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_CreateWithSystemAndUserAssignedIdentities.go,8124
+943618,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_CreateWithSystemAssignedIdentity.go,8124
+943619,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_CreateWithUserAssignedIdentity.go,8124
+943620,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_Delete.go,8124
+943621,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_Get.go,8124
+943622,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_ListByResourceGroup.go,8124
+943623,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_ListBySubscription.go,8124
+943624,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_ClearTargetResourceIdentityMappings.go,8124
+943625,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_Update.go,8124
+943626,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_UpdateTargetResourceIdentityMappings.go,8124
+943627,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/ServiceConnectors_UpdateWithSystemAndUserAssignedIdentityMappings.go,8124
+943628,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-go/Operations_List.go,8124

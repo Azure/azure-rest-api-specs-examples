@@ -1,0 +1,117 @@
+package armiotfirmwaredefense_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/iotfirmwaredefense/armiotfirmwaredefense/v2"
+)
+
+// Generated from example definition: 2026-06-01-preview/Cves_ListByFirmware_MaximumSet_Gen.json
+func ExampleCvesClient_NewListByFirmwarePager_cvesListByFirmwareMaximumSetGenGeneratedByMaximumSetRule() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armiotfirmwaredefense.NewClientFactory("00000000-0000-0000-0000-000000000000", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	pager := clientFactory.NewCvesClient().NewListByFirmwarePager("rgiotfirmwaredefense", "exampleWorkspaceName", "00000000-0000-0000-0000-000000000000", nil)
+	for pager.More() {
+		page, err := pager.NextPage(ctx)
+		if err != nil {
+			log.Fatalf("failed to advance page: %v", err)
+		}
+		for _, v := range page.Value {
+			// You could use page here. We use blank identifier for just demo purposes.
+			_ = v
+		}
+		// If the HTTP response code is 200 as defined in example definition, your page structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+		// page = armiotfirmwaredefense.CvesClientListByFirmwareResponse{
+		// 	CveResourceListResult: armiotfirmwaredefense.CveResourceListResult{
+		// 		Value: []*armiotfirmwaredefense.CveResource{
+		// 			{
+		// 				Properties: &armiotfirmwaredefense.CveResult{
+		// 					CveID: to.Ptr("00000000-0000-0000-0000-000000000000"),
+		// 					ComponentID: to.Ptr("00000000-0000-0000-0000-000000000000"),
+		// 					ComponentVersion: to.Ptr("1.0.0"),
+		// 					ComponentName: to.Ptr("apache"),
+		// 					Severity: to.Ptr("Medium"),
+		// 					Links: []*armiotfirmwaredefense.CveLink{
+		// 						{
+		// 							Href: to.Ptr("https://httpd.apache.org/security/vulnerabilities_24.html"),
+		// 							Label: to.Ptr("https://httpd.apache.org/security/vulnerabilities_24.html"),
+		// 						},
+		// 					},
+		// 					ProvisioningState: to.Ptr(armiotfirmwaredefense.ProvisioningStateSucceeded),
+		// 					CveName: to.Ptr("CVE-2000-00001"),
+		// 					EffectiveCvssScore: to.Ptr[float32](7.6),
+		// 					EffectiveCvssVersion: to.Ptr[int32](4),
+		// 					EffectiveVectorString: to.Ptr("CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N"),
+		// 					EffectiveExploitMaturity: to.Ptr(armiotfirmwaredefense.ExploitMaturityLevelProofOfConcept),
+		// 					CvssScores: []*armiotfirmwaredefense.CvssScore{
+		// 						{
+		// 							Version: to.Ptr[int32](3),
+		// 							Score: to.Ptr[float32](7.4),
+		// 							VectorString: to.Ptr("CVSS:3.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N"),
+		// 						},
+		// 						{
+		// 							Version: to.Ptr[int32](4),
+		// 							Score: to.Ptr[float32](7.6),
+		// 							VectorString: to.Ptr("CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N"),
+		// 							ExploitMaturity: to.Ptr(armiotfirmwaredefense.ExploitMaturityLevelProofOfConcept),
+		// 						},
+		// 					},
+		// 					Component: &armiotfirmwaredefense.CveComponent{
+		// 						ComponentID: to.Ptr("00000000-0000-0000-0000-000000000000"),
+		// 						Name: to.Ptr("apache"),
+		// 						Version: to.Ptr("1.0.0"),
+		// 					},
+		// 					CvssScore: to.Ptr("7.4"),
+		// 					CvssV2Score: to.Ptr("7.2"),
+		// 					CvssV3Score: to.Ptr("7.4"),
+		// 					CvssVersion: to.Ptr("3"),
+		// 					Description: to.Ptr("This is a sample description of the vulnerability."),
+		// 					FixedInVersions: []*string{
+		// 						to.Ptr("1.0.1"),
+		// 						to.Ptr("1.0.3"),
+		// 					},
+		// 					Epss: &armiotfirmwaredefense.EpssProperties{
+		// 						Score: to.Ptr[float32](0.00206),
+		// 						Percentile: to.Ptr[float32](0.3871),
+		// 					},
+		// 					Cwes: []*armiotfirmwaredefense.CweProperties{
+		// 						{
+		// 							CweID: to.Ptr("CWE-74"),
+		// 							CweName: to.Ptr("Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')"),
+		// 							Description: to.Ptr("The product constructs all or part of a command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended command when it is sent to a downstream component."),
+		// 						},
+		// 					},
+		// 					Kev: &armiotfirmwaredefense.KevProperties{
+		// 						KnownRansomwareCampaignUse: to.Ptr(armiotfirmwaredefense.RansomwareCampaignUseUnknown),
+		// 						DateAdded: to.Ptr(time.Date(2025, time.November, 1, 0, 0, 0, 0, time.UTC)),
+		// 						RemediationDueDate: to.Ptr(time.Date(2026, time.January, 1, 0, 0, 0, 0, time.UTC)),
+		// 						RequiredAction: to.Ptr("If at all possible, use library calls rather than external processes to recreate the desired functionality."),
+		// 					},
+		// 				},
+		// 				ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/ResourceGroupName/providers/Microsoft.IoTFirmwareDefense/workspaces/WorkspaceName/firmwares/00000000-0000-0000-0000-000000000000/cves/00000000-0000-0000-0000-000000000000"),
+		// 				Name: to.Ptr("00000000-0000-0000-0000-000000000000"),
+		// 				Type: to.Ptr("Microsoft.IoTFirmwareDefense/workspaces/firmwares/cves"),
+		// 				SystemData: &armiotfirmwaredefense.SystemData{
+		// 					CreatedBy: to.Ptr("UserName"),
+		// 					CreatedByType: to.Ptr(armiotfirmwaredefense.CreatedByTypeUser),
+		// 					CreatedAt: to.Ptr(time.Date(2024, time.June, 13, 15, 22, 45, 940000000, time.UTC)),
+		// 					LastModifiedBy: to.Ptr("UserName"),
+		// 					LastModifiedByType: to.Ptr(armiotfirmwaredefense.CreatedByTypeUser),
+		// 					LastModifiedAt: to.Ptr(time.Date(2024, time.June, 13, 15, 22, 45, 940000000, time.UTC)),
+		// 				},
+		// 			},
+		// 		},
+		// 		NextLink: to.Ptr("https://microsoft.com/a"),
+		// 	},
+		// }
+	}
+}

@@ -480839,3 +480839,9 @@ id,file,release_id
 945304,specification/edge/resource-manager/Microsoft.Edge/configurationmanager/preview/2026-05-01-preview/examples-js/ConfigTemplateMetadatas_ListByConfigTemplate_MaximumSet_Gen.js,8134
 945305,specification/edge/resource-manager/Microsoft.Edge/configurationmanager/preview/2026-05-01-preview/examples-js/Contexts_Delete_MaximumSet_Gen.js,8134
 945306,specification/edge/resource-manager/Microsoft.Edge/configurationmanager/preview/2026-05-01-preview/examples-js/Targets_Delete_MaximumSet_Gen.js,8134
+945307,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-js/ManagedOps_Get.js,8135
+945308,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-js/ManagedOps_Update.js,8135
+945309,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-js/ManagedOps_Delete.js,8135
+945310,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-js/Operations_List.js,8135
+945311,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-js/ManagedOps_List.js,8135
+945312,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-js/ManagedOps_CreateOrUpdate.js,8135

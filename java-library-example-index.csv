@@ -8138,3 +8138,4 @@ id,name,language,tag,package,version,date_epoch,date
 8137,@azure/arm-iotfirmwaredefense@2.1.0-beta.1,js,@azure/arm-iotfirmwaredefense_2.1.0-beta.1,@azure/arm-iotfirmwaredefense,2.1.0-beta.1,1797488124,12/17/2026
 8138,@azure/arm-aigateway@1.0.0,js,@azure/arm-aigateway_1.0.0,@azure/arm-aigateway,1.0.0,1797488109,12/17/2026
 8139,@azure/arm-machinelearning@4.0.0,js,@azure/arm-machinelearning_4.0.0,@azure/arm-machinelearning,4.0.0,1797480686,12/17/2026
+8140,@azure/arm-elastic@3.1.0-beta.1,js,@azure/arm-elastic_3.1.0-beta.1,@azure/arm-elastic,3.1.0-beta.1,1797480404,12/17/2026

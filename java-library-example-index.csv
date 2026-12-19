@@ -8143,3 +8143,4 @@ id,name,language,tag,package,version,date_epoch,date
 8142,@azure/arm-resiliencemanagement@1.1.0-beta.1,js,@azure/arm-resiliencemanagement_1.1.0-beta.1,@azure/arm-resiliencemanagement,1.1.0-beta.1,1797479982,12/17/2026
 8143,@azure/arm-carbonoptimization@2.0.0-beta.1,js,@azure/arm-carbonoptimization_2.0.0-beta.1,@azure/arm-carbonoptimization,2.0.0-beta.1,1797479918,12/17/2026
 8144,@azure/arm-cosmosdb@17.2.0-beta.1,js,@azure/arm-cosmosdb_17.2.0-beta.1,@azure/arm-cosmosdb,17.2.0-beta.1,1797479569,12/17/2026
+8145,@azure/arm-enclave@2.0.0-beta.1,js,@azure/arm-enclave_2.0.0-beta.1,@azure/arm-enclave,2.0.0-beta.1,1797479408,12/17/2026

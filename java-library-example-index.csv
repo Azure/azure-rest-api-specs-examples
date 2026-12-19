@@ -8131,3 +8131,4 @@ id,name,language,tag,package,version,date_epoch,date
 8130,@azure/arm-dataprotection@5.2.0-beta.1,js,@azure/arm-dataprotection_5.2.0-beta.1,@azure/arm-dataprotection,5.2.0-beta.1,1797498131,12/17/2026
 8131,@azure/arm-frontdoor@6.1.0,js,@azure/arm-frontdoor_6.1.0,@azure/arm-frontdoor,6.1.0,1797488782,12/17/2026
 8132,@azure/arm-computerecommender@2.0.0,js,@azure/arm-computerecommender_2.0.0,@azure/arm-computerecommender,2.0.0,1797638085,12/18/2026
+8133,@azure/arm-eventgrid@15.0.0-beta.3,js,@azure/arm-eventgrid_15.0.0-beta.3,@azure/arm-eventgrid,15.0.0-beta.3,1797488761,12/17/2026

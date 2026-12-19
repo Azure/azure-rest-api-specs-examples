@@ -8135,3 +8135,4 @@ id,name,language,tag,package,version,date_epoch,date
 8134,@azure/arm-workloadorchestration@1.0.0-beta.2,js,@azure/arm-workloadorchestration_1.0.0-beta.2,@azure/arm-workloadorchestration,1.0.0-beta.2,1797488739,12/17/2026
 8135,@azure/arm-managedops@1.0.0-beta.3,js,@azure/arm-managedops_1.0.0-beta.3,@azure/arm-managedops,1.0.0-beta.3,1797488316,12/17/2026
 8136,@azure/arm-operationalinsights@11.1.0,js,@azure/arm-operationalinsights_11.1.0,@azure/arm-operationalinsights,11.1.0,1797488292,12/17/2026
+8137,@azure/arm-iotfirmwaredefense@2.1.0-beta.1,js,@azure/arm-iotfirmwaredefense_2.1.0-beta.1,@azure/arm-iotfirmwaredefense,2.1.0-beta.1,1797488124,12/17/2026

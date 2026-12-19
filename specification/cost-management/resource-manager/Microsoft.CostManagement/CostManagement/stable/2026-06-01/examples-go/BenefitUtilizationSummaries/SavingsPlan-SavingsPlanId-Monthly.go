@@ -1,0 +1,72 @@
+package armcostmanagement_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/costmanagement/armcostmanagement/v3"
+)
+
+// Generated from example definition: 2026-06-01/BenefitUtilizationSummaries/SavingsPlan-SavingsPlanId-Monthly.json
+func ExampleBenefitUtilizationSummariesClient_NewListBySavingsPlanIDPager() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armcostmanagement.NewClientFactory(cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	pager := clientFactory.NewBenefitUtilizationSummariesClient().NewListBySavingsPlanIDPager("66cccc66-6ccc-6c66-666c-66cc6c6c66c6", "222d22dd-d2d2-2dd2-222d-2dd2222ddddd", nil)
+	for pager.More() {
+		page, err := pager.NextPage(ctx)
+		if err != nil {
+			log.Fatalf("failed to advance page: %v", err)
+		}
+		for _, v := range page.Value {
+			// You could use page here. We use blank identifier for just demo purposes.
+			_ = v
+		}
+		// If the HTTP response code is 200 as defined in example definition, your page structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+		// page = armcostmanagement.BenefitUtilizationSummariesClientListBySavingsPlanIDResponse{
+		// 	BenefitUtilizationSummariesListResult: armcostmanagement.BenefitUtilizationSummariesListResult{
+		// 		Value: []armcostmanagement.BenefitUtilizationSummaryClassification{
+		// 			&armcostmanagement.SavingsPlanUtilizationSummary{
+		// 				Name: to.Ptr("66cccc66-6ccc-6c66-666c-66cc6c6c66c6_222d22dd-d2d2-2dd2-222d-2dd2222ddddd_202111"),
+		// 				Type: to.Ptr("Microsoft.CostManagement/benefitUtilizationSummaries"),
+		// 				ID: to.Ptr("/providers/Microsoft.BillingBenefits/savingsPlanOrders/66cccc66-6ccc-6c66-666c-66cc6c6c66c6/savingsPlans/222d22dd-d2d2-2dd2-222d-2dd2222ddddd/providers/Microsoft.CostManagement/benefitUtilizationSummaries/66cccc66-6ccc-6c66-666c-66cc6c6c66c6_222d22dd-d2d2-2dd2-222d-2dd2222ddddd_202111"),
+		// 				Kind: to.Ptr(armcostmanagement.BenefitKindSavingsPlan),
+		// 				Properties: &armcostmanagement.SavingsPlanUtilizationSummaryProperties{
+		// 					ArmSKUName: to.Ptr("Compute_Savings_Plan"),
+		// 					AvgUtilizationPercentage: to.Ptr[float64](90),
+		// 					BenefitID: to.Ptr("/providers/Microsoft.BillingBenefits/savingsPlanOrders/66cccc66-6ccc-6c66-666c-66cc6c6c66c6/savingsPlans/222d22dd-d2d2-2dd2-222d-2dd2222ddddd"),
+		// 					BenefitOrderID: to.Ptr("/providers/Microsoft.BillingBenefits/savingsPlanOrders/66cccc66-6ccc-6c66-666c-66cc6c6c66c6"),
+		// 					BenefitType: to.Ptr(armcostmanagement.BenefitKindSavingsPlan),
+		// 					MaxUtilizationPercentage: to.Ptr[float64](100),
+		// 					MinUtilizationPercentage: to.Ptr[float64](80),
+		// 					UsageDate: to.Ptr(time.Date(2022, time.October, 16, 0, 0, 0, 0, time.UTC)),
+		// 				},
+		// 			},
+		// 			&armcostmanagement.SavingsPlanUtilizationSummary{
+		// 				Name: to.Ptr("66cccc66-6ccc-6c66-666c-66cc6c6c66c6_222d22dd-d2d2-2dd2-222d-2dd2222ddddd_202112"),
+		// 				Type: to.Ptr("Microsoft.CostManagement/benefitUtilizationSummaries"),
+		// 				ID: to.Ptr("/providers/Microsoft.BillingBenefits/savingsPlanOrders/66cccc66-6ccc-6c66-666c-66cc6c6c66c6/savingsPlans/222d22dd-d2d2-2dd2-222d-2dd2222ddddd/providers/Microsoft.CostManagement/benefitUtilizationSummaries/66cccc66-6ccc-6c66-666c-66cc6c6c66c6_222d22dd-d2d2-2dd2-222d-2dd2222ddddd_202112"),
+		// 				Kind: to.Ptr(armcostmanagement.BenefitKindSavingsPlan),
+		// 				Properties: &armcostmanagement.SavingsPlanUtilizationSummaryProperties{
+		// 					ArmSKUName: to.Ptr("Compute_Savings_Plan"),
+		// 					AvgUtilizationPercentage: to.Ptr[float64](80),
+		// 					BenefitID: to.Ptr("/providers/Microsoft.BillingBenefits/savingsPlanOrders/66cccc66-6ccc-6c66-666c-66cc6c6c66c6/savingsPlans/222d22dd-d2d2-2dd2-222d-2dd2222ddddd"),
+		// 					BenefitOrderID: to.Ptr("/providers/Microsoft.BillingBenefits/savingsPlanOrders/66cccc66-6ccc-6c66-666c-66cc6c6c66c6"),
+		// 					BenefitType: to.Ptr(armcostmanagement.BenefitKindSavingsPlan),
+		// 					MaxUtilizationPercentage: to.Ptr[float64](90),
+		// 					MinUtilizationPercentage: to.Ptr[float64](70),
+		// 					UsageDate: to.Ptr(time.Date(2022, time.October, 17, 0, 0, 0, 0, time.UTC)),
+		// 				},
+		// 			},
+		// 		},
+		// 	},
+		// }
+	}
+}

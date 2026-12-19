@@ -1,0 +1,85 @@
+package armcostmanagement_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azcore/to"
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/costmanagement/armcostmanagement/v3"
+)
+
+// Generated from example definition: 2026-06-01/DepartmentDimensionsListExpandAndTop.json
+func ExampleDimensionsClient_NewListPager_departmentDimensionsListExpandAndTopLegacy() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armcostmanagement.NewClientFactory(cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	pager := clientFactory.NewDimensionsClient().NewListPager("providers/Microsoft.Billing/billingAccounts/100/departments/123", &armcostmanagement.DimensionsClientListOptions{
+		Expand: to.Ptr("properties/data"),
+		Top:    to.Ptr[int32](5)})
+	for pager.More() {
+		page, err := pager.NextPage(ctx)
+		if err != nil {
+			log.Fatalf("failed to advance page: %v", err)
+		}
+		for _, v := range page.Value {
+			// You could use page here. We use blank identifier for just demo purposes.
+			_ = v
+		}
+		// If the HTTP response code is 200 as defined in example definition, your page structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+		// page = armcostmanagement.DimensionsClientListResponse{
+		// 	DimensionsListResult: armcostmanagement.DimensionsListResult{
+		// 		Value: []*armcostmanagement.Dimension{
+		// 			{
+		// 				Name: to.Ptr("dimensions_ResourceGroup_2018-05-01_2018-05-31_5"),
+		// 				Type: to.Ptr("microsoft.CostManagement/dimensions"),
+		// 				ID: to.Ptr("/providers/Microsoft.Billing/billingAccounts/100/departments/123/providers/microsoft.CostManagement/dimensions_ResourceGroup_2018-05-01_2018-05-31_5"),
+		// 				Properties: &armcostmanagement.DimensionProperties{
+		// 					Description: to.Ptr("Resource group"),
+		// 					Category: to.Ptr("ResourceGroup"),
+		// 					Data: []*string{
+		// 						to.Ptr("thoroetrg01"),
+		// 						to.Ptr("default-notificationhubs-westus"),
+		// 						to.Ptr("jedikeyvaultrg"),
+		// 						to.Ptr("contosocodeflow8d4a"),
+		// 						to.Ptr("noobaa"),
+		// 					},
+		// 					FilterEnabled: to.Ptr(true),
+		// 					GroupingEnabled: to.Ptr(true),
+		// 					Total: to.Ptr[int32](377),
+		// 					UsageEnd: to.Ptr(time.Date(2018, time.May, 31, 7, 0, 0, 0, time.UTC)),
+		// 					UsageStart: to.Ptr(time.Date(2018, time.May, 1, 7, 0, 0, 0, time.UTC)),
+		// 				},
+		// 			},
+		// 			{
+		// 				Name: to.Ptr("dimensions_ResourceType_2018-05-01_2018-05-31_5"),
+		// 				Type: to.Ptr("microsoft.CostManagement/dimensions"),
+		// 				ID: to.Ptr("/providers/Microsoft.Billing/billingAccounts/100/departments/123/providers/microsoft.CostManagement/dimensions_ResourceType_2018-05-01_2018-05-31_5"),
+		// 				Properties: &armcostmanagement.DimensionProperties{
+		// 					Description: to.Ptr("Resource type"),
+		// 					Category: to.Ptr("ResourceType"),
+		// 					Data: []*string{
+		// 						to.Ptr("microsoft.automation/automationaccounts"),
+		// 						to.Ptr("microsoft.databricks/workspaces"),
+		// 						to.Ptr("microsoft.dbformysql/servers"),
+		// 						to.Ptr("microsoft.containerregistry/registries"),
+		// 						to.Ptr("microsoft.search/searchservices"),
+		// 					},
+		// 					FilterEnabled: to.Ptr(true),
+		// 					GroupingEnabled: to.Ptr(true),
+		// 					Total: to.Ptr[int32](37),
+		// 					UsageEnd: to.Ptr(time.Date(2018, time.May, 31, 7, 0, 0, 0, time.UTC)),
+		// 					UsageStart: to.Ptr(time.Date(2018, time.May, 1, 7, 0, 0, 0, time.UTC)),
+		// 				},
+		// 			},
+		// 		},
+		// 	},
+		// }
+	}
+}

@@ -1,0 +1,21 @@
+const { AzureQuotaExtensionAPI } = require("@azure/arm-quota");
+const { DefaultAzureCredential } = require("@azure/identity");
+
+/**
+ * This sample demonstrates how to get a list of current usage for all resources for the scope specified.
+ *
+ * @summary get a list of current usage for all resources for the scope specified.
+ * x-ms-original-file: 2026-09-01-preview/getNetworkUsages.json
+ */
+async function quotasListUsagesForNetwork() {
+  const credential = new DefaultAzureCredential();
+  const client = new AzureQuotaExtensionAPI(credential);
+  const resArray = new Array();
+  for await (const item of client.usages.list(
+    "subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Network/locations/eastus",
+  )) {
+    resArray.push(item);
+  }
+
+  console.log(resArray);
+}

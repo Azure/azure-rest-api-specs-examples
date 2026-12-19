@@ -480450,3 +480450,12 @@ id,file,release_id
 944915,specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor/stable/2026-04-01/examples-js/NetworkExperimentListByResourceGroupProfiles.js,8131
 944916,specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor/stable/2026-04-01/examples-js/FrontdoorPurgeContent.js,8131
 944917,specification/frontdoor/resource-manager/Microsoft.Network/FrontDoor/stable/2026-04-01/examples-js/FrontdoorRulesEngineList.js,8131
+944918,specification/compute/resource-manager/Microsoft.Compute/Recommender/stable/2026-12-05/examples-js/GetSpotPlacementScores.js,8132
+944919,specification/compute/resource-manager/Microsoft.Compute/Recommender/stable/2026-12-05/examples-js/GenerateSpotPlacementScores.js,8132
+944920,specification/compute/resource-manager/Microsoft.Compute/Recommender/stable/2026-12-05/examples-js/GenerateSpotPlacementScoresWithSpotPlusPriority.js,8132
+944921,specification/compute/resource-manager/Microsoft.Compute/Recommender/stable/2026-12-05/examples-js/GenerateSpotPlacementScoresWithoutDesiredLocation.js,8132
+944922,specification/compute/resource-manager/Microsoft.Compute/Recommender/stable/2026-12-05/examples-js/GetComputePlacementScores.js,8132
+944923,specification/compute/resource-manager/Microsoft.Compute/Recommender/stable/2026-12-05/examples-js/Operations_List_MaximumSet_Gen.js,8132
+944924,specification/compute/resource-manager/Microsoft.Compute/Recommender/stable/2026-12-05/examples-js/Operations_List_MinimumSet_Gen.js,8132
+944925,specification/compute/resource-manager/Microsoft.Compute/Recommender/stable/2026-12-05/examples-js/GenerateComputePlacementScores.js,8132
+944926,specification/compute/resource-manager/Microsoft.Compute/Recommender/stable/2026-12-05/examples-js/GenerateComputePlacementScoresWithoutDesiredLocation.js,8132

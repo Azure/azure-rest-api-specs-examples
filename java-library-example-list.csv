@@ -482753,3 +482753,11 @@ id,file,release_id
 947218,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_CreateWithSystemAssignedIdentity.js,8148
 947219,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_CreateWithUserAssignedIdentity.js,8148
 947220,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_ListBySubscription.js,8148
+947221,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-python/UpdateInstances_ListBySubscription.py,8149
+947222,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-python/UpdateInstances_CheckNameAvailability.py,8149
+947223,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-python/UpdateInstances_ListByResourceGroup.py,8149
+947224,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-python/Operations_List.py,8149
+947225,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-python/UpdateInstances_Delete.py,8149
+947226,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-python/UpdateInstances_Create.py,8149
+947227,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-python/UpdateInstances_Get.py,8149
+947228,specification/deviceupdate/resource-manager/Microsoft.DeviceUpdate/DuDeviceRegistry/preview/2026-11-02-preview/examples-python/UpdateInstances_Update.py,8149

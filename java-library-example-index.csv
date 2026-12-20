@@ -8148,3 +8148,4 @@ id,name,language,tag,package,version,date_epoch,date
 8147,@azure/arm-sql@12.0.0-beta.3,js,@azure/arm-sql_12.0.0-beta.3,@azure/arm-sql,12.0.0-beta.3,1797478758,12/17/2026
 8148,@azure/arm-windows365serviceconnector@1.0.0-beta.1,js,@azure/arm-windows365serviceconnector_1.0.0-beta.1,@azure/arm-windows365serviceconnector,1.0.0-beta.1,1797478756,12/17/2026
 8149,azure-mgmt-deviceregistrysoftwareupdate@1.0.0b1,python,azure-mgmt-deviceregistrysoftwareupdate_1.0.0b1,azure-mgmt-deviceregistrysoftwareupdate,1.0.0b1,1797579620,12/18/2026
+8150,azure-mgmt-deviceregistry@2.0.0,python,azure-mgmt-deviceregistry_2.0.0,azure-mgmt-deviceregistry,2.0.0,1797579615,12/18/2026

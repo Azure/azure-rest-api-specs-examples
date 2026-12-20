@@ -8151,3 +8151,4 @@ id,name,language,tag,package,version,date_epoch,date
 8150,azure-mgmt-deviceregistry@2.0.0,python,azure-mgmt-deviceregistry_2.0.0,azure-mgmt-deviceregistry,2.0.0,1797579615,12/18/2026
 8151,azure-mgmt-web@11.1.0,python,azure-mgmt-web_11.1.0,azure-mgmt-web,11.1.0,1797579560,12/18/2026
 8152,azure-mgmt-netapp@19.2.0b1,python,azure-mgmt-netapp_19.2.0b1,azure-mgmt-netapp,19.2.0b1,1797578853,12/18/2026
+8153,azure-mgmt-workloadorchestration@1.0.0b2,python,azure-mgmt-workloadorchestration_1.0.0b2,azure-mgmt-workloadorchestration,1.0.0b2,1797574363,12/18/2026

@@ -1,0 +1,65 @@
+from azure.identity import DefaultAzureCredential
+
+from azure.mgmt.workloadorchestration import WorkloadOrchestrationMgmtClient
+
+"""
+# PREREQUISITES
+    pip install azure-identity
+    pip install azure-mgmt-workloadorchestration
+# USAGE
+    python targets_create_or_update_maximum_set_gen.py
+
+    Before run the sample, please set the values of the client ID, tenant ID and client secret
+    of the AAD application as environment variables: AZURE_CLIENT_ID, AZURE_TENANT_ID,
+    AZURE_CLIENT_SECRET. For more info about how to get the value, please see:
+    https://docs.microsoft.com/azure/active-directory/develop/howto-create-service-principal-portal
+"""
+
+
+def main():
+    client = WorkloadOrchestrationMgmtClient(
+        credential=DefaultAzureCredential(),
+        subscription_id="SUBSCRIPTION_ID",
+    )
+
+    response = client.targets.begin_create_or_update(
+        resource_group_name="rgconfigurationmanager",
+        target_name="testname",
+        resource={
+            "extendedLocation": {"name": "ggfwkwklvvkrmlysvvhcj", "type": "EdgeZone"},
+            "location": "yimw",
+            "properties": {
+                "capabilities": ["jo"],
+                "contextId": "/subscriptions/612CB927-8AC8-42DD-B74E-C676C3960BA5/resourceGroups/rgconfigurationmanager/providers/Microsoft.Edge/contexts/testContext",
+                "description": "tprpzngmtoweelhwwilawu",
+                "displayName": "uqslbtoqsdhxuzhjyxxhh",
+                "hierarchyLevel": "gfeixwakwerayliymdejq",
+                "solutionScope": "testname",
+                "state": "active",
+                "status": {
+                    "deployed": 23,
+                    "expectedRunningJobId": 26,
+                    "generation": 6,
+                    "lastModified": "2026-04-03T06:50:31.397Z",
+                    "runningJobId": 14,
+                    "status": "cgnpefkydfiqivyeggo",
+                    "statusDetails": "tigubrypckktt",
+                    "targetStatuses": [
+                        {
+                            "componentStatuses": [{"name": "xyucclhkogrcbyasbibiuvjwxmw", "status": "iimiidgzeawmi"}],
+                            "name": "jtgdfywzpqjvyigrqy",
+                            "status": "uq",
+                        }
+                    ],
+                },
+                "targetSpecification": {},
+            },
+            "tags": {},
+        },
+    ).result()
+    print(response)
+
+
+# x-ms-original-file: 2026-05-01-preview/Targets_CreateOrUpdate_MaximumSet_Gen.json
+if __name__ == "__main__":
+    main()

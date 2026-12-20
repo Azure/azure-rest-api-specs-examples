@@ -1,0 +1,36 @@
+from azure.identity import DefaultAzureCredential
+
+from azure.mgmt.web import WebSiteManagementClient
+
+"""
+# PREREQUISITES
+    pip install azure-identity
+    pip install azure-mgmt-web
+# USAGE
+    python site_silo_virtual_network_connections_list_site_silo_vnet_connections_empty.py
+
+    Before run the sample, please set the values of the client ID, tenant ID and client secret
+    of the AAD application as environment variables: AZURE_CLIENT_ID, AZURE_TENANT_ID,
+    AZURE_CLIENT_SECRET. For more info about how to get the value, please see:
+    https://docs.microsoft.com/azure/active-directory/develop/howto-create-service-principal-portal
+"""
+
+
+def main():
+    client = WebSiteManagementClient(
+        credential=DefaultAzureCredential(),
+        subscription_id="SUBSCRIPTION_ID",
+    )
+
+    response = client.site_silo_virtual_network_connections.list_site_silo_vnet_connections(
+        resource_group_name="testrg123",
+        name="sitef6141",
+        silo_name="silo1",
+    )
+    for item in response:
+        print(item)
+
+
+# x-ms-original-file: 2026-08-01/SiteSiloVirtualNetworkConnections_ListSiteSiloVnetConnections_Empty.json
+if __name__ == "__main__":
+    main()

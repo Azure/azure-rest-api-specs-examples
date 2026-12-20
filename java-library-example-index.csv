@@ -8158,3 +8158,4 @@ id,name,language,tag,package,version,date_epoch,date
 8157,azure-mgmt-frontdoor@2.1.0,python,azure-mgmt-frontdoor_2.1.0,azure-mgmt-frontdoor,2.1.0,1797567379,12/18/2026
 8158,azure-mgmt-iotoperations@1.3.0,python,azure-mgmt-iotoperations_1.3.0,azure-mgmt-iotoperations,1.3.0,1797565417,12/18/2026
 8159,azure-mgmt-dataprotection@2.4.0b1,python,azure-mgmt-dataprotection_2.4.0b1,azure-mgmt-dataprotection,2.4.0b1,1797492283,12/17/2026
+8160,azure-mgmt-aigateway@1.0.0,python,azure-mgmt-aigateway_1.0.0,azure-mgmt-aigateway,1.0.0,1797491475,12/17/2026

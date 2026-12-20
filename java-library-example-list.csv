@@ -482739,3 +482739,17 @@ id,file,release_id
 947204,specification/sql/resource-manager/Microsoft.Sql/SQL/preview/2026-11-01-preview/examples-js/LongTermRetentionPolicyCreateOrUpdate.js,8147
 947205,specification/sql/resource-manager/Microsoft.Sql/SQL/preview/2026-11-01-preview/examples-js/AdministratorEnable.js,8147
 947206,specification/sql/resource-manager/Microsoft.Sql/SQL/preview/2026-11-01-preview/examples-js/DatabaseTableGet.js,8147
+947207,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_Get.js,8148
+947208,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_ListByResourceGroup.js,8148
+947209,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/Operations_List.js,8148
+947210,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_ClearTargetResourceIdentityMappings.js,8148
+947211,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_Update.js,8148
+947212,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_UpdateTargetResourceIdentityMappings.js,8148
+947213,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_UpdateWithSystemAndUserAssignedIdentityMappings.js,8148
+947214,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_Delete.js,8148
+947215,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_CreateOrUpdateWithTargetResourceIdentityMappings.js,8148
+947216,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_CreateWithMultipleUserAssignedIdentities.js,8148
+947217,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_CreateWithSystemAndUserAssignedIdentities.js,8148
+947218,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_CreateWithSystemAssignedIdentity.js,8148
+947219,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_CreateWithUserAssignedIdentity.js,8148
+947220,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-js/ServiceConnectors_ListBySubscription.js,8148

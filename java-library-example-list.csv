@@ -483358,3 +483358,9 @@ id,file,release_id
 947823,specification/quota/resource-manager/Microsoft.Quota/Quota/preview/2026-09-01-preview/examples-python/getNetworkQuotaLimits.py,8155
 947824,specification/quota/resource-manager/Microsoft.Quota/Quota/preview/2026-09-01-preview/examples-python/putMachineLearningServicesQuotaRequestLowPriority.py,8155
 947825,specification/quota/resource-manager/Microsoft.Quota/Quota/preview/2026-09-01-preview/examples-python/getComputeOneSkuUsages.py,8155
+947826,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-python/ManagedOps_Get.py,8156
+947827,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-python/ManagedOps_Delete.py,8156
+947828,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-python/ManagedOps_List.py,8156
+947829,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-python/ManagedOps_Update.py,8156
+947830,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-python/Operations_List.py,8156
+947831,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2026-01-06-preview/examples-python/ManagedOps_CreateOrUpdate.py,8156

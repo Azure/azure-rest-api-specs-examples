@@ -483994,3 +483994,17 @@ id,file,release_id
 948459,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceListByResourceGroup.go,8167
 948460,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceValidateUpdate.go,8167
 948461,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceGetOperations.go,8167
+948462,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsOptionsOperations_Get_MaximumSet_Gen.go,8168
+948463,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsOptionsOperations_ListByParent_MaximumSet_Gen.go,8168
+948464,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsSummaryOperations_Get_MaximumSet_Gen.go,8168
+948465,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsSummaryOperations_ListByParent_MaximumSet_Gen.go,8168
+948466,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsManagedEnvironmentOperations_Get_MaximumSet_Gen.go,8168
+948467,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsManagedEnvironmentOperations_ListByParent_MaximumSet_Gen.go,8168
+948468,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsAssessmentOperations_Create_MaximumSet_Gen.go,8168
+948469,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsAssessmentOperations_DownloadUrl_MaximumSet_Gen.go,8168
+948470,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsAssessmentOperations_Delete_MaximumSet_Gen.go,8168
+948471,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsAssessmentOperations_Get_MaximumSet_Gen.go,8168
+948472,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsAssessmentOperations_ListByParent_MaximumSet_Gen.go,8168
+948473,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/AssessedWebApplicationOperations_Get_MaximumSet_Gen.go,8168
+948474,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/AssessedWebApplicationOperations_ListByParent_MaximumSet_Gen.go,8168
+948475,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-go/ContainerAppsCostDetailOperations_ListByParent_MaximumSet_Gen.go,8168

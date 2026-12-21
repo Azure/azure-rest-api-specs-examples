@@ -483977,3 +483977,7 @@ id,file,release_id
 948442,specification/saas/resource-manager/Microsoft.SaaS/Saas/stable/2026-04-01/examples-go/SaasGetSubscriptionOperationStatus.go,8165
 948443,specification/saas/resource-manager/Microsoft.SaaS/Saas/stable/2026-04-01/examples-go/SaasGetTenantOperationStatus.go,8165
 948444,specification/saas/resource-manager/Microsoft.SaaS/Saas/stable/2026-04-01/examples-go/SaasGetOperations.go,8165
+948445,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-go/OperationsList.go,8166
+948446,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-go/EstimatePricesPartialPrice.go,8166
+948447,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-go/EstimatePricesVmAndDisk.go,8166
+948448,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-go/EstimatePricesOperationResultGet.go,8166

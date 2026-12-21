@@ -8175,3 +8175,4 @@ id,name,language,tag,package,version,date_epoch,date
 8174,@azure/arm-maps@4.0.0,js,@azure/arm-maps_4.0.0,@azure/arm-maps,4.0.0,1797840126,12/21/2026
 8175,azure-mgmt-costmanagementpriceestimation@1.0.0b1,python,azure-mgmt-costmanagementpriceestimation_1.0.0b1,azure-mgmt-costmanagementpriceestimation,1.0.0b1,1797851695,12/21/2026
 8176,azure-mgmt-marketplaceprofessionalservice@1.0.0b1,python,azure-mgmt-marketplaceprofessionalservice_1.0.0b1,azure-mgmt-marketplaceprofessionalservice,1.0.0b1,1797850431,12/21/2026
+8177,azure-mgmt-purestorageblock@1.1.0,python,azure-mgmt-purestorageblock_1.1.0,azure-mgmt-purestorageblock,1.1.0,1797482581,12/17/2026

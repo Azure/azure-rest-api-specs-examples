@@ -8174,3 +8174,4 @@ id,name,language,tag,package,version,date_epoch,date
 8173,@azure/arm-migratecontainerappsassessments@1.0.0-beta.1,js,@azure/arm-migratecontainerappsassessments_1.0.0-beta.1,@azure/arm-migratecontainerappsassessments,1.0.0-beta.1,1797840538,12/21/2026
 8174,@azure/arm-maps@4.0.0,js,@azure/arm-maps_4.0.0,@azure/arm-maps,4.0.0,1797840126,12/21/2026
 8175,azure-mgmt-costmanagementpriceestimation@1.0.0b1,python,azure-mgmt-costmanagementpriceestimation_1.0.0b1,azure-mgmt-costmanagementpriceestimation,1.0.0b1,1797851695,12/21/2026
+8176,azure-mgmt-marketplaceprofessionalservice@1.0.0b1,python,azure-mgmt-marketplaceprofessionalservice_1.0.0b1,azure-mgmt-marketplaceprofessionalservice,1.0.0b1,1797850431,12/21/2026

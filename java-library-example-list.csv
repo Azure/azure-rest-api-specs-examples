@@ -484108,3 +484108,16 @@ id,file,release_id
 948573,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-python/OperationsList.py,8175
 948574,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-python/EstimatePricesPartialPrice.py,8175
 948575,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-python/EstimatePricesOperationResultGet.py,8175
+948576,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServicePut.py,8176
+948577,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceValidateUpdate.py,8176
+948578,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceListByResourceGroup.py,8176
+948579,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceGetSubscriptionOperationStatus.py,8176
+948580,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceListBySubscription.py,8176
+948581,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceGetOperations.py,8176
+948582,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceUpdate.py,8176
+948583,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceGet.py,8176
+948584,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceDelete.py,8176
+948585,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceValidatePurchaseByResourceGroup.py,8176
+948586,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceCheckNameAvailability.py,8176
+948587,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceValidatePurchaseBySubscription.py,8176
+948588,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-python/ProfessionalServiceUnsubscribe.py,8176

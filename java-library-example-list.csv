@@ -484104,3 +484104,7 @@ id,file,release_id
 948569,specification/maps/resource-manager/Microsoft.Maps/Maps/stable/2026-12-01/examples-js/CreateAccountEncryption.js,8174
 948570,specification/maps/resource-manager/Microsoft.Maps/Maps/stable/2026-12-01/examples-js/CreateAccountGen2.js,8174
 948571,specification/maps/resource-manager/Microsoft.Maps/Maps/stable/2026-12-01/examples-js/CreateAccountManagedIdentity.js,8174
+948572,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-python/EstimatePricesVmAndDisk.py,8175
+948573,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-python/OperationsList.py,8175
+948574,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-python/EstimatePricesPartialPrice.py,8175
+948575,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-python/EstimatePricesOperationResultGet.py,8175

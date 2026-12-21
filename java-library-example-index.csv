@@ -8168,3 +8168,4 @@ id,name,language,tag,package,version,date_epoch,date
 8167,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/marketplace/armmarketplaceprofessionalservice@v0.1.0,go,sdk/resourcemanager/marketplace/armmarketplaceprofessionalservice/v0.1.0,sdk/resourcemanager/marketplace/armmarketplaceprofessionalservice,v0.1.0,1797846170,12/21/2026
 8168,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/migrate/armmigratecontainerappsassessments@v0.1.0,go,sdk/resourcemanager/migrate/armmigratecontainerappsassessments/v0.1.0,sdk/resourcemanager/migrate/armmigratecontainerappsassessments,v0.1.0,1797840573,12/21/2026
 8169,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/maps/armmaps/v2@v2.0.0,go,sdk/resourcemanager/maps/armmaps/v2.0.0,sdk/resourcemanager/maps/armmaps,v2.0.0,1797840203,12/21/2026
+8170,@azure/arm-marketplacesaas@1.0.0-beta.1,js,@azure/arm-marketplacesaas_1.0.0-beta.1,@azure/arm-marketplacesaas,1.0.0-beta.1,1797849861,12/21/2026

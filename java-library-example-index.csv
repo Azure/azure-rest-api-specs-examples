@@ -8163,3 +8163,4 @@ id,name,language,tag,package,version,date_epoch,date
 8162,azure-mgmt-confluent@3.0.0b3,python,azure-mgmt-confluent_3.0.0b3,azure-mgmt-confluent,3.0.0b3,1797482880,12/17/2026
 8163,azure-mgmt-resiliencemanagement@1.1.0b1,python,azure-mgmt-resiliencemanagement_1.1.0b1,azure-mgmt-resiliencemanagement,1.1.0b1,1797482857,12/17/2026
 8164,azure-mgmt-enclave@2.0.0b1,python,azure-mgmt-enclave_2.0.0b1,azure-mgmt-enclave,2.0.0b1,1797482787,12/17/2026
+8165,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/marketplace/armmarketplacesaas@v0.1.0,go,sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0,sdk/resourcemanager/marketplace/armmarketplacesaas,v0.1.0,1797848650,12/21/2026

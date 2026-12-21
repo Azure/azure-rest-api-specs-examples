@@ -8171,3 +8171,4 @@ id,name,language,tag,package,version,date_epoch,date
 8170,@azure/arm-marketplacesaas@1.0.0-beta.1,js,@azure/arm-marketplacesaas_1.0.0-beta.1,@azure/arm-marketplacesaas,1.0.0-beta.1,1797849861,12/21/2026
 8171,@azure/arm-costmanagementpriceestimation@1.0.0-beta.1,js,@azure/arm-costmanagementpriceestimation_1.0.0-beta.1,@azure/arm-costmanagementpriceestimation,1.0.0-beta.1,1797847563,12/21/2026
 8172,@azure/arm-marketplaceprofessionalservice@1.0.0-beta.1,js,@azure/arm-marketplaceprofessionalservice_1.0.0-beta.1,@azure/arm-marketplaceprofessionalservice,1.0.0-beta.1,1797847454,12/21/2026
+8173,@azure/arm-migratecontainerappsassessments@1.0.0-beta.1,js,@azure/arm-migratecontainerappsassessments_1.0.0-beta.1,@azure/arm-migratecontainerappsassessments,1.0.0-beta.1,1797840538,12/21/2026

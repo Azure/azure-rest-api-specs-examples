@@ -484068,3 +484068,17 @@ id,file,release_id
 948533,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceUpdate.js,8172
 948534,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServicePut.js,8172
 948535,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceValidatePurchaseBySubscription.js,8172
+948536,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsAssessmentOperations_Create_MaximumSet_Gen.js,8173
+948537,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsSummaryOperations_Get_MaximumSet_Gen.js,8173
+948538,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsManagedEnvironmentOperations_Get_MaximumSet_Gen.js,8173
+948539,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsAssessmentOperations_ListByParent_MaximumSet_Gen.js,8173
+948540,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsAssessmentOperations_DownloadUrl_MaximumSet_Gen.js,8173
+948541,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsOptionsOperations_Get_MaximumSet_Gen.js,8173
+948542,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsOptionsOperations_ListByParent_MaximumSet_Gen.js,8173
+948543,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/AssessedWebApplicationOperations_Get_MaximumSet_Gen.js,8173
+948544,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsAssessmentOperations_Delete_MaximumSet_Gen.js,8173
+948545,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/AssessedWebApplicationOperations_ListByParent_MaximumSet_Gen.js,8173
+948546,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsCostDetailOperations_ListByParent_MaximumSet_Gen.js,8173
+948547,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsSummaryOperations_ListByParent_MaximumSet_Gen.js,8173
+948548,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsManagedEnvironmentOperations_ListByParent_MaximumSet_Gen.js,8173
+948549,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-js/ContainerAppsAssessmentOperations_Get_MaximumSet_Gen.js,8173

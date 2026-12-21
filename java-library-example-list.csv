@@ -484055,3 +484055,16 @@ id,file,release_id
 948520,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-js/OperationsList.js,8171
 948521,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-js/EstimatePricesPartialPrice.js,8171
 948522,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-js/EstimatePricesVmAndDisk.js,8171
+948523,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceGetSubscriptionOperationStatus.js,8172
+948524,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceListBySubscription.js,8172
+948525,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceUnsubscribe.js,8172
+948526,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceListByResourceGroup.js,8172
+948527,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceDelete.js,8172
+948528,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceValidateUpdate.js,8172
+948529,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceValidatePurchaseByResourceGroup.js,8172
+948530,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceCheckNameAvailability.js,8172
+948531,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceGet.js,8172
+948532,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceGetOperations.js,8172
+948533,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceUpdate.js,8172
+948534,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServicePut.js,8172
+948535,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-js/ProfessionalServiceValidatePurchaseBySubscription.js,8172

@@ -484051,3 +484051,7 @@ id,file,release_id
 948516,specification/saas/resource-manager/Microsoft.SaaS/Saas/stable/2026-04-01/examples-js/SaasDelete.js,8170
 948517,specification/saas/resource-manager/Microsoft.SaaS/Saas/stable/2026-04-01/examples-js/SaasGetSubscriptionOperationStatus.js,8170
 948518,specification/saas/resource-manager/Microsoft.SaaS/Saas/stable/2026-04-01/examples-js/SaasValidateUpdate.js,8170
+948519,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-js/EstimatePricesOperationResultGet.js,8171
+948520,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-js/OperationsList.js,8171
+948521,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-js/EstimatePricesPartialPrice.js,8171
+948522,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-js/EstimatePricesVmAndDisk.js,8171

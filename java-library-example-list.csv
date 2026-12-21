@@ -483981,3 +483981,16 @@ id,file,release_id
 948446,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-go/EstimatePricesPartialPrice.go,8166
 948447,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-go/EstimatePricesVmAndDisk.go,8166
 948448,specification/cost-management/resource-manager/Microsoft.CostManagement/PriceEstimation/preview/2026-10-01-preview/examples-go/EstimatePricesOperationResultGet.go,8166
+948449,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceCheckNameAvailability.go,8167
+948450,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceListBySubscription.go,8167
+948451,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceValidatePurchaseByResourceGroup.go,8167
+948452,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceValidatePurchaseBySubscription.go,8167
+948453,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceGetSubscriptionOperationStatus.go,8167
+948454,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServicePut.go,8167
+948455,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceDelete.go,8167
+948456,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceUnsubscribe.go,8167
+948457,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceUpdate.go,8167
+948458,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceGet.go,8167
+948459,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceListByResourceGroup.go,8167
+948460,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceValidateUpdate.go,8167
+948461,specification/professionalservice/resource-manager/Microsoft.ProfessionalService/ProfessionalService/stable/2026-05-01/examples-go/ProfessionalServiceGetOperations.go,8167

@@ -484949,3 +484949,17 @@ id,file,release_id
 949414,specification/sql/resource-manager/Microsoft.Sql/SQL/preview/2026-11-01-preview/examples-python/ManagedInstancValidateAzureKeyVaultEncryptionKey.py,8178
 949415,specification/sql/resource-manager/Microsoft.Sql/SQL/preview/2026-11-01-preview/examples-python/DatabaseVulnerabilityAssessmentRuleBaselineDelete.py,8178
 949416,specification/sql/resource-manager/Microsoft.Sql/SQL/preview/2026-11-01-preview/examples-python/DatabaseSqlVulnerabilityAssessmentRuleBaselineGet.py,8178
+949417,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_CreateOrUpdateWithTargetResourceIdentityMappings.py,8179
+949418,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_CreateWithSystemAssignedIdentity.py,8179
+949419,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_Get.py,8179
+949420,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_UpdateWithSystemAndUserAssignedIdentityMappings.py,8179
+949421,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/Operations_List.py,8179
+949422,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_Delete.py,8179
+949423,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_Update.py,8179
+949424,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_CreateWithUserAssignedIdentity.py,8179
+949425,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_ListByResourceGroup.py,8179
+949426,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_ListBySubscription.py,8179
+949427,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_ClearTargetResourceIdentityMappings.py,8179
+949428,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_CreateWithMultipleUserAssignedIdentities.py,8179
+949429,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_CreateWithSystemAndUserAssignedIdentities.py,8179
+949430,specification/windows365/resource-manager/Microsoft.Windows365/Windows365/preview/2026-11-01-preview/examples-python/ServiceConnectors_UpdateTargetResourceIdentityMappings.py,8179

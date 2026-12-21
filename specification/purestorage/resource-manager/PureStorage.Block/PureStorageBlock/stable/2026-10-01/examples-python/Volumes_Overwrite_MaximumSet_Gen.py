@@ -1,0 +1,43 @@
+from azure.identity import DefaultAzureCredential
+
+from azure.mgmt.purestorageblock import PureStorageBlockMgmtClient
+
+"""
+# PREREQUISITES
+    pip install azure-identity
+    pip install azure-mgmt-purestorageblock
+# USAGE
+    python volumes_overwrite_maximum_set_gen.py
+
+    Before run the sample, please set the values of the client ID, tenant ID and client secret
+    of the AAD application as environment variables: AZURE_CLIENT_ID, AZURE_TENANT_ID,
+    AZURE_CLIENT_SECRET. For more info about how to get the value, please see:
+    https://docs.microsoft.com/azure/active-directory/develop/howto-create-service-principal-portal
+"""
+
+
+def main():
+    client = PureStorageBlockMgmtClient(
+        credential=DefaultAzureCredential(),
+        subscription_id="SUBSCRIPTION_ID",
+    )
+
+    client.volumes.begin_overwrite(
+        resource_group_name="rgpurestorage",
+        storage_pool_name="storagepool-01",
+        volume_group_name="volumegroup-01",
+        volume_name="volume-01",
+        body={
+            "sourceType": "snapshot",
+            "sourceVolumeGroupResourceId": "/subscriptions/11111111-1111-1111-1111-111111111111/resourceGroups/rgpurestorage/providers/PureStorage.Block/storagePools/storagepool-01/volumeGroups/volumegroup-01",
+            "sourceVolumeSnapshot": {
+                "volumeGroupSnapshotResourceId": "/subscriptions/11111111-1111-1111-1111-111111111111/resourceGroups/rgpurestorage/providers/PureStorage.Block/storagePools/storagepool-01/volumeGroups/volumegroup-01/snapshots/snapshot-01",
+                "volumeSnapshotName": "volume-01",
+            },
+        },
+    ).result()
+
+
+# x-ms-original-file: 2026-10-01/Volumes_Overwrite_MaximumSet_Gen.json
+if __name__ == "__main__":
+    main()

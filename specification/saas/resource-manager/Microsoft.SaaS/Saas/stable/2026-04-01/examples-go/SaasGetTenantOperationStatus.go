@@ -1,0 +1,38 @@
+package armmarketplacesaas_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/marketplace/armmarketplacesaas"
+)
+
+// Generated from example definition: 2026-04-01/SaasGetTenantOperationStatus.json
+func ExampleSaasOperationStatusesClient_GetTenantOperationStatus() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armmarketplacesaas.NewClientFactory("<subscriptionID>", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	res, err := clientFactory.NewSaasOperationStatusesClient().GetTenantOperationStatus(ctx, "e24b5b6b-2dfc-41ea-c457-46d0c42494af", nil)
+	if err != nil {
+		log.Fatalf("failed to finish the request: %v", err)
+	}
+	// You could use response here. We use blank identifier for just demo purposes.
+	_ = res
+	// If the HTTP response code is 200 as defined in example definition, your response structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+	// res = armmarketplacesaas.SaasOperationStatusesClientGetTenantOperationStatusResponse{
+	// 	OperationStatusResult: armmarketplacesaas.OperationStatusResult{
+	// 		ID: to.Ptr("/providers/Microsoft.SaaS/operationStatuses/e24b5b6b-2dfc-41ea-c457-46d0c42494af"),
+	// 		Name: to.Ptr("e24b5b6b-2dfc-41ea-c457-46d0c42494af"),
+	// 		Status: to.Ptr("Succeeded"),
+	// 		StartTime: to.Ptr(time.Date(2025, time.June, 15, 10, 30, 0, 0, time.UTC)),
+	// 		EndTime: to.Ptr(time.Date(2025, time.June, 15, 10, 31, 0, 0, time.UTC)),
+	// 	},
+	// }
+}

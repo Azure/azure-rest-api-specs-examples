@@ -8187,3 +8187,4 @@ id,name,language,tag,package,version,date_epoch,date
 8186,azure-mgmt-marketplacesaas@1.0.0b1,python,azure-mgmt-marketplacesaas_1.0.0b1,azure-mgmt-marketplacesaas,1.0.0b1,1797912434,12/22/2026
 8187,azure-mgmt-carbonoptimization@1.1.0b1,python,azure-mgmt-carbonoptimization_1.1.0b1,azure-mgmt-carbonoptimization,1.1.0b1,1797482058,12/17/2026
 8188,azure-mgmt-eventgrid@10.5.0b3,python,azure-mgmt-eventgrid_10.5.0b3,azure-mgmt-eventgrid,10.5.0b3,1797482055,12/17/2026
+8189,azure-mgmt-managednetworkfabric@3.0.0b1,python,azure-mgmt-managednetworkfabric_3.0.0b1,azure-mgmt-managednetworkfabric,3.0.0b1,1797482040,12/17/2026

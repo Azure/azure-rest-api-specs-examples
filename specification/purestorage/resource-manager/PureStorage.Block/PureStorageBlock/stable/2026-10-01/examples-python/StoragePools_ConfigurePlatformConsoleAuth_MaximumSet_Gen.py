@@ -1,0 +1,40 @@
+from azure.identity import DefaultAzureCredential
+
+from azure.mgmt.purestorageblock import PureStorageBlockMgmtClient
+
+"""
+# PREREQUISITES
+    pip install azure-identity
+    pip install azure-mgmt-purestorageblock
+# USAGE
+    python storage_pools_configure_platform_console_auth_maximum_set_gen.py
+
+    Before run the sample, please set the values of the client ID, tenant ID and client secret
+    of the AAD application as environment variables: AZURE_CLIENT_ID, AZURE_TENANT_ID,
+    AZURE_CLIENT_SECRET. For more info about how to get the value, please see:
+    https://docs.microsoft.com/azure/active-directory/develop/howto-create-service-principal-portal
+"""
+
+
+def main():
+    client = PureStorageBlockMgmtClient(
+        credential=DefaultAzureCredential(),
+        subscription_id="SUBSCRIPTION_ID",
+    )
+
+    response = client.storage_pools.configure_platform_console_auth(
+        resource_group_name="rgpurestorage",
+        storage_pool_name="storagepool-01",
+        config={
+            "authType": "ssh",
+            "publicKey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl alice@example.com",
+            "role": "storage_admin",
+            "username": "alice",
+        },
+    )
+    print(response)
+
+
+# x-ms-original-file: 2026-10-01/StoragePools_ConfigurePlatformConsoleAuth_MaximumSet_Gen.json
+if __name__ == "__main__":
+    main()

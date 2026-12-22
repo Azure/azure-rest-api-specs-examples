@@ -8191,3 +8191,4 @@ id,name,language,tag,package,version,date_epoch,date
 8190,azure-mgmt-advisor@10.0.0b3,python,azure-mgmt-advisor_10.0.0b3,azure-mgmt-advisor,10.0.0b3,1797482032,12/17/2026
 8191,azure-mgmt-costmanagement@5.1.0,python,azure-mgmt-costmanagement_5.1.0,azure-mgmt-costmanagement,5.1.0,1797481257,12/17/2026
 8192,com.azure.resourcemanager:azure-resourcemanager-datatransfer:1.0.0-beta.3,java,com.azure.resourcemanager+azure-resourcemanager-datatransfer_1.0.0-beta.3,com.azure.resourcemanager+azure-resourcemanager-datatransfer,1.0.0-beta.3,1797921738,12/22/2026
+8193,com.azure.resourcemanager:azure-resourcemanager-appservice:2.58.0,java,com.azure.resourcemanager+azure-resourcemanager-appservice_2.58.0,com.azure.resourcemanager+azure-resourcemanager-appservice,2.58.0,1797516932,12/17/2026

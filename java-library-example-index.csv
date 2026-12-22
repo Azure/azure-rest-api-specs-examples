@@ -8185,3 +8185,4 @@ id,name,language,tag,package,version,date_epoch,date
 8184,azure-mgmt-migratecontainerappsassessments@1.0.0b1,python,azure-mgmt-migratecontainerappsassessments_1.0.0b1,azure-mgmt-migratecontainerappsassessments,1.0.0b1,1797923241,12/22/2026
 8185,azure-mgmt-maps@3.0.0,python,azure-mgmt-maps_3.0.0,azure-mgmt-maps,3.0.0,1797919277,12/22/2026
 8186,azure-mgmt-marketplacesaas@1.0.0b1,python,azure-mgmt-marketplacesaas_1.0.0b1,azure-mgmt-marketplacesaas,1.0.0b1,1797912434,12/22/2026
+8187,azure-mgmt-carbonoptimization@1.1.0b1,python,azure-mgmt-carbonoptimization_1.1.0b1,azure-mgmt-carbonoptimization,1.1.0b1,1797482058,12/17/2026

@@ -8183,3 +8183,4 @@ id,name,language,tag,package,version,date_epoch,date
 8182,@azure/arm-datatransfer@1.0.0-beta.1,js,@azure/arm-datatransfer_1.0.0-beta.1,@azure/arm-datatransfer,1.0.0-beta.1,1797925284,12/22/2026
 8183,azure-mgmt-datatransfer@1.0.0b3,python,azure-mgmt-datatransfer_1.0.0b3,azure-mgmt-datatransfer,1.0.0b3,1797928502,12/22/2026
 8184,azure-mgmt-migratecontainerappsassessments@1.0.0b1,python,azure-mgmt-migratecontainerappsassessments_1.0.0b1,azure-mgmt-migratecontainerappsassessments,1.0.0b1,1797923241,12/22/2026
+8185,azure-mgmt-maps@3.0.0,python,azure-mgmt-maps_3.0.0,azure-mgmt-maps,3.0.0,1797919277,12/22/2026

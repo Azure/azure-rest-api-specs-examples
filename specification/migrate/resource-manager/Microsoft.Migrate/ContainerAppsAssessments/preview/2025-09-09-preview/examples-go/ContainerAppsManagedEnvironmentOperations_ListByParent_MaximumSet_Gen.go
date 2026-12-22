@@ -1,0 +1,75 @@
+package armmigratecontainerappsassessments_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/migrate/armmigratecontainerappsassessments"
+)
+
+// Generated from example definition: 2025-09-09-preview/ContainerAppsManagedEnvironmentOperations_ListByParent_MaximumSet_Gen.json
+func ExampleContainerAppsManagedEnvironmentOperationsClient_NewListByParentPager() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armmigratecontainerappsassessments.NewClientFactory("572C3D3F-425D-4AE8-A935-72631EADDE56", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	pager := clientFactory.NewContainerAppsManagedEnvironmentOperationsClient().NewListByParentPager("rgcontainerAppsAssessments", "testProject", "testcontainerAppsAssessment", nil)
+	for pager.More() {
+		page, err := pager.NextPage(ctx)
+		if err != nil {
+			log.Fatalf("failed to advance page: %v", err)
+		}
+		for _, v := range page.Value {
+			// You could use page here. We use blank identifier for just demo purposes.
+			_ = v
+		}
+		// If the HTTP response code is 200 as defined in example definition, your page structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+		// page = armmigratecontainerappsassessments.ContainerAppsManagedEnvironmentOperationsClientListByParentResponse{
+		// 	ContainerAppsManagedEnvironmentListResult: armmigratecontainerappsassessments.ContainerAppsManagedEnvironmentListResult{
+		// 		Value: []*armmigratecontainerappsassessments.ContainerAppsManagedEnvironment{
+		// 			{
+		// 				Properties: &armmigratecontainerappsassessments.ContainerAppsManagedEnvironmentProperties{
+		// 					Region: to.Ptr("EastUs"),
+		// 					WorkloadProfileType: to.Ptr(armmigratecontainerappsassessments.ContainerAppsWorkloadProfileTypeConsumption),
+		// 					Cores: to.Ptr[float64](4),
+		// 					MemoryInGib: to.Ptr[float64](8),
+		// 					NumberOfContainerApps: to.Ptr[int32](3),
+		// 					MonthlyCost: to.Ptr[float64](150.5),
+		// 					ManagementFeeMonthlyCost: to.Ptr[float64](50),
+		// 					CreatedTimestamp: to.Ptr(time.Date(2025, time.February, 14, 7, 9, 9, 242000000, time.UTC)),
+		// 					UpdatedTimestamp: to.Ptr(time.Date(2025, time.February, 14, 7, 9, 9, 242000000, time.UTC)),
+		// 					ContainerApps: []*armmigratecontainerappsassessments.ContainerApp{
+		// 						{
+		// 							ContainerAppID: to.Ptr("/subscriptions/572C3D3F-425D-4AE8-A935-72631EADDE56/resourceGroups/rgcontainerAppsAssessments/providers/Microsoft.App/containerApps/testcontainerAppsAssessment-app1"),
+		// 							ContainerAppName: to.Ptr("testcontainerAppsAssessment-app1"),
+		// 							EnvironmentName: to.Ptr("testcontainerAppsAssessment-env"),
+		// 							Cores: to.Ptr[float64](1),
+		// 							MemoryInGib: to.Ptr[float64](2),
+		// 							MonthlyCost: to.Ptr[float64](50),
+		// 						},
+		// 					},
+		// 				},
+		// 				ID: to.Ptr("/subscriptions/572C3D3F-425D-4AE8-A935-72631EADDE56/resourceGroups/rgcontainerAppsAssessments/providers/Microsoft.Migrate/assessmentprojects/testProject/containerAppsAssessments/testcontainerAppsAssessment/managedEnvironments/testcontainerAppsAssessment-env"),
+		// 				Name: to.Ptr("testcontainerAppsAssessment-env"),
+		// 				Type: to.Ptr("Microsoft.Migrate/assessmentProjects/containerAppsAssessments/managedEnvironments"),
+		// 				SystemData: &armmigratecontainerappsassessments.SystemData{
+		// 					CreatedBy: to.Ptr("rfrp"),
+		// 					CreatedByType: to.Ptr(armmigratecontainerappsassessments.CreatedByTypeUser),
+		// 					CreatedAt: to.Ptr(time.Date(2025, time.February, 14, 7, 9, 8, 948000000, time.UTC)),
+		// 					LastModifiedBy: to.Ptr("xwqzbue"),
+		// 					LastModifiedByType: to.Ptr(armmigratecontainerappsassessments.CreatedByTypeUser),
+		// 					LastModifiedAt: to.Ptr(time.Date(2025, time.February, 14, 7, 9, 8, 948000000, time.UTC)),
+		// 				},
+		// 			},
+		// 		},
+		// 		NextLink: to.Ptr("https://microsoft.com/a"),
+		// 	},
+		// }
+	}
+}

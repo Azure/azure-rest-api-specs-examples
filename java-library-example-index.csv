@@ -8180,3 +8180,4 @@ id,name,language,tag,package,version,date_epoch,date
 8179,azure-mgmt-windows365serviceconnector@1.0.0b1,python,azure-mgmt-windows365serviceconnector_1.0.0b1,azure-mgmt-windows365serviceconnector,1.0.0b1,1797482547,12/17/2026
 8180,azure-mgmt-azurestackhcivm@1.0.0b2,python,azure-mgmt-azurestackhcivm_1.0.0b2,azure-mgmt-azurestackhcivm,1.0.0b2,1797482084,12/17/2026
 8181,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/datatransfer/armdatatransfer@v0.2.0,go,sdk/resourcemanager/datatransfer/armdatatransfer/v0.2.0,sdk/resourcemanager/datatransfer/armdatatransfer,v0.2.0,1797925717,12/22/2026
+8182,@azure/arm-datatransfer@1.0.0-beta.1,js,@azure/arm-datatransfer_1.0.0-beta.1,@azure/arm-datatransfer,1.0.0-beta.1,1797925284,12/22/2026

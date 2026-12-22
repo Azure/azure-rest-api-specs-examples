@@ -1,0 +1,33 @@
+from azure.identity import DefaultAzureCredential
+
+from azure.mgmt.costmanagementpriceestimation import CostManagementPriceEstimationMgmtClient
+
+"""
+# PREREQUISITES
+    pip install azure-identity
+    pip install azure-mgmt-costmanagementpriceestimation
+# USAGE
+    python estimate_prices_operation_result_get.py
+
+    Before run the sample, please set the values of the client ID, tenant ID and client secret
+    of the AAD application as environment variables: AZURE_CLIENT_ID, AZURE_TENANT_ID,
+    AZURE_CLIENT_SECRET. For more info about how to get the value, please see:
+    https://docs.microsoft.com/azure/active-directory/develop/howto-create-service-principal-portal
+"""
+
+
+def main():
+    client = CostManagementPriceEstimationMgmtClient(
+        credential=DefaultAzureCredential(),
+        subscription_id="SUBSCRIPTION_ID",
+    )
+
+    response = client.price_estimation.begin_get_estimate_prices_operation_result(
+        operation_id="2f0d4b7a9c1e4d6f8a3b5c7d9e1f2a4b",
+    ).result()
+    print(response)
+
+
+# x-ms-original-file: 2026-10-01-preview/EstimatePricesOperationResultGet.json
+if __name__ == "__main__":
+    main()

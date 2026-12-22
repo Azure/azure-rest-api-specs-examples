@@ -485281,3 +485281,17 @@ id,file,release_id
 949746,specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer/preview/2026-06-29-preview/examples-python/linkRemoteFlowStorageTransferFlow.py,8183
 949747,specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer/preview/2026-06-29-preview/examples-python/linkFlow.py,8183
 949748,specification/azuredatatransfer/resource-manager/Microsoft.AzureDataTransfer/AzureDataTransfer/preview/2026-06-29-preview/examples-python/enableTransferMessagingTransferFlow.py,8183
+949749,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsManagedEnvironmentOperations_Get_MaximumSet_Gen.py,8184
+949750,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsAssessmentOperations_Create_MaximumSet_Gen.py,8184
+949751,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsAssessmentOperations_DownloadUrl_MaximumSet_Gen.py,8184
+949752,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsAssessmentOperations_ListByParent_MaximumSet_Gen.py,8184
+949753,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsOptionsOperations_Get_MaximumSet_Gen.py,8184
+949754,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsAssessmentOperations_Get_MaximumSet_Gen.py,8184
+949755,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/AssessedWebApplicationOperations_Get_MaximumSet_Gen.py,8184
+949756,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsOptionsOperations_ListByParent_MaximumSet_Gen.py,8184
+949757,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsManagedEnvironmentOperations_ListByParent_MaximumSet_Gen.py,8184
+949758,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsCostDetailOperations_ListByParent_MaximumSet_Gen.py,8184
+949759,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/AssessedWebApplicationOperations_ListByParent_MaximumSet_Gen.py,8184
+949760,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsAssessmentOperations_Delete_MaximumSet_Gen.py,8184
+949761,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsSummaryOperations_ListByParent_MaximumSet_Gen.py,8184
+949762,specification/migrate/resource-manager/Microsoft.Migrate/ContainerAppsAssessments/preview/2025-09-09-preview/examples-python/ContainerAppsSummaryOperations_Get_MaximumSet_Gen.py,8184

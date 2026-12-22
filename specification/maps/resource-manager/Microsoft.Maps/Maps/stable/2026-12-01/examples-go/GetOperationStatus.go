@@ -1,0 +1,46 @@
+package armmaps_test
+
+import (
+	"context"
+	"log"
+
+	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
+	"github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/maps/armmaps/v2"
+)
+
+// Generated from example definition: 2026-12-01/GetOperationStatus.json
+func ExampleOperationStatusClient_Get() {
+	cred, err := azidentity.NewDefaultAzureCredential(nil)
+	if err != nil {
+		log.Fatalf("failed to obtain a credential: %v", err)
+	}
+	ctx := context.Background()
+	clientFactory, err := armmaps.NewClientFactory("00000000-0000-0000-0000-000000000000", cred, nil)
+	if err != nil {
+		log.Fatalf("failed to create client: %v", err)
+	}
+	res, err := clientFactory.NewOperationStatusClient().Get(ctx, "eastus", "01234567-89ab-4def-0123-456789abcdef", nil)
+	if err != nil {
+		log.Fatalf("failed to finish the request: %v", err)
+	}
+	// You could use response here. We use blank identifier for just demo purposes.
+	_ = res
+	// If the HTTP response code is 200 as defined in example definition, your response structure would look as follows. Please pay attention that all the values in the output are fake values for just demo purposes.
+	// res = armmaps.OperationStatusClientGetResponse{
+	// 	OperationStatusResult: armmaps.OperationStatusResult{
+	// 		Name: to.Ptr("01234567-89ab-4def-0123-456789abcdef"),
+	// 		EndTime: to.Ptr(time.Date(2024, time.January, 22, 17, 0, 0, 0, time.UTC)),
+	// 		Error: &armmaps.ErrorDetail{
+	// 			Code: to.Ptr("BadArgument"),
+	// 			Message: to.Ptr("Invalid SKU provided."),
+	// 		},
+	// 		ID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/providers/Microsoft.Maps/locations/eastus/operationStatuses/01234567-89ab-4def-0123-456789abcdef"),
+	// 		PercentComplete: to.Ptr[float64](0),
+	// 		ResourceID: to.Ptr("/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/myResourceGroup/providers/Microsoft.Maps/accounts/myMapsAccount"),
+	// 		StartTime: to.Ptr(time.Date(2024, time.January, 22, 16, 23, 45, 678000000, time.UTC)),
+	// 		Status: to.Ptr("Failed"),
+	// 		Operations: []*armmaps.OperationStatusResult{
+	// 		},
+	// 	},
+	// }
+}

@@ -1,0 +1,130 @@
+
+import com.azure.resourcemanager.frontdoor.models.ActionType;
+import com.azure.resourcemanager.frontdoor.models.CustomRule;
+import com.azure.resourcemanager.frontdoor.models.CustomRuleList;
+import com.azure.resourcemanager.frontdoor.models.ExceptionMatchVariable;
+import com.azure.resourcemanager.frontdoor.models.ExceptionSelectorMatchOperator;
+import com.azure.resourcemanager.frontdoor.models.ExceptionValueMatchOperator;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleEnabledState;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleExclusion;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleExclusionMatchVariable;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleExclusionSelectorMatchOperator;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleGroupOverride;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleOverride;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleSet;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleSetActionType;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleSetException;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleSetExceptionList;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleSetList;
+import com.azure.resourcemanager.frontdoor.models.ManagedRuleSetScope;
+import com.azure.resourcemanager.frontdoor.models.MatchCondition;
+import com.azure.resourcemanager.frontdoor.models.MatchVariable;
+import com.azure.resourcemanager.frontdoor.models.Operator;
+import com.azure.resourcemanager.frontdoor.models.PolicyEnabledState;
+import com.azure.resourcemanager.frontdoor.models.PolicyMode;
+import com.azure.resourcemanager.frontdoor.models.PolicyRequestBodyCheck;
+import com.azure.resourcemanager.frontdoor.models.PolicySettings;
+import com.azure.resourcemanager.frontdoor.models.RuleType;
+import com.azure.resourcemanager.frontdoor.models.ScrubbingRuleEntryMatchOperator;
+import com.azure.resourcemanager.frontdoor.models.ScrubbingRuleEntryMatchVariable;
+import com.azure.resourcemanager.frontdoor.models.ScrubbingRuleEntryState;
+import com.azure.resourcemanager.frontdoor.models.SensitivityType;
+import com.azure.resourcemanager.frontdoor.models.Sku;
+import com.azure.resourcemanager.frontdoor.models.SkuName;
+import com.azure.resourcemanager.frontdoor.models.TransformType;
+import com.azure.resourcemanager.frontdoor.models.WebApplicationFirewallScrubbingRules;
+import com.azure.resourcemanager.frontdoor.models.WebApplicationFirewallScrubbingState;
+import java.util.Arrays;
+
+/**
+ * Samples for Policies CreateOrUpdate.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-04-01/WafPolicyCreateOrUpdate.json
+     */
+    /**
+     * Sample code: Creates specific policy.
+     * 
+     * @param manager Entry point to FrontDoorManager.
+     */
+    public static void createsSpecificPolicy(com.azure.resourcemanager.frontdoor.FrontDoorManager manager) {
+        manager.policies().define("Policy1").withRegion("WestUs").withExistingResourceGroup("rg1")
+            .withSku(new Sku().withName(SkuName.PREMIUM_AZURE_FRONT_DOOR))
+            .withPolicySettings(new PolicySettings().withEnabledState(PolicyEnabledState.ENABLED)
+                .withMode(PolicyMode.PREVENTION).withRedirectUrl("http://www.bing.com")
+                .withCustomBlockResponseStatusCode(429)
+                .withCustomBlockResponseBody(
+                    "PGh0bWw+CjxoZWFkZXI+PHRpdGxlPkhlbGxvPC90aXRsZT48L2hlYWRlcj4KPGJvZHk+CkhlbGxvIHdvcmxkCjwvYm9keT4KPC9odG1sPg==")
+                .withRequestBodyCheck(PolicyRequestBodyCheck.DISABLED).withJavascriptChallengeExpirationInMinutes(30)
+                .withCaptchaExpirationInMinutes(30).withState(WebApplicationFirewallScrubbingState.ENABLED)
+                .withScrubbingRules(Arrays.asList(new WebApplicationFirewallScrubbingRules()
+                    .withMatchVariable(ScrubbingRuleEntryMatchVariable.REQUEST_IPADDRESS)
+                    .withSelectorMatchOperator(ScrubbingRuleEntryMatchOperator.EQUALS_ANY)
+                    .withState(ScrubbingRuleEntryState.ENABLED))))
+            .withCustomRules(new CustomRuleList().withRules(Arrays.asList(
+                new CustomRule().withName("Rule1").withPriority(1).withRuleType(RuleType.RATE_LIMIT_RULE)
+                    .withRateLimitThreshold(1000)
+                    .withMatchConditions(Arrays.asList(new MatchCondition().withMatchVariable(MatchVariable.REMOTE_ADDR)
+                        .withOperator(Operator.IPMATCH).withMatchValue(Arrays.asList("192.168.1.0/24", "10.0.0.0/24"))))
+                    .withAction(ActionType.BLOCK),
+                new CustomRule().withName("Rule2").withPriority(2).withRuleType(RuleType.MATCH_RULE)
+                    .withMatchConditions(Arrays.asList(
+                        new MatchCondition().withMatchVariable(MatchVariable.REMOTE_ADDR)
+                            .withOperator(Operator.GEO_MATCH).withMatchValue(Arrays.asList("CH")),
+                        new MatchCondition().withMatchVariable(MatchVariable.REQUEST_HEADER).withSelector("UserAgent")
+                            .withOperator(Operator.CONTAINS).withMatchValue(Arrays.asList("windows"))
+                            .withTransforms(Arrays.asList(TransformType.LOWERCASE))))
+                    .withAction(ActionType.BLOCK),
+                new CustomRule().withName("Rule3").withPriority(1).withRuleType(RuleType.RATE_LIMIT_RULE)
+                    .withRateLimitThreshold(1000)
+                    .withMatchConditions(Arrays.asList(new MatchCondition().withMatchVariable(MatchVariable.REMOTE_ADDR)
+                        .withOperator(Operator.SERVICE_TAG_MATCH)
+                        .withMatchValue(Arrays.asList("AzureBackup", "AzureBotService"))))
+                    .withAction(ActionType.CAPTCHA))))
+            .withManagedRules(new ManagedRuleSetList()
+                .withManagedRuleSets(Arrays.asList(
+                    new ManagedRuleSet().withRuleSetType("Microsoft_DefaultRuleSet").withRuleSetVersion("2.2")
+                        .withRuleSetAction(ManagedRuleSetActionType.BLOCK)
+                        .withExclusions(Arrays.asList(new ManagedRuleExclusion()
+                            .withMatchVariable(ManagedRuleExclusionMatchVariable.REQUEST_HEADER_NAMES)
+                            .withSelectorMatchOperator(ManagedRuleExclusionSelectorMatchOperator.EQUALS)
+                            .withSelector("User-Agent")))
+                        .withRuleGroupOverrides(Arrays.asList(new ManagedRuleGroupOverride().withRuleGroupName("SQLI")
+                            .withExclusions(Arrays.asList(new ManagedRuleExclusion()
+                                .withMatchVariable(ManagedRuleExclusionMatchVariable.REQUEST_COOKIE_NAMES)
+                                .withSelectorMatchOperator(ManagedRuleExclusionSelectorMatchOperator.STARTS_WITH)
+                                .withSelector("token")))
+                            .withRules(
+                                Arrays
+                                    .asList(
+                                        new ManagedRuleOverride().withRuleId("942100")
+                                            .withEnabledState(ManagedRuleEnabledState.ENABLED)
+                                            .withAction(ActionType.REDIRECT)
+                                            .withExclusions(Arrays.asList(new ManagedRuleExclusion()
+                                                .withMatchVariable(
+                                                    ManagedRuleExclusionMatchVariable.QUERY_STRING_ARG_NAMES)
+                                                .withSelectorMatchOperator(
+                                                    ManagedRuleExclusionSelectorMatchOperator.EQUALS)
+                                                .withSelector("query"))),
+                                        new ManagedRuleOverride().withRuleId("942110")
+                                            .withEnabledState(ManagedRuleEnabledState.DISABLED))))),
+                    new ManagedRuleSet().withRuleSetType("Microsoft_HTTPDDoSRuleSet").withRuleSetVersion("1.0")
+                        .withRuleGroupOverrides(
+                            Arrays.asList(new ManagedRuleGroupOverride().withRuleGroupName("ExcessiveRequests")
+                                .withRules(Arrays.asList(new ManagedRuleOverride().withRuleId("500100")
+                                    .withEnabledState(ManagedRuleEnabledState.ENABLED).withAction(ActionType.BLOCK)
+                                    .withSensitivity(SensitivityType.HIGH)))))))
+                .withExceptionsList(new ManagedRuleSetExceptionList().withExceptions(Arrays
+                    .asList(new ManagedRuleSetException().withMatchVariable(ExceptionMatchVariable.REQUEST_HEADER_NAMES)
+                        .withSelectorMatchOperator(ExceptionSelectorMatchOperator.EQUALS).withSelector("User-Agent")
+                        .withValueMatchOperator(ExceptionValueMatchOperator.CONTAINS)
+                        .withMatchValues(Arrays.asList("Mozilla"))
+                        .withScopes(Arrays.asList(
+                            new ManagedRuleSetScope().withRuleSetType("Microsoft_DefaultRuleSet")
+                                .withRuleSetVersion("2.2"),
+                            new ManagedRuleSetScope().withRuleSetType("Microsoft_HTTPDDoSRuleSet")
+                                .withRuleSetVersion("1.0")))))))
+            .create();
+    }
+}

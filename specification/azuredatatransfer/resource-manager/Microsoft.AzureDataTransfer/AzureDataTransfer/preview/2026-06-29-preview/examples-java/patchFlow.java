@@ -1,5 +1,5 @@
 
-import com.azure.resourcemanager.datatransfer.models.FlowsPatch;
+import com.azure.resourcemanager.datatransfer.models.Flow;
 
 /**
  * Samples for Flows Update.
@@ -14,7 +14,8 @@ public final class Main {
      * @param manager Entry point to DataTransferManager.
      */
     public static void updatesTheFlowResource(com.azure.resourcemanager.datatransfer.DataTransferManager manager) {
-        manager.flows().update("testRG", "testConnection", "testFlow", new FlowsPatch(),
-            com.azure.core.util.Context.NONE);
+        Flow resource = manager.flows()
+            .getWithResponse("testRG", "testConnection", "testFlow", com.azure.core.util.Context.NONE).getValue();
+        resource.update().apply();
     }
 }

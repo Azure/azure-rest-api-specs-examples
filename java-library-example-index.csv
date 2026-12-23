@@ -8194,3 +8194,4 @@ id,name,language,tag,package,version,date_epoch,date
 8193,com.azure.resourcemanager:azure-resourcemanager-appservice:2.58.0,java,com.azure.resourcemanager+azure-resourcemanager-appservice_2.58.0,com.azure.resourcemanager+azure-resourcemanager-appservice,2.58.0,1797516932,12/17/2026
 8194,com.azure.resourcemanager:azure-resourcemanager-machinelearning:2.1.0,java,com.azure.resourcemanager+azure-resourcemanager-machinelearning_2.1.0,com.azure.resourcemanager+azure-resourcemanager-machinelearning,2.1.0,1797320274,12/15/2026
 8195,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerservice/armcontainerservice/v10@v10.0.0,go,sdk/resourcemanager/containerservice/armcontainerservice/v10.0.0,sdk/resourcemanager/containerservice/armcontainerservice,v10.0.0,1797996410,12/23/2026
+8196,@azure/arm-containerservice@25.9.0,js,@azure/arm-containerservice_25.9.0,@azure/arm-containerservice,25.9.0,1797998623,12/23/2026

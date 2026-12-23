@@ -1,0 +1,20 @@
+
+import com.azure.resourcemanager.costmanagement.models.SettingType;
+
+/**
+ * Samples for Settings DeleteByScope.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-01/setting-delete.json
+     */
+    /**
+     * Sample code: SettingDeleteByScope.
+     * 
+     * @param manager Entry point to CostManagementManager.
+     */
+    public static void settingDeleteByScope(com.azure.resourcemanager.costmanagement.CostManagementManager manager) {
+        manager.settings().deleteByScopeWithResponse("subscriptions/00000000-0000-0000-0000-000000000000",
+            SettingType.TAGINHERITANCE, com.azure.core.util.Context.NONE);
+    }
+}

@@ -1,0 +1,17 @@
+
+/**
+ * Samples for Monitors List.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-03-15-preview/Monitors_List.json
+     */
+    /**
+     * Sample code: Monitors_List.
+     * 
+     * @param manager Entry point to ElasticManager.
+     */
+    public static void monitorsList(com.azure.resourcemanager.elastic.ElasticManager manager) {
+        manager.monitors().list(com.azure.core.util.Context.NONE);
+    }
+}

@@ -1,0 +1,58 @@
+
+import com.azure.resourcemanager.eventgrid.models.ConfidentialCompute;
+import com.azure.resourcemanager.eventgrid.models.ConfidentialComputeMode;
+import com.azure.resourcemanager.eventgrid.models.CustomerManagedKeyEncryption;
+import com.azure.resourcemanager.eventgrid.models.IdentityInfo;
+import com.azure.resourcemanager.eventgrid.models.IdentityType;
+import com.azure.resourcemanager.eventgrid.models.KeyEncryption;
+import com.azure.resourcemanager.eventgrid.models.KeyEncryptionIdentityType;
+import com.azure.resourcemanager.eventgrid.models.KeyEncryptionKeyIdentity;
+import com.azure.resourcemanager.eventgrid.models.PlatformCapabilities;
+import com.azure.resourcemanager.eventgrid.models.UserIdentityProperties;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Map;
+
+/**
+ * Samples for SystemTopics CreateOrUpdate.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-15-preview/SystemTopics_CreateOrUpdate.json
+     */
+    /**
+     * Sample code: SystemTopics_CreateOrUpdate.
+     * 
+     * @param manager Entry point to EventGridManager.
+     */
+    public static void systemTopicsCreateOrUpdate(com.azure.resourcemanager.eventgrid.EventGridManager manager) {
+        manager.systemTopics().define("exampleSystemTopic1").withRegion("centraluseuap")
+            .withExistingResourceGroup("examplerg").withTags(mapOf("tag1", "value1", "tag2", "value2"))
+            .withIdentity(new IdentityInfo().withType(IdentityType.USER_ASSIGNED).withUserAssignedIdentities(mapOf(
+                "/subscriptions/8f6b6269-84f2-4d09-9e31-1127efcd1e40/resourceGroups/azureeventgridrunnerrgcentraluseuap/providers/Microsoft.ManagedIdentity/userAssignedIdentities/user-assigned-id",
+                new UserIdentityProperties())))
+            .withSource(
+                "/subscriptions/8f6b6269-84f2-4d09-9e31-1127efcd1e40/resourceGroups/azureeventgridrunnerrgcentraluseuap/providers/microsoft.storage/storageaccounts/pubstgrunnerb71cd29e")
+            .withTopicType("microsoft.storage.storageaccounts")
+            .withEncryption(new KeyEncryption().withCustomerManagedKeyEncryption(
+                Arrays.asList(new CustomerManagedKeyEncryption().withKeyEncryptionKeyUrl("fakeTokenPlaceholder")
+                    .withKeyEncryptionKeyIdentity(new KeyEncryptionKeyIdentity()
+                        .withType(KeyEncryptionIdentityType.USER_ASSIGNED).withUserAssignedIdentityResourceId(
+                            "/subscriptions/8f6b6269-84f2-4d09-9e31-1127efcd1e40/resourceGroups/azureeventgridrunnerrgcentraluseuap/providers/Microsoft.ManagedIdentity/userAssignedIdentities/user-assigned-id")))))
+            .withPlatformCapabilities(new PlatformCapabilities()
+                .withConfidentialCompute(new ConfidentialCompute().withMode(ConfidentialComputeMode.ENABLED)))
+            .create();
+    }
+
+    // Use "Map.of" if available
+    @SuppressWarnings("unchecked")
+    private static <T> Map<String, T> mapOf(Object... inputs) {
+        Map<String, T> map = new HashMap<>();
+        for (int i = 0; i < inputs.length; i += 2) {
+            String key = (String) inputs[i];
+            T value = (T) inputs[i + 1];
+            map.put(key, value);
+        }
+        return map;
+    }
+}

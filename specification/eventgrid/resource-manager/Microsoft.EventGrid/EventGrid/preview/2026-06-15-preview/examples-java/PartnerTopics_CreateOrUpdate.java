@@ -1,0 +1,25 @@
+
+import java.time.OffsetDateTime;
+
+/**
+ * Samples for PartnerTopics CreateOrUpdate.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-15-preview/PartnerTopics_CreateOrUpdate.json
+     */
+    /**
+     * Sample code: PartnerTopics_CreateOrUpdate.
+     * 
+     * @param manager Entry point to EventGridManager.
+     */
+    public static void partnerTopicsCreateOrUpdate(com.azure.resourcemanager.eventgrid.EventGridManager manager) {
+        manager.partnerTopics().define("examplePartnerTopicName1").withRegion("westus2")
+            .withExistingResourceGroup("examplerg")
+            .withPartnerRegistrationImmutableId("6f541064-031d-4cc8-9ec3-a3b4fc0f7185")
+            .withSource("ContosoCorp.Accounts.User1")
+            .withExpirationTimeIfNotActivatedUtc(OffsetDateTime.parse("2022-03-23T23:06:13.109Z"))
+            .withPartnerTopicFriendlyDescription("Example description")
+            .withMessageForActivation("Example message for activation").create();
+    }
+}

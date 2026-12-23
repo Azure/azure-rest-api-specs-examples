@@ -1,0 +1,18 @@
+
+/**
+ * Samples for Namespaces GetByResourceGroup.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-15-preview/Namespaces_Get.json
+     */
+    /**
+     * Sample code: Namespaces_Get.
+     * 
+     * @param manager Entry point to EventGridManager.
+     */
+    public static void namespacesGet(com.azure.resourcemanager.eventgrid.EventGridManager manager) {
+        manager.namespaces().getByResourceGroupWithResponse("examplerg", "exampleNamespaceName1",
+            com.azure.core.util.Context.NONE);
+    }
+}

@@ -1,0 +1,19 @@
+
+/**
+ * Samples for SystemTopicEventSubscriptions ListBySystemTopic.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-15-preview/SystemTopicEventSubscriptions_ListBySystemTopic.json
+     */
+    /**
+     * Sample code: SystemTopicEventSubscriptions_ListBySystemTopic.
+     * 
+     * @param manager Entry point to EventGridManager.
+     */
+    public static void
+        systemTopicEventSubscriptionsListBySystemTopic(com.azure.resourcemanager.eventgrid.EventGridManager manager) {
+        manager.systemTopicEventSubscriptions().listBySystemTopic("examplerg", "exampleSystemTopic1", null, null,
+            com.azure.core.util.Context.NONE);
+    }
+}

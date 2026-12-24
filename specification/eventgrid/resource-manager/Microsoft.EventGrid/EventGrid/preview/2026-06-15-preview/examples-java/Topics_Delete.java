@@ -1,0 +1,17 @@
+
+/**
+ * Samples for Topics Delete.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-15-preview/Topics_Delete.json
+     */
+    /**
+     * Sample code: Topics_Delete.
+     * 
+     * @param manager Entry point to EventGridManager.
+     */
+    public static void topicsDelete(com.azure.resourcemanager.eventgrid.EventGridManager manager) {
+        manager.topics().delete("examplerg1", "exampletopic1", com.azure.core.util.Context.NONE);
+    }
+}

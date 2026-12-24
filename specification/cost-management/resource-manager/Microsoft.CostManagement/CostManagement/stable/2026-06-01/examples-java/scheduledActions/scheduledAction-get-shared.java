@@ -1,0 +1,18 @@
+
+/**
+ * Samples for ScheduledActions GetByScope.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-06-01/scheduledActions/scheduledAction-get-shared.json
+     */
+    /**
+     * Sample code: ScheduledActionByScope.
+     * 
+     * @param manager Entry point to CostManagementManager.
+     */
+    public static void scheduledActionByScope(com.azure.resourcemanager.costmanagement.CostManagementManager manager) {
+        manager.scheduledActions().getByScopeWithResponse("subscriptions/00000000-0000-0000-0000-000000000000",
+            "monthlyCostByResource", com.azure.core.util.Context.NONE);
+    }
+}

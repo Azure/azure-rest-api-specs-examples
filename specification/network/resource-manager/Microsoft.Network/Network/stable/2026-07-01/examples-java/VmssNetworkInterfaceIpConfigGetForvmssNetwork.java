@@ -1,0 +1,19 @@
+
+/**
+ * Samples for NetworkInterfaces GetVirtualMachineScaleSetIpConfiguration.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-07-01/VmssNetworkInterfaceIpConfigGetForvmssNetwork.json
+     */
+    /**
+     * Sample code: Get virtual machine scale set network interface.
+     * 
+     * @param manager Entry point to NetworkManager.
+     */
+    public static void
+        getVirtualMachineScaleSetNetworkInterface(com.azure.resourcemanager.network.NetworkManager manager) {
+        manager.serviceClient().getNetworkInterfaces().getVirtualMachineScaleSetIpConfigurationWithResponse("rg1",
+            "vmss1", "2", "nic1", "ip1", null, com.azure.core.util.Context.NONE);
+    }
+}

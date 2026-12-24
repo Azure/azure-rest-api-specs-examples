@@ -8210,3 +8210,4 @@ id,name,language,tag,package,version,date_epoch,date
 8209,azure-mgmt-network@34.0.0,python,azure-mgmt-network_34.0.0,azure-mgmt-network,34.0.0,1798096243,12/24/2026
 8210,com.azure.resourcemanager:azure-resourcemanager-network:2.65.0,java,com.azure.resourcemanager+azure-resourcemanager-network_2.65.0,com.azure.resourcemanager+azure-resourcemanager-network,2.65.0,1798096508,12/24/2026
 8211,com.azure.resourcemanager:azure-resourcemanager-containerservice:2.68.0,java,com.azure.resourcemanager+azure-resourcemanager-containerservice_2.68.0,com.azure.resourcemanager+azure-resourcemanager-containerservice,2.68.0,1798087427,12/24/2026
+8212,"Azure.ResourceManager.Chaos,1.2.0",dotnet,Azure.ResourceManager.Chaos_1.2.0,Azure.ResourceManager.Chaos,1.2.0,1798097910,12/24/2026

@@ -1,0 +1,22 @@
+
+import com.azure.resourcemanager.elastic.models.ElasticMonitorResource;
+
+/**
+ * Samples for Monitors Update.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-03-15-preview/Monitors_Update.json
+     */
+    /**
+     * Sample code: Monitors_Update.
+     * 
+     * @param manager Entry point to ElasticManager.
+     */
+    public static void monitorsUpdate(com.azure.resourcemanager.elastic.ElasticManager manager) {
+        ElasticMonitorResource resource = manager.monitors()
+            .getByResourceGroupWithResponse("myResourceGroup", "myMonitor", com.azure.core.util.Context.NONE)
+            .getValue();
+        resource.update().apply();
+    }
+}

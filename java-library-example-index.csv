@@ -8208,3 +8208,4 @@ id,name,language,tag,package,version,date_epoch,date
 8207,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/saas/armsaas@v0.7.1,go,sdk/resourcemanager/saas/armsaas/v0.7.1,sdk/resourcemanager/saas/armsaas,v0.7.1,1798103540,12/24/2026
 8208,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/network/armnetwork/v13@v13.0.0,go,sdk/resourcemanager/network/armnetwork/v13.0.0,sdk/resourcemanager/network/armnetwork,v13.0.0,1798093444,12/24/2026
 8209,azure-mgmt-network@34.0.0,python,azure-mgmt-network_34.0.0,azure-mgmt-network,34.0.0,1798096243,12/24/2026
+8210,com.azure.resourcemanager:azure-resourcemanager-network:2.65.0,java,com.azure.resourcemanager+azure-resourcemanager-network_2.65.0,com.azure.resourcemanager+azure-resourcemanager-network,2.65.0,1798096508,12/24/2026

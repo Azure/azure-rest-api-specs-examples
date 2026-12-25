@@ -340368,12 +340368,6 @@ id,file,release_id
 749202,specification/agrifood/resource-manager/Microsoft.AgFoodPlatform/preview/2021-09-01-preview/examples-dotnet/PrivateEndpointConnections_Get.cs,6415
 749203,specification/agrifood/resource-manager/Microsoft.AgFoodPlatform/preview/2021-09-01-preview/examples-dotnet/PrivateEndpointConnections_Delete.cs,6415
 749204,specification/agrifood/resource-manager/Microsoft.AgFoodPlatform/preview/2021-09-01-preview/examples-dotnet/PrivateEndpointConnections_CreateOrUpdate.cs,6415
-749205,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_CreateOrUpdate_MaximumSet_Gen.cs,6416
-749206,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_Get_MaximumSet_Gen.cs,6416
-749207,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_ListByResourceGroup_MaximumSet_Gen.cs,6416
-749208,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_Get_MaximumSet_Gen.cs,6416
-749209,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_Get_MaximumSet_Gen.cs,6416
-749210,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_ListBySubscription_MaximumSet_Gen.cs,6416
 749211,specification/apicenter/resource-manager/Microsoft.ApiCenter/stable/2024-03-01/examples-dotnet/ApiVersions_Get.cs,6417
 749212,specification/apicenter/resource-manager/Microsoft.ApiCenter/stable/2024-03-01/examples-dotnet/ApiVersions_Delete.cs,6417
 749213,specification/apicenter/resource-manager/Microsoft.ApiCenter/stable/2024-03-01/examples-dotnet/ApiVersions_CreateOrUpdate.cs,6417
@@ -490859,3 +490853,9 @@ id,file,release_id
 955777,specification/purestorage/resource-manager/PureStorage.Block/PureStorageBlock/stable/2026-10-01/examples-js/AvsVmVolumes_Update_MaximumSet_Gen.js,8213
 955778,specification/purestorage/resource-manager/PureStorage.Block/PureStorageBlock/stable/2026-10-01/examples-js/StoragePools_Create_MaximumSet_Gen.js,8213
 955779,specification/purestorage/resource-manager/PureStorage.Block/PureStorageBlock/stable/2026-10-01/examples-js/Reservations_LinkSaaS_MaximumSet_Gen.js,8213
+955780,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_ListBySubscription_MaximumSet_Gen.cs,8214
+955781,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_CreateOrUpdate_MaximumSet_Gen.cs,8214
+955782,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_Get_MaximumSet_Gen.cs,8214
+955783,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_ListByResourceGroup_MaximumSet_Gen.cs,8214
+955784,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_Get_MaximumSet_Gen.cs,8214
+955785,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_Get_MaximumSet_Gen.cs,8214

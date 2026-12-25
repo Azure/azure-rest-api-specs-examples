@@ -326985,14 +326985,6 @@ id,file,release_id
 732916,specification/containerservice/resource-manager/Microsoft.ContainerService/aks/stable/2025-10-01/examples-dotnet/ManagedNamespacesList.cs,6206
 732917,specification/containerservice/resource-manager/Microsoft.ContainerService/aks/stable/2025-10-01/examples-dotnet/ManagedNamespacesGet.cs,6206
 732918,specification/containerservice/resource-manager/Microsoft.ContainerService/aks/stable/2025-10-01/examples-dotnet/ManagedNamespacesGet.cs,6206
-732919,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_CreateOrUpdate.cs,6207
-732920,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Get.cs,6207
-732921,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_List.cs,6207
-732922,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Get.cs,6207
-732923,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Get.cs,6207
-732924,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Get.cs,6207
-732925,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Delete.cs,6207
-732926,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Update.cs,6207
 732927,specification/netapp/resource-manager/Microsoft.NetApp/NetApp/stable/2025-12-01/examples-java/Volumes_Relocate.java,6208
 732928,specification/netapp/resource-manager/Microsoft.NetApp/NetApp/stable/2025-12-01/examples-java/Volumes_Get.java,6208
 732929,specification/netapp/resource-manager/Microsoft.NetApp/NetApp/stable/2025-12-01/examples-java/Pools_Update.java,6208
@@ -490859,3 +490851,11 @@ id,file,release_id
 955783,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_ListByResourceGroup_MaximumSet_Gen.cs,8214
 955784,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_Get_MaximumSet_Gen.cs,8214
 955785,specification/agricultureplatform/resource-manager/Microsoft.AgriculturePlatform/preview/2024-06-01-preview/examples-dotnet/AgriService_Get_MaximumSet_Gen.cs,8214
+955786,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_CreateOrUpdate.cs,8215
+955787,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Get.cs,8215
+955788,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_List.cs,8215
+955789,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Get.cs,8215
+955790,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Get.cs,8215
+955791,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Get.cs,8215
+955792,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Delete.cs,8215
+955793,specification/managedoperations/resource-manager/Microsoft.ManagedOps/preview/2025-07-28-preview/examples-dotnet/ManagedOps_Update.cs,8215

@@ -16,20 +16,17 @@ TokenCredential cred = new DefaultAzureCredential();
 // authenticate your client
 ArmClient client = new ArmClient(cred);
 
-// this example assumes you already have this MachineLearninRegistryComponentContainerResource created on azure
-// for more information of creating MachineLearninRegistryComponentContainerResource, please refer to the document of MachineLearninRegistryComponentContainerResource
+// this example assumes you already have this MachineLearninRegistryComponentVersionResource created on azure
+// for more information of creating MachineLearninRegistryComponentVersionResource, please refer to the document of MachineLearninRegistryComponentVersionResource
 string subscriptionId = "00000000-1111-2222-3333-444444444444";
 string resourceGroupName = "test-rg";
 string registryName = "my-aml-registry";
 string componentName = "string";
-ResourceIdentifier machineLearningRegistryComponentContainerResourceId = MachineLearningRegistryComponentContainerResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, registryName, componentName);
-MachineLearningRegistryComponentContainerResource machineLearningRegistryComponentContainer = client.GetMachineLearningRegistryComponentContainerResource(machineLearningRegistryComponentContainerResourceId);
-
-// get the collection of this MachineLearningRegistryComponentVersionResource
-MachineLearningRegistryComponentVersionCollection collection = machineLearningRegistryComponentContainer.GetMachineLearningRegistryComponentVersions();
+string version = "string";
+ResourceIdentifier machineLearningRegistryComponentVersionResourceId = MachineLearningRegistryComponentVersionResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, registryName, componentName, version);
+MachineLearningRegistryComponentVersionResource machineLearningRegistryComponentVersion = client.GetMachineLearningRegistryComponentVersionResource(machineLearningRegistryComponentVersionResourceId);
 
 // invoke the operation
-string version = "string";
 MachineLearningComponentVersionData data = new MachineLearningComponentVersionData(new MachineLearningComponentVersionProperties
 {
     ComponentSpec = BinaryData.FromObjectAsJson(new Dictionary<string, object>
@@ -47,7 +44,7 @@ MachineLearningComponentVersionData data = new MachineLearningComponentVersionDa
     ["string"] = "string"
     },
 });
-ArmOperation<MachineLearningRegistryComponentVersionResource> lro = await collection.CreateOrUpdateAsync(WaitUntil.Completed, version, data);
+ArmOperation<MachineLearningRegistryComponentVersionResource> lro = await machineLearningRegistryComponentVersion.UpdateAsync(WaitUntil.Completed, data);
 MachineLearningRegistryComponentVersionResource result = lro.Value;
 
 // the variable result is a resource, you could call other operations on this instance as well

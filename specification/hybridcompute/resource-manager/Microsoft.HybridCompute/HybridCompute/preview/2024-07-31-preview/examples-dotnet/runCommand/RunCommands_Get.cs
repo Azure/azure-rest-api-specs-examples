@@ -15,31 +15,20 @@ TokenCredential cred = new DefaultAzureCredential();
 // authenticate your client
 ArmClient client = new ArmClient(cred);
 
-// this example assumes you already have this HybridComputeMachineResource created on azure
-// for more information of creating HybridComputeMachineResource, please refer to the document of HybridComputeMachineResource
+// this example assumes you already have this HybridComputeMachineRunCommandResource created on azure
+// for more information of creating HybridComputeMachineRunCommandResource, please refer to the document of HybridComputeMachineRunCommandResource
 string subscriptionId = "{subscriptionId}";
 string resourceGroupName = "myResourceGroup";
 string machineName = "myMachine";
-ResourceIdentifier hybridComputeMachineResourceId = HybridComputeMachineResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, machineName);
-HybridComputeMachineResource hybridComputeMachine = client.GetHybridComputeMachineResource(hybridComputeMachineResourceId);
-
-// get the collection of this HybridComputeMachineRunCommandResource
-HybridComputeMachineRunCommandCollection collection = hybridComputeMachine.GetHybridComputeMachineRunCommands();
+string runCommandName = "myRunCommand";
+ResourceIdentifier machineRunCommandResourceId = HybridComputeMachineRunCommandResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, machineName, runCommandName);
+HybridComputeMachineRunCommandResource machineRunCommand = client.GetHybridComputeMachineRunCommandResource(machineRunCommandResourceId);
 
 // invoke the operation
-string runCommandName = "myRunCommand";
-NullableResponse<HybridComputeMachineRunCommandResource> response = await collection.GetIfExistsAsync(runCommandName);
-HybridComputeMachineRunCommandResource result = response.HasValue ? response.Value : null;
+HybridComputeMachineRunCommandResource result = await machineRunCommand.GetAsync();
 
-if (result == null)
-{
-    Console.WriteLine("Succeeded with null as result");
-}
-else
-{
-    // the variable result is a resource, you could call other operations on this instance as well
-    // but just for demo, we get its data from this resource instance
-    HybridComputeMachineRunCommandData resourceData = result.Data;
-    // for demo we just print out the id
-    Console.WriteLine($"Succeeded on id: {resourceData.Id}");
-}
+// the variable result is a resource, you could call other operations on this instance as well
+// but just for demo, we get its data from this resource instance
+HybridComputeMachineRunCommandData resourceData = result.Data;
+// for demo we just print out the id
+Console.WriteLine($"Succeeded on id: {resourceData.Id}");

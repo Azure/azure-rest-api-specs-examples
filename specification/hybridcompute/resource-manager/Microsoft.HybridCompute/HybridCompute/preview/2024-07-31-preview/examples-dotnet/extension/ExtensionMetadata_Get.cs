@@ -4,6 +4,7 @@ using System;
 using System.Threading.Tasks;
 using Azure.Core;
 using Azure.Identity;
+using Azure.ResourceManager.Resources;
 using Azure.ResourceManager.HybridCompute;
 
 // Generated from example definition: specification/hybridcompute/resource-manager/Microsoft.HybridCompute/HybridCompute/preview/2024-07-31-preview/examples/extension/ExtensionMetadata_Get.json
@@ -14,21 +15,32 @@ TokenCredential cred = new DefaultAzureCredential();
 // authenticate your client
 ArmClient client = new ArmClient(cred);
 
-// this example assumes you already have this HybridComputeExtensionValueResource created on azure
-// for more information of creating HybridComputeExtensionValueResource, please refer to the document of HybridComputeExtensionValueResource
+// this example assumes you already have this SubscriptionResource created on azure
+// for more information of creating SubscriptionResource, please refer to the document of SubscriptionResource
 string subscriptionId = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx";
+ResourceIdentifier subscriptionResourceId = SubscriptionResource.CreateResourceIdentifier(subscriptionId);
+SubscriptionResource subscriptionResource = client.GetSubscriptionResource(subscriptionResourceId);
+
+// get the collection of this HybridComputeExtensionValueResource
 AzureLocation location = new AzureLocation("EastUS");
 string publisher = "microsoft.azure.monitor";
 string extensionType = "azuremonitorlinuxagent";
-string version = "1.9.1";
-ResourceIdentifier hybridComputeExtensionValueResourceId = HybridComputeExtensionValueResource.CreateResourceIdentifier(subscriptionId, location, publisher, extensionType, version);
-HybridComputeExtensionValueResource hybridComputeExtensionValue = client.GetHybridComputeExtensionValueResource(hybridComputeExtensionValueResourceId);
+HybridComputeExtensionValueCollection collection = subscriptionResource.GetHybridComputeExtensionValues(location, publisher, extensionType);
 
 // invoke the operation
-HybridComputeExtensionValueResource result = await hybridComputeExtensionValue.GetAsync();
+string version = "1.9.1";
+NullableResponse<HybridComputeExtensionValueResource> response = await collection.GetIfExistsAsync(version);
+HybridComputeExtensionValueResource result = response.HasValue ? response.Value : null;
 
-// the variable result is a resource, you could call other operations on this instance as well
-// but just for demo, we get its data from this resource instance
-HybridComputeExtensionValueData resourceData = result.Data;
-// for demo we just print out the id
-Console.WriteLine($"Succeeded on id: {resourceData.Id}");
+if (result == null)
+{
+    Console.WriteLine("Succeeded with null as result");
+}
+else
+{
+    // the variable result is a resource, you could call other operations on this instance as well
+    // but just for demo, we get its data from this resource instance
+    HybridComputeExtensionValueData resourceData = result.Data;
+    // for demo we just print out the id
+    Console.WriteLine($"Succeeded on id: {resourceData.Id}");
+}

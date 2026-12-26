@@ -8215,3 +8215,4 @@ id,name,language,tag,package,version,date_epoch,date
 8214,"Azure.ResourceManager.AgriculturePlatform,1.0.0-beta.3",dotnet,Azure.ResourceManager.AgriculturePlatform_1.0.0-beta.3,Azure.ResourceManager.AgriculturePlatform,1.0.0-beta.3,1798169525,12/25/2026
 8215,"Azure.ResourceManager.ManagedOps,1.0.0-beta.2",dotnet,Azure.ResourceManager.ManagedOps_1.0.0-beta.2,Azure.ResourceManager.ManagedOps,1.0.0-beta.2,1798169512,12/25/2026
 8216,"Azure.ResourceManager.CosmosDB,1.6.0",dotnet,Azure.ResourceManager.CosmosDB_1.6.0,Azure.ResourceManager.CosmosDB,1.6.0,1797840382,12/21/2026
+8217,"Azure.ResourceManager.HybridCompute,1.2.0",dotnet,Azure.ResourceManager.HybridCompute_1.2.0,Azure.ResourceManager.HybridCompute,1.2.0,1797840376,12/21/2026

@@ -15,22 +15,25 @@ TokenCredential cred = new DefaultAzureCredential();
 // authenticate your client
 ArmClient client = new ArmClient(cred);
 
-// this example assumes you already have this CassandraKeyspaceResource created on azure
-// for more information of creating CassandraKeyspaceResource, please refer to the document of CassandraKeyspaceResource
+// this example assumes you already have this CosmosDBAccountResource created on azure
+// for more information of creating CosmosDBAccountResource, please refer to the document of CosmosDBAccountResource
 string subscriptionId = "subid";
 string resourceGroupName = "rg1";
 string accountName = "ddb1";
-string keyspaceName = "keyspaceName";
-ResourceIdentifier cassandraKeyspaceResourceId = CassandraKeyspaceResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, accountName, keyspaceName);
-CassandraKeyspaceResource cassandraKeyspace = client.GetCassandraKeyspaceResource(cassandraKeyspaceResourceId);
+ResourceIdentifier cosmosDBAccountResourceId = CosmosDBAccountResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, accountName);
+CosmosDBAccountResource cosmosDBAccount = client.GetCosmosDBAccountResource(cosmosDBAccountResourceId);
+
+// get the collection of this CassandraKeyspaceResource
+CassandraKeyspaceCollection collection = cosmosDBAccount.GetCassandraKeyspaces();
 
 // invoke the operation
+string keyspaceName = "keyspaceName";
 CassandraKeyspaceCreateOrUpdateContent content = new CassandraKeyspaceCreateOrUpdateContent(new AzureLocation("West US"), new CassandraKeyspaceResourceInfo("keyspaceName"))
 {
     Options = new CosmosDBCreateUpdateConfig(),
     Tags = { },
 };
-ArmOperation<CassandraKeyspaceResource> lro = await cassandraKeyspace.UpdateAsync(WaitUntil.Completed, content);
+ArmOperation<CassandraKeyspaceResource> lro = await collection.CreateOrUpdateAsync(WaitUntil.Completed, keyspaceName, content);
 CassandraKeyspaceResource result = lro.Value;
 
 // the variable result is a resource, you could call other operations on this instance as well

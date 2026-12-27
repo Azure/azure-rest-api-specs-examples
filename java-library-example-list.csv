@@ -490859,3 +490859,15 @@ id,file,release_id
 956688,specification/frontdoor/resource-manager/Microsoft.Network/stable/2019-11-01/examples-dotnet/NetworkExperimentUpdateExperiment.cs,8219
 956689,specification/frontdoor/resource-manager/Microsoft.Network/stable/2019-11-01/examples-dotnet/NetworkExperimentGetLatencyScorecard.cs,8219
 956690,specification/frontdoor/resource-manager/Microsoft.Network/stable/2019-11-01/examples-dotnet/NetworkExperimentGetTimeseries.cs,8219
+956691,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_CreateOrUpdate_MaximumSet_Gen.cs,8220
+956692,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_CreateOrUpdate_MinimumSet_Gen.cs,8220
+956693,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_Get_MaximumSet_Gen.cs,8220
+956694,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_Get_MinimumSet_Gen.cs,8220
+956695,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_ListByResourceGroup_MaximumSet_Gen.cs,8220
+956696,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_ListByResourceGroup_MinimumSet_Gen.cs,8220
+956697,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_Get_MaximumSet_Gen.cs,8220
+956698,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_Get_MinimumSet_Gen.cs,8220
+956699,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_Get_MaximumSet_Gen.cs,8220
+956700,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_Get_MinimumSet_Gen.cs,8220
+956701,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_ListBySubscription_MaximumSet_Gen.cs,8220
+956702,specification/dell/resource-manager/Dell.Storage/DellStorage/preview/2025-03-21-preview/examples-dotnet/FileSystems_ListBySubscription_MinimumSet_Gen.cs,8220

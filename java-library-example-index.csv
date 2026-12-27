@@ -8218,3 +8218,4 @@ id,name,language,tag,package,version,date_epoch,date
 8217,"Azure.ResourceManager.HybridCompute,1.2.0",dotnet,Azure.ResourceManager.HybridCompute_1.2.0,Azure.ResourceManager.HybridCompute,1.2.0,1797840376,12/21/2026
 8218,"Azure.ResourceManager.MachineLearning,1.4.0",dotnet,Azure.ResourceManager.MachineLearning_1.4.0,Azure.ResourceManager.MachineLearning,1.4.0,1797840369,12/21/2026
 8219,"Azure.ResourceManager.FrontDoor,1.5.0",dotnet,Azure.ResourceManager.FrontDoor_1.5.0,Azure.ResourceManager.FrontDoor,1.5.0,1797839470,12/21/2026
+8220,"Azure.ResourceManager.Dell.Storage,1.1.0-beta.1",dotnet,Azure.ResourceManager.Dell.Storage_1.1.0-beta.1,Azure.ResourceManager.Dell.Storage,1.1.0-beta.1,1797836247,12/21/2026

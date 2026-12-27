@@ -15,19 +15,16 @@ TokenCredential cred = new DefaultAzureCredential();
 // authenticate your client
 ArmClient client = new ArmClient(cred);
 
-// this example assumes you already have this HybridComputeMachineResource created on azure
-// for more information of creating HybridComputeMachineResource, please refer to the document of HybridComputeMachineResource
+// this example assumes you already have this HybridComputeMachineRunCommandResource created on azure
+// for more information of creating HybridComputeMachineRunCommandResource, please refer to the document of HybridComputeMachineRunCommandResource
 string subscriptionId = "{subscriptionId}";
 string resourceGroupName = "myResourceGroup";
 string machineName = "myMachine";
-ResourceIdentifier hybridComputeMachineResourceId = HybridComputeMachineResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, machineName);
-HybridComputeMachineResource hybridComputeMachine = client.GetHybridComputeMachineResource(hybridComputeMachineResourceId);
-
-// get the collection of this HybridComputeMachineRunCommandResource
-HybridComputeMachineRunCommandCollection collection = hybridComputeMachine.GetHybridComputeMachineRunCommands();
+string runCommandName = "myRunCommand";
+ResourceIdentifier machineRunCommandResourceId = HybridComputeMachineRunCommandResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, machineName, runCommandName);
+HybridComputeMachineRunCommandResource machineRunCommand = client.GetHybridComputeMachineRunCommandResource(machineRunCommandResourceId);
 
 // invoke the operation
-string runCommandName = "myRunCommand";
 HybridComputeMachineRunCommandData data = new HybridComputeMachineRunCommandData(new AzureLocation("eastus2"))
 {
     Source = new MachineRunCommandScriptSource
@@ -42,7 +39,7 @@ HybridComputeMachineRunCommandData data = new HybridComputeMachineRunCommandData
     OutputBlobUri = new Uri("https://mystorageaccount.blob.core.windows.net/myscriptoutputcontainer/MyScriptoutput.txt"),
     ErrorBlobUri = new Uri("https://mystorageaccount.blob.core.windows.net/mycontainer/MyScriptError.txt"),
 };
-ArmOperation<HybridComputeMachineRunCommandResource> lro = await collection.CreateOrUpdateAsync(WaitUntil.Completed, runCommandName, data);
+ArmOperation<HybridComputeMachineRunCommandResource> lro = await machineRunCommand.UpdateAsync(WaitUntil.Completed, data);
 HybridComputeMachineRunCommandResource result = lro.Value;
 
 // the variable result is a resource, you could call other operations on this instance as well

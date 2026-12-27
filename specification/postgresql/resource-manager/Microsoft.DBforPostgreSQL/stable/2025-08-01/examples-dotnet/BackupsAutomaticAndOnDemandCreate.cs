@@ -14,20 +14,17 @@ TokenCredential cred = new DefaultAzureCredential();
 // authenticate your client
 ArmClient client = new ArmClient(cred);
 
-// this example assumes you already have this PostgreSqlFlexibleServerResource created on azure
-// for more information of creating PostgreSqlFlexibleServerResource, please refer to the document of PostgreSqlFlexibleServerResource
+// this example assumes you already have this PostgreSqlFlexibleServerBackupResource created on azure
+// for more information of creating PostgreSqlFlexibleServerBackupResource, please refer to the document of PostgreSqlFlexibleServerBackupResource
 string subscriptionId = "ffffffff-ffff-ffff-ffff-ffffffffffff";
 string resourceGroupName = "exampleresourcegroup";
 string serverName = "exampleserver";
-ResourceIdentifier postgreSqlFlexibleServerResourceId = PostgreSqlFlexibleServerResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, serverName);
-PostgreSqlFlexibleServerResource postgreSqlFlexibleServer = FlexibleServersExtensions.GetPostgreSqlFlexibleServerResource(client, postgreSqlFlexibleServerResourceId);
-
-// get the collection of this PostgreSqlFlexibleServerBackupResource
-PostgreSqlFlexibleServerBackupCollection collection = postgreSqlFlexibleServer.GetPostgreSqlFlexibleServerBackups();
+string backupName = "ondemandbackup-20250601T183022";
+ResourceIdentifier postgreSqlFlexibleServerBackupResourceId = PostgreSqlFlexibleServerBackupResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, serverName, backupName);
+PostgreSqlFlexibleServerBackupResource postgreSqlFlexibleServerBackup = FlexibleServersExtensions.GetPostgreSqlFlexibleServerBackupResource(client, postgreSqlFlexibleServerBackupResourceId);
 
 // invoke the operation
-string backupName = "ondemandbackup-20250601T183022";
-ArmOperation<PostgreSqlFlexibleServerBackupResource> lro = await collection.CreateOrUpdateAsync(WaitUntil.Completed, backupName);
+ArmOperation<PostgreSqlFlexibleServerBackupResource> lro = await postgreSqlFlexibleServerBackup.UpdateAsync(WaitUntil.Completed);
 PostgreSqlFlexibleServerBackupResource result = lro.Value;
 
 // the variable result is a resource, you could call other operations on this instance as well

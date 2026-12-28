@@ -14,22 +14,25 @@ TokenCredential cred = new DefaultAzureCredential();
 // authenticate your client
 ArmClient client = new ArmClient(cred);
 
-// this example assumes you already have this PostgreSqlFlexibleServerDatabaseResource created on azure
-// for more information of creating PostgreSqlFlexibleServerDatabaseResource, please refer to the document of PostgreSqlFlexibleServerDatabaseResource
+// this example assumes you already have this PostgreSqlFlexibleServerResource created on azure
+// for more information of creating PostgreSqlFlexibleServerResource, please refer to the document of PostgreSqlFlexibleServerResource
 string subscriptionId = "ffffffff-ffff-ffff-ffff-ffffffffffff";
 string resourceGroupName = "exampleresourcegroup";
 string serverName = "exampleserver";
-string databaseName = "exampledatabase";
-ResourceIdentifier postgreSqlFlexibleServerDatabaseResourceId = PostgreSqlFlexibleServerDatabaseResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, serverName, databaseName);
-PostgreSqlFlexibleServerDatabaseResource postgreSqlFlexibleServerDatabase = FlexibleServersExtensions.GetPostgreSqlFlexibleServerDatabaseResource(client, postgreSqlFlexibleServerDatabaseResourceId);
+ResourceIdentifier postgreSqlFlexibleServerResourceId = PostgreSqlFlexibleServerResource.CreateResourceIdentifier(subscriptionId, resourceGroupName, serverName);
+PostgreSqlFlexibleServerResource postgreSqlFlexibleServer = FlexibleServersExtensions.GetPostgreSqlFlexibleServerResource(client, postgreSqlFlexibleServerResourceId);
+
+// get the collection of this PostgreSqlFlexibleServerDatabaseResource
+PostgreSqlFlexibleServerDatabaseCollection collection = postgreSqlFlexibleServer.GetPostgreSqlFlexibleServerDatabases();
 
 // invoke the operation
+string databaseName = "exampledatabase";
 PostgreSqlFlexibleServerDatabaseData data = new PostgreSqlFlexibleServerDatabaseData
 {
     Charset = "utf8",
     Collation = "en_US.utf8",
 };
-ArmOperation<PostgreSqlFlexibleServerDatabaseResource> lro = await postgreSqlFlexibleServerDatabase.UpdateAsync(WaitUntil.Completed, data);
+ArmOperation<PostgreSqlFlexibleServerDatabaseResource> lro = await collection.CreateOrUpdateAsync(WaitUntil.Completed, databaseName, data);
 PostgreSqlFlexibleServerDatabaseResource result = lro.Value;
 
 // the variable result is a resource, you could call other operations on this instance as well

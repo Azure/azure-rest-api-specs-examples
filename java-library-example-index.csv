@@ -8223,3 +8223,4 @@ id,name,language,tag,package,version,date_epoch,date
 8222,@azure/arm-network@40.0.0,js,@azure/arm-network_40.0.0,@azure/arm-network,40.0.0,1798452256,12/28/2026
 8223,azure-mgmt-containerservice@41.11.0b1,python,azure-mgmt-containerservice_41.11.0b1,azure-mgmt-containerservice,41.11.0b1,1798531676,12/29/2026
 8224,com.azure.resourcemanager:azure-resourcemanager-containerservice:2.69.0-beta.1,java,com.azure.resourcemanager+azure-resourcemanager-containerservice_2.69.0-beta.1,com.azure.resourcemanager+azure-resourcemanager-containerservice,2.69.0-beta.1,1798533996,12/29/2026
+8225,com.azure.resourcemanager:azure-resourcemanager-maps:2.0.0,java,com.azure.resourcemanager+azure-resourcemanager-maps_2.0.0,com.azure.resourcemanager+azure-resourcemanager-maps,2.0.0,1798514940,12/29/2026

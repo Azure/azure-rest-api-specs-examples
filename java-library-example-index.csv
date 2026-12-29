@@ -8220,3 +8220,4 @@ id,name,language,tag,package,version,date_epoch,date
 8219,"Azure.ResourceManager.FrontDoor,1.5.0",dotnet,Azure.ResourceManager.FrontDoor_1.5.0,Azure.ResourceManager.FrontDoor,1.5.0,1797839470,12/21/2026
 8220,"Azure.ResourceManager.Dell.Storage,1.1.0-beta.1",dotnet,Azure.ResourceManager.Dell.Storage_1.1.0-beta.1,Azure.ResourceManager.Dell.Storage,1.1.0-beta.1,1797836247,12/21/2026
 8221,"Azure.ResourceManager.PostgreSql,1.5.0",dotnet,Azure.ResourceManager.PostgreSql_1.5.0,Azure.ResourceManager.PostgreSql,1.5.0,1797617892,12/18/2026
+8222,@azure/arm-network@40.0.0,js,@azure/arm-network_40.0.0,@azure/arm-network,40.0.0,1798452256,12/28/2026

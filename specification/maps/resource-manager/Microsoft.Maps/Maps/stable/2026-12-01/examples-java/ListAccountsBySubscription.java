@@ -1,0 +1,17 @@
+
+/**
+ * Samples for Accounts List.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-12-01/ListAccountsBySubscription.json
+     */
+    /**
+     * Sample code: List Accounts By Subscription.
+     * 
+     * @param manager Entry point to AzureMapsManager.
+     */
+    public static void listAccountsBySubscription(com.azure.resourcemanager.maps.AzureMapsManager manager) {
+        manager.accounts().list(com.azure.core.util.Context.NONE);
+    }
+}

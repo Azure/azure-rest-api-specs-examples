@@ -8226,3 +8226,4 @@ id,name,language,tag,package,version,date_epoch,date
 8225,com.azure.resourcemanager:azure-resourcemanager-maps:2.0.0,java,com.azure.resourcemanager+azure-resourcemanager-maps_2.0.0,com.azure.resourcemanager+azure-resourcemanager-maps,2.0.0,1798514940,12/29/2026
 8226,"Azure.ResourceManager.PaloAltoNetworks.Ngfw,1.3.0-beta.2",dotnet,Azure.ResourceManager.PaloAltoNetworks.Ngfw_1.3.0-beta.2,Azure.ResourceManager.PaloAltoNetworks.Ngfw,1.3.0-beta.2,1798519518,12/29/2026
 8227,github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/containerservice/armcontainerservice/v10@v10.1.0-beta.1,go,sdk/resourcemanager/containerservice/armcontainerservice/v10.1.0-beta.1,sdk/resourcemanager/containerservice/armcontainerservice,v10.1.0-beta.1,1798588352,12/29/2026
+8228,@azure/arm-containerservice@25.10.0-beta.1,js,@azure/arm-containerservice_25.10.0-beta.1,@azure/arm-containerservice,25.10.0-beta.1,1798588885,12/30/2026

@@ -8229,3 +8229,4 @@ id,name,language,tag,package,version,date_epoch,date
 8228,@azure/arm-containerservice@25.10.0-beta.1,js,@azure/arm-containerservice_25.10.0-beta.1,@azure/arm-containerservice,25.10.0-beta.1,1798588885,12/30/2026
 8229,com.azure.resourcemanager:azure-resourcemanager-sql:2.56.0-beta.1,java,com.azure.resourcemanager+azure-resourcemanager-sql_2.56.0-beta.1,com.azure.resourcemanager+azure-resourcemanager-sql,2.56.0-beta.1,1798605008,12/30/2026
 8230,com.azure.resourcemanager:azure-resourcemanager-applicationinsights:1.2.0-beta.2,java,com.azure.resourcemanager+azure-resourcemanager-applicationinsights_1.2.0-beta.2,com.azure.resourcemanager+azure-resourcemanager-applicationinsights,1.2.0-beta.2,1798603761,12/30/2026
+8231,"Azure.ResourceManager.PureStorageBlock,1.1.0",dotnet,Azure.ResourceManager.PureStorageBlock_1.1.0,Azure.ResourceManager.PureStorageBlock,1.1.0,1798610694,12/30/2026

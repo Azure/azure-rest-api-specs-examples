@@ -1,0 +1,20 @@
+
+/**
+ * Samples for RestorableDroppedManagedDatabasesFromDroppedManagedInstance Get.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-11-01-preview/RestorableDroppedManagedDatabaseGetFromDroppedManagedInstance.json
+     */
+    /**
+     * Sample code: Gets a restorable database under a dropped managed instance.
+     * 
+     * @param manager Entry point to SqlServerManager.
+     */
+    public static void
+        getsARestorableDatabaseUnderADroppedManagedInstance(com.azure.resourcemanager.sql.SqlServerManager manager) {
+        manager.serviceClient().getRestorableDroppedManagedDatabasesFromDroppedManagedInstances().getWithResponse(
+            "eastus", "dropped-mi,134300610000000000", "source-database,134300607000000000",
+            com.azure.core.util.Context.NONE);
+    }
+}

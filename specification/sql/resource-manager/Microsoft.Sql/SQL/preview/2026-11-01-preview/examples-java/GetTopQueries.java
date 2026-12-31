@@ -1,0 +1,20 @@
+
+/**
+ * Samples for TopQueriesOperation ListByDatabase.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-11-01-preview/GetTopQueries.json
+     */
+    /**
+     * Sample code: Obtain list of database's top resource consuming queries. Example with only mandatory request
+     * parameters.
+     * 
+     * @param manager Entry point to SqlServerManager.
+     */
+    public static void obtainListOfDatabaseSTopResourceConsumingQueriesExampleWithOnlyMandatoryRequestParameters(
+        com.azure.resourcemanager.sql.SqlServerManager manager) {
+        manager.serviceClient().getTopQueriesOperations().listByDatabase("Default-SQL-Group", "testsvr", "TestDB",
+            com.azure.core.util.Context.NONE);
+    }
+}

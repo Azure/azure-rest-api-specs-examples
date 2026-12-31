@@ -1,0 +1,21 @@
+
+import com.azure.resourcemanager.sql.models.AdministratorName;
+
+/**
+ * Samples for ServerAzureADAdministrators Disable.
+ */
+public final class Main {
+    /*
+     * x-ms-original-file: 2026-11-01-preview/AdministratorDisable.json
+     */
+    /**
+     * Sample code: Disables the Azure Active Directory administrator on the server.
+     * 
+     * @param manager Entry point to SqlServerManager.
+     */
+    public static void disablesTheAzureActiveDirectoryAdministratorOnTheServer(
+        com.azure.resourcemanager.sql.SqlServerManager manager) {
+        manager.serviceClient().getServerAzureADAdministrators().disable("sqlcrudtest-4799", "sqlcrudtest-6440",
+            AdministratorName.ACTIVE_DIRECTORY, com.azure.core.util.Context.NONE);
+    }
+}
